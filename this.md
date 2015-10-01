@@ -18,9 +18,9 @@ local x, y = this.Pos.x, this.Pos.y
 this.Pos.x, this.Pos.y = x + 1, y - 1
 ```
 
-> To get and set properties on other objects, you'll need to use [`Object.GetProperty()`](Object.GetProperty.md) and [`Object.SetProperty()`](Object.SetProperty.md).
+> To get and set properties on other objects, you'll need to use [`Object.GetProperty()`](Object.GetProperty\(\)) and [`Object.SetProperty()`](Object.SetProperty\(\)).
 >
-> Alternatively you can get a direct reference to an object using either [`this.GetNearbyObjects()`](this.GetNearbyObjects.md) or [`Object.GetNearbyObjects()`](Object.GetNearbyObjects.md) and then get and set properties by directly referencing that object.
+> Alternatively you can get a direct reference to an object using either [`this.GetNearbyObjects()`](this.GetNearbyObjects\(\)) or [`Object.GetNearbyObjects()`](Object.GetNearbyObjects\(\)) and then get and set properties by directly referencing that object.
 
 ### Persistence
 
@@ -38,11 +38,11 @@ All other types, including `table` and `function`, will be ignored when saving a
 
 A small library of utility methods are available:
 
-* [`this.ApplyVelocity()`](this.ApplyVelocity.md)
-* [`this.ClearRouting()`](this.ClearRouting.md)
-* [`this.CreateJob()`](this.CreateJob.md)
-* [`this.Delete()`](this.Delete.md)
+* [`this.ApplyVelocity()`](this.ApplyVelocity\(\))
+* [`this.ClearRouting()`](this.ClearRouting\(\))
+* [`this.CreateJob()`](this.CreateJob\(\))
+* [`this.Delete()`](this.Delete\(\))
 * [`this.GetNearbyObjects()`](this.GetNearbyObjects\(\))
-* [`this.LeaveMap()`](this.LeaveMap.md)
-* [`this.NavigateTo()`](this.NavigateTo.md)
-* [`this.Sound()`](this.Sound.md)
+* [`this.LeaveMap()`](this.LeaveMap\(\))
+* [`this.NavigateTo()`](this.NavigateTo\(\))
+* [`this.Sound()`](this.Sound\(\))
