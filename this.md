@@ -15,7 +15,7 @@ To get or set properties on the `this` table, reference them by name. For exampl
 local x, y = this.Pos.x, this.Pos.y
 
 -- setting
-this.Pos.x, this.Pos.y = x + 1, y -1
+this.Pos.x, this.Pos.y = x + 1, y - 1
 ```
 
 ### Persistence
