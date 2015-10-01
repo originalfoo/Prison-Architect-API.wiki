@@ -4,7 +4,7 @@ The global `this` variable references a table with the properties (and some util
 
 ## Properties
 
-The properties available on `this` depend on the type of object that the script instance is associated with. For more information, see the list of [Standard Game Objects](Standard-Game-Objects.md).
+The properties available on `this` depend on the type of object that the script instance is associated with. For more information, see the list of [Standard Game Objects](Standard-Game-Objects).
 
 ### Getting and Setting
 
