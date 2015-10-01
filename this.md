@@ -18,6 +18,10 @@ local x, y = this.Pos.x, this.Pos.y
 this.Pos.x, this.Pos.y = x + 1, y - 1
 ```
 
+> To get and set properties on other objects, you'll need to use [`Object.GetProperty()`](Object.GetProperty.md) and [`Object.SetProperty()`](Object.SetProperty.md).
+>
+> Alternatively you can get a direct reference to an object using either [`this.GetNearbyObjects()`](this.GetNearbyObjects.md) or [`Object.GetNearbyObjects()`](Object.GetNearbyObjects.md) and then get and set properties by directly referencing that object.
+
 ### Persistence
 
 If you set the value of a property that doesn't currently exist, a new property will be created.
