@@ -33,10 +33,8 @@ For each object returned, a new global variable will be created in the scope of 
 
 The returned objects are similar to `this` in that they provide direct access to the object's properties which you gan get and set, in addition to the small library of utility functions found on all objects.
 
-See  for a list of `objType` names and their corresponding properties.
-
 ## See also
 
-* [Standard Game Objects] - list of standard `objType` names plus properties of their associated objects
+* [Standard Game Objects](Standard Game Objects) - list of standard `objType` names plus properties of their associated objects
 * [`this`](this) - list of utility functions found on all direct references to a map object
 * [`Object.GetNearbyObjects()`](Object.GetNearbyObjects\(\)) - alternate function that allows specification of a different point of origin for the search
