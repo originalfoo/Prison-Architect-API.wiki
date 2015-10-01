@@ -42,7 +42,7 @@ A small library of utility methods are available:
 * [`this.ClearRouting()`](this.ClearRouting.md)
 * [`this.CreateJob()`](this.CreateJob.md)
 * [`this.Delete()`](this.Delete.md)
-* [`this.GetNearbyObjects()`](this.GetNearbyObjects.md)
+* [`this.GetNearbyObjects()`](this.GetNearbyObjects(\))
 * [`this.LeaveMap()`](this.LeaveMap.md)
 * [`this.NavigateTo()`](this.NavigateTo.md)
 * [`this.Sound()`](this.Sound.md)
