@@ -1,6 +1,7 @@
-* [Standard Game Objects](Standard Game Objects)
-* [Entity Objects](Entity Objects)
+* [Home](Home)
 * [materials.txt](materials.txt)
+* [Standard Game Objects](Standard Game Objects)
+* **[Entity Objects](Entity Objects)**
 
 **Prisoners:**
 
