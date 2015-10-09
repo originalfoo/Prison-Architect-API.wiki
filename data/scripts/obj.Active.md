@@ -35,6 +35,6 @@ Not yet tested to see what happens when setting the property - does it actually 
 
 ##See Also
 
-* [`Cctv` object](Cctv object)
+* [`Cctv` (object)](Cctv \(object\))
 * [`obj.RotateDir`](obj.RotateDir)
 * [`obj.WallCheckTimer`](obj.WallCheckTimer)
