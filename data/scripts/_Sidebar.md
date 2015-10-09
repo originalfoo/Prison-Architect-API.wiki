@@ -2,7 +2,7 @@
 * [materials.txt](materials.txt)
 * [Object Scripting Guide](Object Scripting Guide)
 
-**Objects:**
+**Globals:**
 
 * [Game](Game)
 * [me](me)
