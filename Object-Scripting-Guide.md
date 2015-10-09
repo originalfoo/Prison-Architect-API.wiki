@@ -12,7 +12,7 @@ For example, if your object's `Name` is `MyFirstObject`, PA will expect to find 
 
 Each time a scripted object is placed on the map, a new instance of it's script will be created in a sandboxed (isolated) Lua environment.
 
-## Basic layout of scripts
+## Script Structure
 
 ```lua
 -- Code outside of functions runs immediately after script loaded
