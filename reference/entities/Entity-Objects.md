@@ -5,7 +5,7 @@ Entity objects define all the people in your prison, including staff, prisoners,
 ## Standard Entities
 
 * **Prisoners:**
- * `[Avatar](Avatar)`
+ * [`Avatar`](Avatar)
  * `[Prisoner](Prisoner)`
 * **Guards (staff):**
  * `[ArmedGuard](ArmedGuard)`
