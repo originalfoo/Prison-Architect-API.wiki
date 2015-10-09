@@ -8,6 +8,6 @@ The `RotateDir` property is only found on `Cctv` objects and allows you to deter
 
 ##See Also
 
-* [`Cctv` object](Cctv object)
+* [`Cctv` (object)](Cctv \(object\))
 * [`obj.Active`](obj.Active)
 * [`obj.WallCheckTimer`](obj.WallCheckTimer)
