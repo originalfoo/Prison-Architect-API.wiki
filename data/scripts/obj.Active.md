@@ -1,6 +1,8 @@
 ##Overview
 
-This property seems specific to CCTV cameras and indicates whether the camera is currently active ('watching the room') or not.
+This property seems specific to [CCTV cameras](Cctv \(object\)) and indicates whether the camera is currently active ('watching the room') or not.
+
+_Note: It's possible it also appears on Phone Booths and Door Servos (not checked)._
 
 ##Syntax
 
