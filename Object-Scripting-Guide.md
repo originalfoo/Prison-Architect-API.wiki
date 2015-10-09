@@ -121,7 +121,9 @@ The code sample above is a great template for your scripts:
 * `Update()` is called once, whenever a save game is loaded
 * `RecurringUpdate()` is called repeatedly thereafter, and it's despammed to minimise performance impacts
 
-## Performance Tricks
+## Additional Performance Tricks
+
+Yes, performance is really that important.
 
 The most common performance trick is to make local references to functions. An example of this is shown above where we create a local reference `Now` to the function `[Game.Time()](Game.Time\(\))` - although it's only a small performance improvement taken in isolation, the benefits soon stack up over time.
 
@@ -157,8 +159,8 @@ And a more advanced example:
 ```lua
 -- despam variables here (removed for sake of brevity)
 
+local Tasks = {} -- forward reference
 local NextTask = 1
-local Tasks = {}
 
 function RecurringUpdate()
   if Now() > Ready then
@@ -191,8 +193,8 @@ Another nice trick is to have a variable despam `Delay` based on what happened i
 ```lua
 -- despam variables here (removed for sake of brevity)
 
+local Tasks = {} -- forward reference
 local NextTask = 1
-local Tasks = {}
 
 function RecurringUpdate()
   if Now() > Ready then
