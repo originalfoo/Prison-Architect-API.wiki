@@ -35,5 +35,5 @@ Not yet tested to see what happens when setting the property - does it actually 
 
 ##See Also
 
-* RotateDir
-* WallCheckTimer
+* [obj.RotateDir](obj.RotateDir)
+* [obj.WallCheckTimer](obj.WallCheckTimer)
