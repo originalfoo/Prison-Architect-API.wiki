@@ -4,7 +4,7 @@ This property seems specific to CCTV cameras and indicates whether the camera is
 
 ##Syntax
 
-```
+```lua
 obj.Active -- true/false (or nil if obj is not a CCTV camera)
 ```
 
