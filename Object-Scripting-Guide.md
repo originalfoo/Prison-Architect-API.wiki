@@ -153,6 +153,7 @@ function RecurringUpdate()
     Ready = Now() + Delay
   end
 end
+```
 
 And a more advanced example:
 
