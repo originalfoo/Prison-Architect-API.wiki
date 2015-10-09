@@ -1,6 +1,6 @@
-* [Standard Game Objects]()
-* [Entity Objects]()
-* [materials.txt]
+* [Standard Game Objects](Standard Game Objects)
+* [Entity Objects](Entity Objects)
+* [materials.txt](materials.txt)
 
 **Prisoners:**
 
@@ -41,16 +41,15 @@
 
 **Parole and Execution (consultants):**
 
-* [AppealsLawyer ](AppealsLawyer) 
-* [AppealsMagistrate ](AppealsMagistrate) 
+* [AppealsLawyer](AppealsLawyer)
+* [AppealsMagistrate](AppealsMagistrate)
 * [ExecutionWitness](ExecutionWitness)
-* [ParoleLawyer](ParoleLawyer) 
-* [ParoleOfficer](ParoleOfficer) 
+* [ParoleLawyer](ParoleLawyer)
+* [ParoleOfficer](ParoleOfficer)
 
 **Other / Special:**
  
 * [Actor](Actor)
-* [SpiritualLeader](SpiritualLeader) 
-* [Teacher](Teacher)
-* [TruckDriver](TruckDriver) 
-* [Visitor](Visitor) 
+* [SpiritualLeader](SpiritualLeader)
+* [Teacher](Teacher)* [TruckDriver](TruckDriver)
+* [Visitor](Visitor)
