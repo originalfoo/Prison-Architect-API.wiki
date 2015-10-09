@@ -2,14 +2,14 @@
 * [materials.txt](materials.txt)
 * [Object Scripting Guide](Object Scripting Guide)
 
-Objects:
+**Objects:**
 
 * [Game](Game)
 * [me](me)
 * [Object](Object)
 * [this](this)
 
-Properties:
+**[Properties](Properties):**
 
 * Active
 * Age
