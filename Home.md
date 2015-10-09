@@ -18,7 +18,7 @@ If you want to do more than just tinker with existing images, you'll need to lea
 
 * biographies.txt
 * events.txt - not sure if this can be modded yet
-* [materials.txt](./data/materials.txt) - used to define objects, vehicles, entities, just about everything you see on the map
+* [materials.txt](materials.txt) - used to define objects, vehicles, entities, just about everything you see on the map
 * needs.txt
 * production.txt
 * reform_programs.txt
@@ -32,6 +32,6 @@ All scripting is done in a language called [Lua](http://www.lua.org/), which is 
 
 Currently you can script objects (most things that appear on the map), grants and campaign scenarios:
 
-* [Object Scripting Guide](./data/scripts/Object Scripting Guide.md)
+* [Object Scripting Guide](Object Scripting Guide)
 * Grants Scripting Guide
 * Scenario Scripting Guide
