@@ -17,38 +17,39 @@ Entity type objects relate to all people an animals within your prison.
 * **Prisoners:**
  * [Avatar](Avatar)
  * [Prisoner](Prisoner)
-* **Guards:**
- * [Guard](Guard)
+* **Guard staff:**
  * [ArmedGuard](ArmedGuard)
- * [DogHandler](DogHandler)
+ * [Guard](Guard)
  * [Dog](Dog)
-* **Workers:**
+ * [DogHandler](DogHandler)
+* **Worker staff:**
  * [Cook](Cook)
  * [Doctor](Doctor)
  * [Gardener](Gardener)
  * [Janitor](Janitor)
  * [Workman](Workman)
-* **Administration:**
- * [Warden](Warden)
+* **Administration staff:**
+ * [Accountant](Accountant)
  * [Chief](Chief)
  * [Foreman](Foreman)
- * [Psychologist](Psychologist)
- * [Accountant](Accountant)
  * [Lawyer](Lawyer)
-* **Call-in staff:**
- * [Soldier](Soldier)
- * [RiotGuard](RiotGuard)
+ * [Psychologist](Psychologist)
+ * [Warden](Warden)
+* **Call-in contractors:**
  * [ArmedGuard](ArmedGuard)
  * [Fireman](Fireman)
  * [Paramedic](Paramedic)
-* **Other / Special:**
- * [ExecutionWitness](ExecutionWitness)
- * [Actor](Actor)
- * [Teacher](Teacher)
- * [SpiritualLeader](SpiritualLeader) 
- * [ParoleOfficer](ParoleOfficer) 
- * [ParoleLawyer](ParoleLawyer) 
+ * [RiotGuard](RiotGuard)
+ * [Soldier](Soldier)
+* **Parole and Execution:**
  * [AppealsLawyer](AppealsLawyer) 
  * [AppealsMagistrate](AppealsMagistrate) 
+ * [ExecutionWitness](ExecutionWitness)
+ * [ParoleLawyer](ParoleLawyer) 
+ * [ParoleOfficer](ParoleOfficer) 
+* **Other / Special:**
+ * [Actor](Actor)
+ * [SpiritualLeader](SpiritualLeader) 
+ * [Teacher](Teacher)
  * [TruckDriver](TruckDriver) 
  * [Visitor](Visitor) 
