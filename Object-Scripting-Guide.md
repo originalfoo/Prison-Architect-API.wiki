@@ -18,7 +18,7 @@ Each time a scripted object is placed on the map, a new instance of it's script 
 -- Code outside of functions will run immediately when the script is loaded
 -- This is useful for defining local variables:
 
-local foo = "bar" -- Create a local variable 'foo' and set it's value to "bar"
+local foo = 'bar' -- Create a local variable 'foo' and set it's value to "bar"
 
 function Create()
    -- The game will run code here when your object has been fully constructed on the map
@@ -63,7 +63,7 @@ local Now   = Game.Time
 local Delay = 2 -- game seconds = prison minutes
 local Ready = Now() + Delay
 
-function Update() -- called repeatedly, every frame
+function Update( timeSinceLastUpdate ) -- called repeatedly, every frame
   if Now() > Ready then
 
     -- your code here
@@ -120,3 +120,39 @@ The code sample above is a great template for your scripts:
 * `Create()` is called only once, when your object is first placed on map
 * `Update()` is called once, whenever a save game is loaded
 * `RecurringUpdate()` is called repeatedly thereafter, and it's despammed to minimise performance impacts
+
+## Performance Tricks
+
+The most common performance trick is to make local references to functions. An example of this is shown above where we create a local reference `Now` to the function `[Game.Time()](Game.Time\(\))` - although it's only a small performance improvement taken in isolation, the benefits soon stack up over time.
+
+More advanced tricks include spreading update code over several frames (particularly important if your update code is quite bulky):
+
+```lua
+local NextTask = 1
+local Tasks = {}
+
+function RecurringUpdate()
+  if Now() > Ready then
+
+    Tasks[ NextTask ]()
+
+    if NextTask == #Tasks then
+      NextTask = 1 -- back to start
+    else
+      NextTask = NextTask + 1
+    end
+
+    Ready = Now() + Delay
+  end
+end
+
+Tasks[1] = function()
+  -- code for task 1 here
+end
+
+Tasks[2] = function()
+  -- code for task 2 here
+end
+
+-- etc...
+```
