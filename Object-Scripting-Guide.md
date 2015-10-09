@@ -170,15 +170,10 @@ local Tasks = {}
 function RecurringUpdate()
   if Now() > Ready then
 
-    Delay = Tasks[ NextTask ]() or 2 -- eg. if default delay is 2 seconds
+    Ready = Now() + ( Tasks[ NextTask ]() or Delay )
 
-    if NextTask == #Tasks then
-      NextTask = 1 -- back to start
-    else
-      NextTask = NextTask + 1
-    end
-
-    Ready = Now() + Delay
+    -- faster version of next task determination code:
+    NextTask = NextTask == #Tasks and 1 or ( NextTask + 1 )
   end
 end
 
