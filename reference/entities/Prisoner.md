@@ -4,7 +4,7 @@ This entity object represents a prisoner, and has a vast array of properties.
 
 ##Definition
 
-The `Prisoner` entity is defined in `[materials.txt](materials.txt)`:
+The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 
 ```
 # Taken from PA v1.0
