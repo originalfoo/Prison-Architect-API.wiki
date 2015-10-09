@@ -125,7 +125,34 @@ The code sample above is a great template for your scripts:
 
 The most common performance trick is to make local references to functions. An example of this is shown above where we create a local reference `Now` to the function `[Game.Time()](Game.Time\(\))` - although it's only a small performance improvement taken in isolation, the benefits soon stack up over time.
 
-More advanced tricks include spreading update code over several frames (particularly important if your update code is quite bulky):
+More advanced tricks include spreading update code over several frames (particularly important if your update code is quite bulky).
+
+Here's a basic example:
+
+```lua
+-- despam variables here (removed for sake of brevity)
+
+local FirstTask = true
+
+function RecurringUpdate()
+  if Now() > Ready then
+
+    if FirstTask then
+
+      -- first task code here
+
+    else
+
+      -- second task code here
+
+    end
+
+    FirstTask = not FirstTask -- toggle between tasks
+    Ready = Now() + Delay
+  end
+end
+
+And a more advanced example:
 
 ```lua
 -- despam variables here (removed for sake of brevity)
