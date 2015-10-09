@@ -15,13 +15,13 @@ Each time a scripted object is placed on the map, a new instance of it's script 
 ## Basic layout of scripts
 
 ```lua
--- Code outside of functions will run immediately when the script is loaded
+-- Code outside of functions runs immediately after script loaded
 -- This is useful for defining local variables:
 
-local foo = 'bar' -- Create a local variable 'foo' and set it's value to "bar"
+local foo = 'bar' -- create local variable 'foo', set it's value to "bar"
 
 function Create()
-   -- The game will run code here when your object has been fully constructed on the map
+   -- code runs here after object is fully constructed on map
 end
 
 function Update( elapsedTime )
