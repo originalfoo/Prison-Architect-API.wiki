@@ -73,7 +73,7 @@ function Update( timeSinceLastUpdate ) -- called repeatedly, every frame
 end
 ```
 
-The delay is defined in terms of game second (where each second is equivalent to a prison minute). Try and make the delay as big as possible, as that will minimise CPU load and performance issues.
+The `Delay` (update interval) is defined in terms of game seconds (where each second is equivalent to a prison minute). Try and make `Delay` as big as possible, as that will minimise CPU load and performance issues.
 
 ## Save-Load Cycle
 
@@ -128,6 +128,8 @@ The most common performance trick is to make local references to functions. An e
 More advanced tricks include spreading update code over several frames (particularly important if your update code is quite bulky):
 
 ```lua
+-- despam variables here (removed for sake of brevity)
+
 local NextTask = 1
 local Tasks = {}
 
@@ -155,4 +157,40 @@ Tasks[2] = function()
 end
 
 -- etc...
+```
+
+Another nice trick is to have a variable despam `Delay` based on what happened in the last update. For example, your default `Delay` might be two seconds, but on some occasions you'll know for sure that a longer delay can be used. Building on the example above, we could implement that as follows:
+
+```lua
+-- despam variables here (removed for sake of brevity)
+
+local NextTask = 1
+local Tasks = {}
+
+function RecurringUpdate()
+  if Now() > Ready then
+
+    Delay = Tasks[ NextTask ]() or 2 -- eg. if default delay is 2 seconds
+
+    if NextTask == #Tasks then
+      NextTask = 1 -- back to start
+    else
+      NextTask = NextTask + 1
+    end
+
+    Ready = Now() + Delay
+  end
+end
+
+Tasks[1] = function()
+  -- code for task 1 here
+
+  return 15 -- wait 15 seconds before next task
+end
+
+Tasks[2] = function()
+  -- code for task 2 here
+
+  -- no return value means 'use default delay'
+end
 ```
