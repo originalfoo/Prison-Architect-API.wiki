@@ -5,8 +5,16 @@ This property seems specific to CCTV cameras and indicates whether the camera is
 ##Syntax
 
 ```lua
-obj.Active -- true/false (or nil if obj is not a CCTV camera)
+local state = obj.Active
+
+obj.Active = [true|false] -- untested
 ```
+
+Values:
+
+* `true` - the camera is active
+* `false` - the camera is inactive
+* `nil` - the object is not a Cctv camera
 
 ##Example
 
