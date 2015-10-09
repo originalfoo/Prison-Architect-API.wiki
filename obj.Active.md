@@ -5,7 +5,7 @@ This property seems specific to CCTV cameras and indicates whether the camera is
 ##Syntax
 
 ```
-obj.Active
+obj.Active -- true/false
 ```
 
 ##Example
