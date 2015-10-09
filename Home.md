@@ -18,7 +18,7 @@ If you want to do more than just tinker with existing images, you'll need to lea
 
 * biographies.txt
 * events.txt - not sure if this can be modded yet
-* [materials.txt](./data/materials.txt.md) - used to define objects, vehicles, entities, just about everything you see on the map
+* [materials.txt](./data/materials.txt) - used to define objects, vehicles, entities, just about everything you see on the map
 * needs.txt
 * production.txt
 * reform_programs.txt
