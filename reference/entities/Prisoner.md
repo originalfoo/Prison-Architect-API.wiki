@@ -2,6 +2,25 @@
 
 This entity object represents a prisoner, and has a vast array of properties.
 
+##Definition
+
+```
+# Taken from PA v1.0
+
+BEGIN Object     
+    Name                 Prisoner  
+    MoveSpeedFactor      0.500000  
+    Toughness            20.0000  
+    RenderDepth          2  
+    BlockedBy            Wall  
+    BlockedBy            StaticObject  
+    BlockedBy            UtilityStation  
+    Sprite               Prisoner  
+    Properties           Entity
+    Properties           DoesNotTire
+END
+```
+
 ##Scripting
 
 Prisoner entities are known to have at least the following properties:
