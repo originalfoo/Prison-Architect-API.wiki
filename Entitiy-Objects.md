@@ -1,49 +1,41 @@
 ## Overview
 
-All game objects (things which can appear on the map) are defined in [`materials.txt`](materials.txt).
+Entity objects are defined in [`materials.txt`](materials.txt) and represent the people in your prison. They have a large number of unique properties that are not found on other object types. This is particularly true of `Prisoner` objects which have far more properties than any other type of object in the game.
 
-There are several broad 'categories' of object as follows:
-
-* Entities - people and animals within your prison
-* Vehicles - used to deliver entities and materials
-* Materials - consumables and resources
-* Equipment - contraband, tools and weapons
-* Objects & Utilities - static objects that appear in your prison
-
-## Entities
+## Standard Entities
 
 Entity type objects relate to all people an animals within your prison.
 
 * **Prisoners:**
  * [Avatar](Avatar)
  * [Prisoner](Prisoner)
-* **Guard staff:**
+* **Guards (staff):**
  * [ArmedGuard](ArmedGuard)
  * [Guard](Guard)
  * [Dog](Dog)
  * [DogHandler](DogHandler)
-* **Worker staff:**
+* **Workers (staff):**
  * [Cook](Cook)
  * [Doctor](Doctor)
  * [Gardener](Gardener)
  * [Janitor](Janitor)
  * [Workman](Workman)
-* **Administration staff:**
+* **Administration (staff):**
  * [Accountant](Accountant)
  * [Chief](Chief)
  * [Foreman](Foreman)
  * [Lawyer](Lawyer)
  * [Psychologist](Psychologist)
  * [Warden](Warden)
-* **Call-in contractors:**
+* **Call-ins (services):**
  * [ArmedGuard](ArmedGuard)
  * [Fireman](Fireman)
  * [Paramedic](Paramedic)
  * [RiotGuard](RiotGuard)
  * [Soldier](Soldier)
-* **Parole and Execution:**
- * [AppealsLawyer](AppealsLawyer) 
- * [AppealsMagistrate](AppealsMagistrate) 
+* **Parole and Execution (consultants):**
+ * [AppealsLawyer ](AppealsLawyer) 
+ * [AppealsMagistrate ](AppealsMagistrate) 
  * [ExecutionWitness](ExecutionWitness)
  * [ParoleLawyer](ParoleLawyer) 
  * [ParoleOfficer](ParoleOfficer) 
