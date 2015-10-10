@@ -1,6 +1,6 @@
 * [Home](Home)
 * [materials.txt](materials.txt)
-* [Object Scripting Guide](Object Scripting Guide)
+* **[Object Scripting Guide](Object Scripting Guide)**
 
 **Globals:**
 
