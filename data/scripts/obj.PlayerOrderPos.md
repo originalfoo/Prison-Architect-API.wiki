@@ -7,7 +7,7 @@ This property allows you to simulate the user left-clicking on an [Entity object
 ##Example 1
 
 ```lua
--- when object created, order all other guards to its position
+-- when fake guard placed, spawn real one, order nearby guards to location
 
 function Create()
 
@@ -15,7 +15,7 @@ function Create()
   local x, y = this.Pos.x, this.Pos.y
 
   -- spawn a real Guard
-  local target = Object.Spawn( 'Guard', x, y )
+  Object.Spawn( 'Guard', x, y )
 
   -- order all nearby guards to move here
   local find = this.GetNearbyObjects
@@ -23,7 +23,7 @@ function Create()
     guard.PlayerOrderPos.x, guard.PlayerOrderPos.y = x, y
   end
 
-  -- delete this dummy guard
+  -- delete this fake guard
   this.Delete()
 
 end
