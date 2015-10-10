@@ -9,7 +9,7 @@
 * [`Object`](Object)
 * [`this`](this)
 
-**[Events](Object Scripting Guide#Events:**
+**[Events](Object Scripting Guide#Events):**
 
 * [`Create()`](Object Scripting Guide#Create\(\))
 * [`Update()`](Object Scripting Guide#Update\(\))
