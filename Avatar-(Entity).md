@@ -1,6 +1,6 @@
-## Overview
+##Overview
 
-This entity object represents the end-user when they are playing the game as a prisoner rather than a [Warden](Warden).
+This entity object represents the end-user when they are playing the game as a prisoner rather than a [Warden](Warden \(Entity\)).
 
 There are three scenarios which cause this entity to appear on the map:
 
@@ -10,7 +10,7 @@ There are three scenarios which cause this entity to appear on the map:
 
 The avatar is greatly enhanced (in terms of user control and features) in the v1.0 release. Prior to that (in the alpha releases) the avatar was heavily nerfed.
 
-## Definition
+##Definition
 
 The Avatar entity is defined in [`materials.txt`](materials.txt).
 
@@ -27,9 +27,9 @@ BEGIN Object
 END
 ```
 
-## Lua scripting
+##[Scripting](Object Scripting Guide)
 
-Avatar objects have all the same properties as a [Prisoner](Prisoner) object.
+Avatar objects have all the same properties as a [Prisoner](Prisoner \(Entity\)) object.
 
 In addition, they have the following unique properties:
 
