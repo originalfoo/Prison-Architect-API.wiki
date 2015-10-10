@@ -27,40 +27,42 @@ END
 
 Prisoner entities are known to have at least the following properties:
 
-* Age
-* AnimateRotation
-* AnimateVelocity
-* Attacker
-* BodyArmour ?
-* BoilingPoint
-* Carried
-* CarrierId
-* Carrying
-* Category
-* CellId
-* Damage
-* Dest
-* Energy ?
-* Equipment
-* FollowerId
-* Gang
-* Id
-* JobId
-* Misbehaviour
-* Name
-* Needs
-* Or
-* Patrol ?
-* PlayerOrderPos
-* Pos
-* RestState ?
-* Slot0..7
-* Station ?
-* StatusEffects
-* SubType
-* TargetObject ?
-* Tooltip
-* Type
-* Vel
-* Walls
-* WorldObject ?
+* [Age](obj.Age)
+* [AnimateRotation](obj.AnimateRotation)
+* [AnimateVelocity](obj.AnimateVelocity)
+* [Attacker](obj.Attacker)
+ * [BodyArmour](obj.BodyArmour) - possibly only guard staff?
+* [BoilingPoint](obj.BoilingPoint)
+* [Carried](obj.Carried)
+* [CarrierId](obj.CarrierId)
+* [Carrying](obj.Carrying)
+* [Category](obj.Category)
+* [CellId](obj.CellId)
+* [CellIdTimer](obj.CellIdTimer)
+* [Damage](obj.Damage)
+* [Dest](obj.Dest)
+ * [Energy](obj.Energy) - possibly only guard staff?
+* [Equipment](obj.Equipment)
+* [FollowerId](obj.FollowerId)
+* [Gang](obj.Gang)
+* [Id](obj.Id)
+* [JobId](obj.JobId)
+* [Misbehaviour](obj.Misbehaviour)
+* [Name](obj.Name)
+* [Needs](obj.Needs)
+* [Or](obj.Or)
+ * [Patrol](obj.Patrol) - possibly only guard staff?
+* [PlayerOrderPos](obj.PlayerOrderPos)
+* [Pos](obj.Pos)
+ * [RestState](obj.RestState) - possibly only guard staff?
+* [Slot0..7](obj.Slot0..7) - note: unreliable on entities
+ * [Station](obj.Station) - possibly only guard staff?
+* [StatusEffects](obj.StatusEffects)
+* [SubType](obj.SubType)
+* [TargetObject](obj.TargetObject)
+* [Tooltip](obj.Tooltip)
+* [Type](obj.Type)
+* [Vel](obj.Vel)
+* [Walls](obj.Walls)
+ * [Weight](obj.Weight) - not sure?
+* [WorldObject](obj.WorldObject) - doesn't seem to do anything
