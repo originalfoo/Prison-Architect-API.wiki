@@ -66,3 +66,7 @@ Prisoner entities are known to have at least the following properties:
 * [`Walls`](obj.Walls)
  * [`Weight`](obj.Weight) - not sure?
  * [`WorldObject`](obj.WorldObject) - doesn't seem to do anything
+
+## See Also
+
+* [Avatar (Entity)](Avatar \(Entity\)) - player entity in escape mode
