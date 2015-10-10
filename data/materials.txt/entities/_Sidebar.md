@@ -5,53 +5,53 @@
 
 **Prisoners:**
 
-* [`Avatar `(Entity)](Avatar \(Entity\))
-* [`Prisoner `(Entity)](Prisoner \(Entity\))
+* [`Avatar`](Avatar \(Entity\))
+* [`Prisoner`](Prisoner \(Entity\))
 
-**Guards (staff \(Entity\)):**
+**Guards (staff):**
 
-* [`ArmedGuard `(Entity)](ArmedGuard \(Entity\))
-* [`Guard `(Entity)](Guard \(Entity\))
-* [`Dog `(Entity)](Dog \(Entity\))
-* [`DogHandler `(Entity)](DogHandler \(Entity\))
+* [`ArmedGuard`](ArmedGuard \(Entity\))
+* [`Guard`](Guard \(Entity\))
+* [`Dog`](Dog \(Entity\))
+* [`DogHandler`](DogHandler \(Entity\))
 
-**Workers (staff \(Entity\)):**
+**Workers (staff):**
 
-* [`Cook `(Entity)](Cook \(Entity\))
-* [`Doctor `(Entity)](Doctor \(Entity\))
-* [`Gardener `(Entity)](Gardener \(Entity\))
-* [`Janitor `(Entity)](Janitor \(Entity\))
-* [`Workman `(Entity)](Workman \(Entity\))
+* [`Cook`](Cook \(Entity\))
+* [`Doctor`](Doctor \(Entity\))
+* [`Gardener`](Gardener \(Entity\))
+* [`Janitor`](Janitor \(Entity\))
+* [`Workman`](Workman \(Entity\))
 
-**Administration (staff \(Entity\)):**
+**Administration (staff):**
 
-* [`Accountant `(Entity)](Accountant \(Entity\))
-* [`Chief `(Entity)](Chief \(Entity\))
-* [`Foreman `(Entity)](Foreman \(Entity\))
-* [`Lawyer `(Entity)](Lawyer \(Entity\))
-* [`Psychologist `(Entity)](Psychologist \(Entity\))
-* [`Warden `(Entity)](Warden \(Entity\))
+* [`Accountant`](Accountant \(Entity\))
+* [`Chief`](Chief \(Entity\))
+* [`Foreman`](Foreman \(Entity\))
+* [`Lawyer`](Lawyer \(Entity\))
+* [`Psychologist`](Psychologist \(Entity\))
+* [`Warden`](Warden \(Entity\))
 
-**Call-ins (services \(Entity\)):**
+**Call-ins (services):**
 
-* [`ArmedGuard `(Entity)](ArmedGuard \(Entity\))
-* [`Fireman `(Entity)](Fireman \(Entity\))
-* [`Paramedic `(Entity)](Paramedic \(Entity\))
-* [`RiotGuard `(Entity)](RiotGuard \(Entity\))
-* [`Soldier `(Entity)](Soldier \(Entity\))
+* [`ArmedGuard`](ArmedGuard \(Entity\))
+* [`Fireman`](Fireman \(Entity\))
+* [`Paramedic`](Paramedic \(Entity\))
+* [`RiotGuard`](RiotGuard \(Entity\))
+* [`Soldier`](Soldier \(Entity\))
 
-**Parole and Execution (consultants \(Entity\)):**
+**Parole and Execution (consultants):**
 
-* [`AppealsLawyer `(Entity)](AppealsLawyer \(Entity\))
-* [`AppealsMagistrate `(Entity)](AppealsMagistrate \(Entity\))
-* [`ExecutionWitness `(Entity)](ExecutionWitness \(Entity\))
-* [`ParoleLawyer `(Entity)](ParoleLawyer \(Entity\))
-* [`ParoleOfficer `(Entity)](ParoleOfficer \(Entity\))
+* [`AppealsLawyer`](AppealsLawyer \(Entity\))
+* [`AppealsMagistrate`](AppealsMagistrate \(Entity\))
+* [`ExecutionWitness`](ExecutionWitness \(Entity\))
+* [`ParoleLawyer`](ParoleLawyer \(Entity\))
+* [`ParoleOfficer`](ParoleOfficer \(Entity\))
 
 **Other / Special:**
  
-* [`Actor `(Entity)](Actor \(Entity\))
-* [`SpiritualLeader `(Entity)](SpiritualLeader \(Entity\))
-* [`Teacher `(Entity)](Teacher \(Entity\))
-* [`TruckDriver `(Entity)](TruckDriver \(Entity\))
-* [`Visitor `(Entity)](Visitor \(Entity\))
+* [`Actor`](Actor \(Entity\))
+* [`SpiritualLeader`](SpiritualLeader \(Entity\))
+* [`Teacher`](Teacher \(Entity\))
+* [`TruckDriver`](TruckDriver \(Entity\))
+* [`Visitor`](Visitor \(Entity\))
