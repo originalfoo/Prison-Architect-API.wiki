@@ -1,6 +1,6 @@
 ##Overview
 
-This property applies to all objects and defines how damaged they are.
+This property exists on all objects and defines how damaged they are.
 
 ##Syntax
 
