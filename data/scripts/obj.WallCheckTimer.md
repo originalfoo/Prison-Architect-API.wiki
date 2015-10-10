@@ -1,3 +1,5 @@
+> This property is not fully tested
+
 ##Overview
 
 This property is only found on [CCTV cameras](Cctv \(object\)) and determines when the adjacent walls will be rechecked to determine the available rotation arc of the camera.
