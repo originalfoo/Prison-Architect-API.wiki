@@ -1,3 +1,5 @@
+> This property is not fully tested
+
 ##Overview
 
 This property is found on Garbage and Tree objects, and also Prisoner entities, and defines their age.
