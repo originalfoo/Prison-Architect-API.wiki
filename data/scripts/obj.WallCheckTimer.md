@@ -32,5 +32,6 @@ When the counter reaches `0` the camera will recheck the configuration of adjace
 
 * [`Cctv` (object)](Cctv \(object\))
 * [`obj.Active`](obj.Active)
+* [`obj.Or`](obj.Or)
 * [`obj.RotateDir`](obj.RotateDir)
 * [`obj.Walls`](obj.Walls)
