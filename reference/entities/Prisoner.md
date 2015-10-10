@@ -23,7 +23,7 @@ BEGIN Object
 END
 ```
 
-##Scripting
+##[Scripting](Object Scripting Guide)
 
 Prisoner entities are known to have at least the following properties:
 
