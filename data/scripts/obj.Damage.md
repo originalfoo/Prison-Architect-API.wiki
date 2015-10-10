@@ -29,7 +29,7 @@ end
 
 ##Notes
 
-When attacking, the weapon and traits will determine the amount of damage inflicted. When defending, BodyArmour will reduce the amount of damage taken.
+When attacking, the weapon and traits will determine the amount of damage inflicted. When defending, BodyArmour will reduce the amount of damage taken and Toughness will increase the amount of damage that can be sustained.
 
 If an entity is carrying something, they will drop it should they become unconscious or die. It can then be picked up by other nearby prisoners (or workers when clearing up the aftermath).
 
