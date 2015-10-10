@@ -1,3 +1,5 @@
+> This property is not fully tested
+
 ##Overview
 
 This property seems specific to [CCTV cameras](Cctv \(object\)) and indicates whether the camera is currently active ('watching the room') or not.
@@ -16,7 +18,7 @@ Values:
 
 * `true` - the camera is active
 * `false` - the camera is inactive
-* `nil` - the object is not a Cctv camera
+* `nil` - the object is not a CCTV camera
 
 ##Example
 
