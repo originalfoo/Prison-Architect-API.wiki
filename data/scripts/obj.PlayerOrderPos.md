@@ -41,10 +41,10 @@ local nt = this.NavigateTo
 function this.NavigateTo( x, y, show )
   if show then
     this.PlayerOrderPos.x, this.PlayerOrderPos.y = x, y
+    return this.Dest.x == x and this.Dest.y == y -- true if success
   else
     return nt( x, y )
   end
-  return this.Dest.x == x and this.Dest.y == y
 end
 ```
 
