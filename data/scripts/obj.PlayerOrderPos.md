@@ -2,13 +2,36 @@
 
 This property allows you to simulate the user left-clicking on an [Entity object](Entities) and then right-clicking on the map to order it to that position. A green line will be shown on the map indicating the path the entity will take.
 
-The video below shows an example where a [Guard](Guard \(Entity\)) was scripted so that when placed it would locate all other guards and set their `.PlayerOrderPos` to the `.Pos` of the guard that was just placed.
-
-https://www.youtube.com/watch?v=GaYJ7t3Kduw
-
 ##Syntax
 
-##Example
+##Example 1
+
+```lua
+-- when object created, order all other guards to its position
+
+function Create()
+
+  -- get our position
+  local x, y = this.Pos.x, this.Pos.y
+
+  -- spawn a real Guard
+  local target = Object.Spawn( 'Guard', x, y )
+
+  -- order all nearby guards to move here
+  local find = this.GetNearbyObjects
+  for guard in next, find( 'Guard', 50 ) do
+    guard.PlayerOrderPos.x, guard.PlayerOrderPos.y = x, y
+  end
+
+  -- delete this dummy guard
+  this.Delete()
+
+end
+```
+
+[Watch a video of the results](https://www.youtube.com/watch?v=GaYJ7t3Kduw). Thanks to DubPub for the example (edited for this guide) and video!
+
+##Example 2
 
 ```lua
 -- let's enhance this.NavigateTo()
