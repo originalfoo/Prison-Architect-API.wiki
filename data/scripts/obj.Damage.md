@@ -17,7 +17,7 @@ Values:
 
 ##Examples
 
-```
+```lua
 function Update()
   if ( this.Damage or 0 ) >= 0.7 then
     -- my object is broken / my entity is unconscious
@@ -29,11 +29,11 @@ end
 
 ##Notes
 
-When attacking, the weapon and traits will determine the amount of damage inflicted. When defending, BodyArmour will reduce the amount of damage taken and Toughness will increase the amount of damage that can be sustained.
+When attacking, the weapon (equipment) and traits will determine the amount of damage inflicted. When defending, `obj.BodyArmour` will reduce the amount of damage taken and `Toughness` will increase the amount of damage that can be sustained.
 
 If an entity is carrying something, they will drop it should they become unconscious or die. It can then be picked up by other nearby prisoners (or workers when clearing up the aftermath).
 
-Valid values are in the range 0 to 1 as follows...
+Amount of damage caused by Fire (and rate at which fire spreads) is affected by what an object is `MadeOf`. Entities will usually flee from fires, and `Worker` entities in particular will not go anywhere that's "too dangerous" even if you instruct them to ([`obj.PlayerOrderPos`](obj.PlayerOrderPos) might potentially circumvent this behaviour).
 
 **For entities:**
 
