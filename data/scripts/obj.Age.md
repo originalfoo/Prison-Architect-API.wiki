@@ -13,6 +13,7 @@ obj.Age = <number> -- not tested
 Values:
 
 * `<number>` - a number representing the age of the object (in game seconds = prison minutes)
+* `nil` - the object does not have an age property
 
 ##Example
 
