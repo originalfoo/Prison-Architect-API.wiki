@@ -15,6 +15,7 @@ obj.WallCheckTimer = value -- untested
 Values:
 
 * `<number>` - amount of time (in game seconds = prison minutes) until the walls are rechecked
+* `nil` - object is not a CCTV camera
 
 ##Example
 
