@@ -40,9 +40,40 @@ Since PA 1.0 release it's possible to 'choose your warden'. Each of the availabl
 
 ##[Scripting](Object Scripting Guide)
 
-Note: Scripts should be able to determine which warden is active via the SubType property. It's not yet know which SubType relates to which warden, and it's not yet know whether changing SubType will change the prison-wide status effect.
+Note: Scripts should be able to determine which warden type is active via the SubType property. It's not yet known which SubType relates to which warden, and it's not yet known whether changing SubType will change the prison-wide status effect.
 
-??
+The following properties seem to apply to the entity:
+
+* - [`Age`](obj.Age) - not sure?
+* [`AnimateRotation`](obj.AnimateRotation)
+* [`AnimateVelocity`](obj.AnimateVelocity)
+* [`Attacker`](obj.Attacker)
+* [`BodyArmour`](obj.BodyArmour)
+* [`Carried`](obj.Carried)
+* [`CarrierId`](obj.CarrierId)
+* [`Carrying`](obj.Carrying)
+* [`Damage`](obj.Damage)
+* [`Dest`](obj.Dest)
+* [`Energy`](obj.Energy)
+* [`Equipment`](obj.Equipment)
+* - [`FollowerId`](obj.FollowerId) - not sure?
+* [`Id`](obj.Id)
+* [`JobId`](obj.JobId)
+* [`Name`](obj.Name)
+* [`Office`](obj.Office)
+* [`Or`](obj.Or)
+* [`PlayerOrderPos`](obj.PlayerOrderPos)
+* [`Pos`](obj.Pos)
+* [`RestState`](obj.RestState)
+* [`Slot0..7`](obj.Slot0..7)
+* - [`Station`](obj.Station) - not sure?
+* [`SubType`](obj.SubType)
+* - [`TargetObject`](obj.TargetObject) - not sure?
+* [`Tooltip`](obj.Tooltip)
+* [`Type`](obj.Type)
+* [`Vel`](obj.Vel)
+* [`Walls`](obj.Walls)
+* - [`WorldObject`](obj.WorldObject) - doesn't seem to do anything
 
 ##See Also
 
