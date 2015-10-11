@@ -8,20 +8,22 @@ The global `this` variable references a table with the properties (and some util
 
 A small library of utility methods are available:
 
-* [`this.ApplyVelocity()`](this.ApplyVelocity\(\))
-* [`this.ClearRouting()`](this.ClearRouting\(\))
-* [`this.CreateJob()`](this.CreateJob\(\))
-* [`this.Delete()`](this.Delete\(\))
-* [`this.GetNearbyObjects()`](this.GetNearbyObjects\(\))
-* [`this.LeaveMap()`](this.LeaveMap\(\))
-* [`this.NavigateTo()`](this.NavigateTo\(\))
-* [`this.Sound()`](this.Sound\(\))
+* [`this.ApplyVelocity()`](obj.ApplyVelocity\(\))
+* [`this.ClearRouting()`](obj.ClearRouting\(\))
+* [`this.CreateJob()`](obj.CreateJob\(\))
+* [`this.Delete()`](obj.Delete\(\))
+* [`this.GetNearbyObjects()`](obj.GetNearbyObjects\(\))
+* [`this.LeaveMap()`](obj.LeaveMap\(\))
+* [`this.NavigateTo()`](obj.NavigateTo\(\))
+* [`this.Sound()`](obj.Sound\(\))
 
 Variants of these methods (with the exception of `LeaveMap()`) for working with external objects can be found on the [`Object` global](Object).
 
 ## Properties
 
-The properties available on `this` depend on the type of object that the script instance is associated with. For more information, see the list of [Game Objects](Game-Objects).
+The properties available on `this` (or any other map object) depend on the definition of the object in `materials.txt`. For more information, see the list of [Game Objects](Game-Objects).
+
+All currently known properties, from all known game objects, are listed in the sidebar.
 
 ### Getting and Setting
 
