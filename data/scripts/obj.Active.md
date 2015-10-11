@@ -41,6 +41,8 @@ While active, the camera will rotate from side to side (the rotation being limit
 
 ##See Also
 
-* [`Cctv` (object)](Cctv \(object\))
+* [`obj.Or`](obj.Or)
 * [`obj.RotateDir`](obj.RotateDir)
 * [`obj.WallCheckTimer`](obj.WallCheckTimer)
+* [`obj.Walls`](obj.Walls)
+* [`Cctv` (object)](Cctv \(object\))
