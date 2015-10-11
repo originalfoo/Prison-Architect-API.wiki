@@ -36,3 +36,20 @@ In order for an entity to appear on the "Staff" menu a price must be defined (ev
 While the three `BlockedBy` values are optional, they are almost always specified otherwise entities would start walking through walls, etc.
 
 The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity, anything above it appears in front of the entity.
+
+##Example Mods
+
+Basic customisations:
+
+* [Improved Staff Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=254672134) - increases visibility range of workers, gardeners
+* 
+
+Scripting examples:
+
+* [Tired Armed Guards Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=497223473) - makes `ArmedGuard` get tired and rest in `Armoury`
+* [Aviation Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=384096586) - uses entities to create helicopters that fly in prisoners and emergency services!
+* [Chad's Drinks Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=373758059) - provides a service engineer that goes round fixing things
+* [Developer Utility Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=496092460) - uses entities simply to run scripts (clever use of the fact they don't need constructing)
+* [Automated Gang Sorter Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=504869556) - sets prisoner uniform colour based on gang affiliation
+* [Prisoner Suppressor Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=507507010) - suppresses prisoners
+* [SCP Architect: Euclid Pack Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=531982135) - adds some unusual entities that do unusual things :)
