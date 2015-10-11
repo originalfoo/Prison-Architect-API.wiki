@@ -7,9 +7,9 @@ This entity object represents a prisoner, and has a vast array of properties.
 The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 
 * [`Name`](Name) `Prisoner`
-* [`MoveSpeedFactor`](MoveSpeedFactor) 0.500000
-* [`Toughness`](Toughness) 20.0000
-* [`RenderDepth`](RenderDepth) 2
+* [`MoveSpeedFactor`](MoveSpeedFactor) `0.500000`
+* [`Toughness`](Toughness) `20.0000`
+* [`RenderDepth`](RenderDepth) `2`
 
 ```
 BEGIN Object     
