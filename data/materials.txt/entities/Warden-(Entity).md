@@ -4,7 +4,7 @@ The Warden entity is vital in sandbox games as it enables other key staff entiti
 
 ##Definition
 
-The ??? entity is defined in [`materials.txt`](materials.txt).
+The entity is defined in [`materials.txt`](materials.txt):
 
 ```
 # Taken from PA v1.0
