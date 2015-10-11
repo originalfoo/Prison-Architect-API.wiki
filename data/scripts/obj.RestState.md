@@ -4,7 +4,9 @@
 
 ##Overview
 
-This property is found on any [Entities](Entities) that do not have the `DoesNotTire` property in `materials.txt`.
+Defines whether an [Entity](Entities) is rested, needs rest, or is resting.
+
+This property is not present on entities which have `Properties DoesNotTire` in their `materials.txt` definition.
 
 ##Syntax
 
