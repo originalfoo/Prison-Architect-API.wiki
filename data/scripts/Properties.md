@@ -1,10 +1,10 @@
 ## Overview
 
-Each [Scriptable Object](Scriptable Object) exposes multiple properties, some of which are dependent on the type of object. For example, Entity objects will have many properties that aren't found in Utility objects, and vice versa.
+Each [Scriptable Object](Scriptable Objects) exposes multiple properties, some of which are dependent on the type of object. For example, Entity objects will have many properties that aren't found in Utility objects, and vice versa.
 
 All kown properties are listed in the sidebar.
 
-To find out which properties are available on standard game objects, see [Scriptable Objects](Scriptable Object).
+To find out which properties are available on standard game objects, see [Scriptable Objects](Scriptable Objects).
 
 ## Local object properties
 
