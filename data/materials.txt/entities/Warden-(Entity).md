@@ -9,7 +9,22 @@ The ??? entity is defined in [`materials.txt`](materials.txt).
 ```
 # Taken from PA v1.0
 
-??
+BEGIN Object
+    Name                 Warden
+    Price                -1000  
+    RenderDepth          2  
+    ViewRange            3
+    Toughness            5
+    BlockedBy            Wall
+    BlockedBy            StaticObject  
+    BlockedBy            UtilityStation  
+    Research             Warden
+    Sprite               Warden  
+    Properties           Entity
+    Properties           Administrator
+    Properties           Staff
+    Equipment            Clipboard
+END
 ```
 
 ##Notes
