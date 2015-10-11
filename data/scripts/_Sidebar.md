@@ -17,8 +17,8 @@
 
 **[Events](Events):**
 
-* [`Create()`](Object Scripting Guide#Create\(\))
-* [`Update()`](Object Scripting Guide#Update\(\))
+* [`Create()`](Create\(\))
+* [`Update()`](Update\(\))
 
 **[Methods](Methods):**
 
