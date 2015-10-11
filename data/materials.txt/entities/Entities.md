@@ -42,7 +42,7 @@ The standard `RenderDepth` for all entities is `2` - anything below that appears
 Basic customisations:
 
 * [Improved Staff Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=254672134) - increases visibility range of workers, gardeners
-* 
+* [Consuela the janitor Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=517565887) - changes sprite of `Janitor` entities
 
 Scripting examples:
 
