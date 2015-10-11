@@ -35,6 +35,8 @@ end
 
 ##Notes
 
+While active, the camera will rotate from side to side (the rotation being limited by adjacent walls) and the fog of war will be cleared for up to 20 tiles in front of the camera. While inactive, the camera will remain stationary and will not clear the fog of war.
+
 Not yet tested to see what happens when setting the property - does it actually change camera state or is it quickly overwritten by internal game code?
 
 ##See Also
