@@ -23,7 +23,7 @@ This unique entity represents the end-user when they are playing the game as a p
 
 There are three scenarios which cause this entity to appear on the map:
 
-* **Sandbox failure conditions** - warden screws up and gets arrested for corporate crimes
+* **Sandbox failure conditions** - warden gets arrested for corporate crimes
 * **Escape mode** - player starts game as a prisoner and tries to escape
 * **Spawned by script** - scripts can spawn an avatar (currently untested)
 
