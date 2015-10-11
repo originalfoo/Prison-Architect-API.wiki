@@ -18,7 +18,8 @@ Where:
 
 Returns:
 
-* A table which will be empty if no results found, otherwise its keys will be objects and their values will be the objects' distance (in map tiles) from `someObj`
+* A `table` where keys are objects and their values are the range from `someObj`
+* If no results found, the table will be empty
 
 ##Examples
 
