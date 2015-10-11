@@ -21,6 +21,8 @@ Values:
 * (unconfirmed) `'RestStateOK'` – they don't currently need rest
 * `nil` - either not an entity, or the entity `DoesNotTire`
 
+When setting the value of the property you need to use an integer. Currently not tested to see which integer relates to the various states.
+
 ##Examples
 
 ```lua
@@ -35,10 +37,27 @@ end
 
 ##Notes
 
-When setting the value of the property you need to use an integer. Currently not tested to see which integer relates to the various states.
+When the `Energy` value of an entity drops to a certain point, the entity will become "Tired" and its `RestState` will be set to `'RestStateRequired'`.  It's not yet known which `Energy` values relate to which `RestState` values, or whether the two properties can be used independently of each other.
+
+The entity will then go to its designated resting room, which depends on the type of entity:
+
+* [`Dogs`](Dog \(Entity\)) rest in their kennels
+* Other staff entities rest in the `Staffroom`
+
+While resting, the entity will have a `RestState` of `'RestStateResting'` and its `Energy` value will gradually increase until they are fully rested.
+
+Once fully rested, the `RestState` will change to `'RestStateOK'` (unconfirmed) and the entity will resume their work.
+
+* `Doctor` entities will often go to the `Infirmary` that's closest to the `Staffroom` they were resting in, rather than the infirmary they were previously stationed at (this might have been fixed, needs further testing)
+* Guards will look for whatever work needs doing (utility station, deployment, patrols, opening doors, watching rooms based on active regime slot) and if they can't find work they'll usually wander around Storage areas.
+
+The `Energy` value will gradually decrease whilst not resting, until it reaches a point where more rest is required.
+
+Prisoners rest requirements are handled by their `Needs.Sleep` which gradually increases throughout the day.
 
 ##See Also
 
 * [`obj.Energy`](obj.Energy)
+* [`obj.Needs`](obj.Needs)
 * [`obj.Patrol`](obj.Patrol)
 * [`Properties - DoesNotTire`](Properties - DoesNotTire)
