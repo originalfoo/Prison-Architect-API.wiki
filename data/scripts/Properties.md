@@ -51,7 +51,7 @@ this.foo = nil -- delete this.foo
 
 ##Persistence
 
-When saving a game, custom properties will only be persisted if they are of the following primitive data types:
+During the [Save-Load Cycle](Save-Load Cycle), custom properties will only be persisted if they are of the following primitive data types:
 
 * `boolean`
 * `number`
