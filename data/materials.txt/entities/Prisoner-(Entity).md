@@ -10,18 +10,12 @@ The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 * [`MoveSpeedFactor`](MoveSpeedFactor) `0.500000`
 * [`Toughness`](Toughness) `20.0000`
 * [`RenderDepth`](RenderDepth) `2`
-
-```
-BEGIN Object     
-    RenderDepth          2  
-    BlockedBy            Wall  
-    BlockedBy            StaticObject  
-    BlockedBy            UtilityStation  
-    Sprite               Prisoner  
-    Properties           Entity
-    Properties           DoesNotTire
-END
-```
+* [`BlockedBy`](BlockedBy) `Wall`
+* [`BlockedBy`](BlockedBy) `StaticObject`
+* [`BlockedBy`](BlockedBy) `UtilityStation`
+* [`Sprite`] `Prisoner`
+* [`Properties`] `Entity`
+* [`Properties`] `DoesNotTire`
 
 ##[Scripting](Object Scripting Guide)
 
