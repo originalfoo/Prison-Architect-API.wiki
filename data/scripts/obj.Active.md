@@ -4,7 +4,7 @@
 
 This property seems specific to [CCTV cameras](Cctv \(object\)) and indicates whether the camera is currently active ('watching the room') or not.
 
-_Note: It's possible it also appears on Phone Booths and Door Servos (not checked)._
+> It's possible it also appears on Phone Booths and Door Servos (not checked).
 
 ##Syntax
 
@@ -37,7 +37,7 @@ end
 
 While active, the camera will rotate from side to side (the rotation being limited by adjacent walls) and the fog of war will be cleared for up to 20 tiles in front of the camera. While inactive, the camera will remain stationary and will not clear the fog of war.
 
-Not yet tested to see what happens when setting the property - does it actually change camera state or is it quickly overwritten by internal game code?
+> Not yet tested to see what happens when setting the property - does it actually change camera state or is it quickly overwritten by internal game code?
 
 ##See Also
 
