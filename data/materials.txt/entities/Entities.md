@@ -35,7 +35,7 @@ In order for an entity to appear on the "Staff" menu a price must be defined (ev
 
 While the three `BlockedBy` values are optional, they are almost always specified otherwise entities would start walking through walls, etc.
 
-The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity, anything above it appears in front of the entity.
+The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity layer, anything above it appears in front of the entity layer. A notable mod that uses a different value is the Aviation mod (see scripted examples below).
 
 ##Example Mods
 
