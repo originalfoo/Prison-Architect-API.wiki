@@ -1,4 +1,4 @@
-> This property is not fully tested
+> This property requires further investigation
 
 ##Overview
 
