@@ -19,10 +19,11 @@ Thus, you must reinitialise all of these when the save is loaded...
 
 When a `.prison` file (save game) is loaded, the following happens (worded for clarity, not technical accuracy):
 
-* The map and all objects that were on it are loaded
-* The scripts associated with scripted objects are 
+* The map and all objects (including any saved properties) that were on it are loaded
+* The scripts associated with scripted objects are initialised
+* The Update() event is triggered
 
--- dinner time will resume editing later
+##Reinitialising
 
 To deal with restoring your script state, you can do some trickery with the `Update()` event - or more specifically the function that handles it. Here's an example:
 
@@ -62,6 +63,6 @@ end
 
 The code sample above is a great template for your scripts:
 
-* `Create()` is called only once, when your object is first placed on map
+* `Create()` is called only once, when the object is first created on the map
 * `Update()` is called once, whenever a save game is loaded
 * `RecurringUpdate()` is called repeatedly thereafter, and it's despammed to minimise performance impacts
