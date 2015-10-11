@@ -58,5 +58,6 @@ Amount of damage caused by Fire (and rate at which fire spreads) is affected by 
 * [`obj.Carrying`](obj.Carrying)
 * [`obj.Energy`](obj.Energy)
 * [`obj.Equipment`](obj.Equipment)
+* [`obj.StatusEffects`](obj.StatusEffects)
 * [`obj.TargetObject`](obj.TargetObject)
 * [`obj.Misbehaviour`](obj.Misbehaviour)
