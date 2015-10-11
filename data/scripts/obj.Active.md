@@ -1,4 +1,4 @@
-> This property needs more investigation
+> This property needs further investigation
 
 ##Overview
 
