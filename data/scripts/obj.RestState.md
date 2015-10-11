@@ -4,7 +4,7 @@
 
 ##Overview
 
-This property is found on any [`Entity` objects](Entities) which do not have the `DoesNotTire` property in `materials.txt`.
+This property is found on any [Entities](Entities) that do not have the `DoesNotTire` property in `materials.txt`.
 
 ##Syntax
 
