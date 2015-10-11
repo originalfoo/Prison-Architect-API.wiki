@@ -13,6 +13,6 @@ All [Scriptable Objects](Scriptable Objects) expose the following methods:
 
 ##See Also
 
-* [Object](Object) - contains alternate versions of the methods listed above (except `LeaveMap()`)
+* [Object](Object) - contains alternate versions of the methods listed above
 * [Object.Spawn()](Object.Spawn\(\)) - spawn a new object
 * [Properties](Properties) - properties exposed by scriptable objects
