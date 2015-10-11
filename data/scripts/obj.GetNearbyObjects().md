@@ -65,7 +65,7 @@ local entities = find( 'Entity', nearby )
 
 ##Notes
 
-> Prior to Alpha 35, the `range` values returned by this function would be of type `string` instead of `number`. This bug is now fixed so you do not need to wrap ranges in `tonumber()` calls any more :)
+> Prior to Alpha 36, the `range` values returned by this function would be of type `string` instead of `number`. This bug is now fixed so you do not need to wrap ranges in `tonumber()` calls any more :)
 
 For each object found, a global variable will be created (it's name is based on the object type followed by a number, probably it's `Id.i` but I've not tested). This has a performance impact as PA has to create numerous tables, properties, etc., for each of the discovered objects. The more objects returned, the more globals created and the higher the performance impact of your script on the game.
 
