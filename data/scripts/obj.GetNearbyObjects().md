@@ -12,14 +12,13 @@ Where:
 
 * `someObj` is a map object and is used as the origin point of the search
 * `'criteria'` is a string defining either:
- * an object type (defined by the `Name` property in `materials.txt`, see [Game Objects](Game Objects) for a list)
+ * an object type (defined by the `Name` property in `materials.txt`)
  * an object property (any valid `Properties` value from `materials.txt`)
 * `range` is a number defining the distance from `someObj` that is searched (probably a square region)
 
 Returns:
 
-* A table containing results, where keys are object references and values are ranges from the `someObj`
-* An empty table if no matching objects were found
+* A table which will be empty if no results found, otherwise its keys will be objects and their values will be the objects' distance (in map tiles) from `someObj`
 
 ##Examples
 
