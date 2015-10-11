@@ -53,11 +53,11 @@ In the base game, the camera must have one or more incoming `.Connections` from 
 
 ##See Also
 
-* [`obj.Connections`](obj.Connections)
-* [`obj.Or`](obj.Or)
-* [`obj.RotateDir`](obj.RotateDir)
-* [`obj.Triggered`](obj.Triggered)
-* [`obj.WallCheckTimer`](obj.WallCheckTimer)
-* [`obj.Walls`](obj.Walls)
+* [`.Connections`](obj.Connections)
+* [`.Or`](obj.Or)
+* [`.RotateDir`](obj.RotateDir)
+* [`.Triggered`](obj.Triggered)
+* [`.WallCheckTimer`](obj.WallCheckTimer)
+* [`.Walls`](obj.Walls)
 * [`Cctv` (object)](Cctv \(object\))
 * [`CctvMonitor` (object)](CctvMonitor \(object\))
