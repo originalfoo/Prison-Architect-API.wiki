@@ -1,1 +1,0 @@
-In this guide `obj.` refers to any object on the map; see [Properties](Properties) for details.

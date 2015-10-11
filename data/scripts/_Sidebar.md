@@ -2,14 +2,19 @@
 * [materials.txt](materials.txt)
 * **[Object Scripting Guide](Object Scripting Guide)**
 
-**Globals:**
+**[Guides](Guides):**
+
+* [Lua Basics](Lua Basics)
+* [Save-Load Cycle](Save-Load Cycle)
+
+**[Globals](Globals):**
 
 * [`Game`](Game)
 * [`me`](me)
 * [`Object`](Object)
 * [`this`](this)
 
-**[Events](Object Scripting Guide#Events):**
+**[Events](Events):**
 
 * [`Create()`](Object Scripting Guide#Create\(\))
 * [`Update()`](Object Scripting Guide#Update\(\))
