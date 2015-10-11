@@ -17,7 +17,7 @@ Values:
 * `false` - the player cannot control the entity
 * `nil` - equivalent meaning to `false`
 
-Setting the value of this property generally has no effect, other than sometimes crashing the game. As such it should be treated as a read-only property.
+Setting the value of this property generally has no effect, other than sometimes crashing the game (eg. if you try setting it on a `Warden` object). As such it should be treated as a read-only property.
 
 ##Example
 
