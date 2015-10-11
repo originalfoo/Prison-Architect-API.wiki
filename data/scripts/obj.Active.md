@@ -49,9 +49,7 @@ While inactive:
 * It will not clear the fog of war
 * It will not rotate
 
-In the base game, the camera must have one or more incoming `Connections` from a monitor; if any of the connections are `Triggered`, the camera will be active.
-
-To prevent users from simply connecting a switch or other logic signal to the camera in order to activate it, it must be `Triggered` (and thus activated) with a value of `5`.
+In the base game, the camera must have one or more incoming `Connections` from a monitor; if any of the connections are `Triggered`, the camera will be active. To prevent users from simply connecting a switch or other logic signal to the camera in order to activate it, it must be `Triggered` (and thus activated) with a value of `5`.
 
 ##See Also
 
