@@ -62,4 +62,4 @@ The `Energy` value will gradually decrease whilst not resting, until it reaches 
 * [`obj.Energy`](obj.Energy)
 * [`obj.Needs`](obj.Needs)
 * [`obj.Patrol`](obj.Patrol)
-* [`Properties - DoesNotTire`](Properties - DoesNotTire)
+* [`Properties DoesNotTire`](Properties DoesNotTire)
