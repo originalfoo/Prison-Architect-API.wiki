@@ -11,10 +11,10 @@ local results = someObj.GetNearbyObjects( cirteria, range )
 Where:
 
 * `someObj` is a map object and is used as the origin point of the search
-* `criteria` is either
+* `criteria` is a string defining either
  * an object type (defined by the `Name` property in `materials.txt`, see [Game Objects](Game Objects) for a list)
  * an object property (any valid `Properties` value from `materials.txt`)
-* `range` is the distance from `someObj` that is searched (probably a square region)
+* `range` is a number defining the distance from `someObj` that is searched (probably a square region)
 
 Returns:
 
