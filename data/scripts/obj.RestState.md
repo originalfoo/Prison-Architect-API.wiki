@@ -21,13 +21,17 @@ Values:
 * (unconfirmed) `'RestStateOK'` – they don't currently need rest
 * `nil` - either not an entity, or the entity `DoesNotTire`
 
-##Example
+##Examples
 
 ```lua
 if this.RestState == 'RestStateResting' then
    -- the entity is currently resting
 end
 ```
+
+##Mods
+
+* [Tired Armed Guards](http://steamcommunity.com/sharedfiles/filedetails/?id=497223473)
 
 ##Notes
 
