@@ -39,6 +39,8 @@ end
 
 ##Notes
 
+> Prisoners rest requirements are handled by their `Needs.Sleep` which gradually increases throughout the day, and can be decreased by suitable needs providers (namely, a `Bed`).
+
 When the `Energy` value of an entity drops to a certain point, the entity will become "Tired" and its `RestState` will be set to `'RestStateRequired'`.  It's not yet known which `Energy` values relate to which `RestState` values, or whether the two properties can be used independently of each other.
 
 The entity will then go to its designated resting room, which depends on the type of entity:
@@ -54,8 +56,6 @@ Once fully rested, the `RestState` will change to `'RestStateOK'` (unconfirmed) 
 * Guards will look for whatever work needs doing (utility station, deployment, patrols, opening doors, watching rooms based on active regime slot) and if they can't find work they'll usually wander around Storage areas.
 
 The `Energy` value will gradually decrease whilst not resting, until it reaches a point where more rest is required.
-
-Prisoners rest requirements are handled by their `Needs.Sleep` which gradually increases throughout the day.
 
 ##See Also
 
