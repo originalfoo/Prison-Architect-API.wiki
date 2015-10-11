@@ -8,7 +8,7 @@ To find out which properties are available on standard game objects, see [Script
 
 ## Local object properties
 
-You can access the properties of the object your script is associated with via `[this](this)`, for example:
+You can access the properties of the object your script is associated with via [`this`](this), for example:
 
 ```lua
 local x, y = this.Pos.x, this.Pos.y
