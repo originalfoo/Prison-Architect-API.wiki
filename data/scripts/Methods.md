@@ -7,7 +7,7 @@ All [Scriptable Objects](Scriptable Objects) expose the following methods:
 * [`.CreateJob()`](obj.CreateJob\(\))
 * [`.Delete()`](obj.Delete\(\))
 * [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\))
-* [`.LeaveMap()`](obj.LeaveMap\(\))
+* [`.LeaveMap()`](obj.LeaveMap\(\)) - _not available in the `Object` library_
 * [`.NavigateTo()`](obj.NavigateTo\(\))
 * [`.Sound()`](obj.Sound\(\))
 
