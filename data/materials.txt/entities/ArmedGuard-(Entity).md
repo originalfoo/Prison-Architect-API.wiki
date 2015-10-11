@@ -1,5 +1,6 @@
 ##Overview
 
+These entities are members of security staff who keep `Prisoner` entities under control with lethal force.
 
 ##Definition
 
@@ -30,6 +31,8 @@ Unlike most other prison staff, armed guards don't get tired.
 Armed guards can be assigned to patrols and deployed to rooms.
 
 ##[Scripting](Object Scripting Guide)
+
+`ArmedGuard` entities expose the following [Properties](Object Properties):
 
 * - [`.Age`](obj.Age) - not checked
 * [`.AnimateRotation`](obj.AnimateRotation)
@@ -64,6 +67,8 @@ Armed guards can be assigned to patrols and deployed to rooms.
 * [`.Walls`](obj.Walls)
 * - [`.Weight`](obj.Weight) - not checked
 * - [`.WorldObject`](obj.WorldObject) - always returns nil
+
+They also expose the usual [Methods](Object Methods).
 
 ##Example Mods
 
