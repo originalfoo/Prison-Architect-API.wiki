@@ -72,7 +72,7 @@ For each object found, a global variable will be created (it's name is based on 
 
 Note: The global variables mentioned above seem transient in nature, and usually only persist for a few frames (or maybe until the associated map object is removed from the map). They certainly don't persist the save-load cycle.
 
-If using a `Properties`-based search, you should first consider the performance impacts. Even if you want to find multiple object types, it's often best to do multiple searches simply because fewer objects will be returned overall. If you do use the `Properties`-based approach, consider limiting your search to just a few tiles. Note also that the `Properties`-based approach will potentially also return unknown object types, for example objects defined by other mods, and maybe even hitherto unknown vanilla objects.
+If using a `Properties`-based search, you should first consider the performance impacts. Even if you want to find multiple object types, it's often best to do multiple searches simply because fewer objects will be returned overall. If you do use the `Properties`-based approach, consider limiting your search range to just a few tiles. Note also that the `Properties`-based approach will potentially also return unknown object types, for example objects defined by other mods and maybe even hitherto unknown vanilla objects.
 
 ##See Also
 
