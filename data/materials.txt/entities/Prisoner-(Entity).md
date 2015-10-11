@@ -13,9 +13,9 @@ The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 * [`BlockedBy`](BlockedBy) `Wall`
 * [`BlockedBy`](BlockedBy) `StaticObject`
 * [`BlockedBy`](BlockedBy) `UtilityStation`
-* [`Sprite`] `Prisoner`
-* [`Properties`] `Entity`
-* [`Properties`] `DoesNotTire`
+* [`Sprite`](Sprite) `Prisoner`
+* [`Properties`](Properties) `Entity`
+* [`Properties`](Properties) `DoesNotTire`
 
 ##[Scripting](Object Scripting Guide)
 
