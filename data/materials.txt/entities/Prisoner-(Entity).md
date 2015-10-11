@@ -56,7 +56,7 @@ Prisoner entities are known to have at least the following properties:
 * [`.PlayerOrderPos`](obj.PlayerOrderPos)
 * [`.Pos`](obj.Pos)
 * - [`.RestState`](obj.RestState) - possibly only guard staff?
-* [`.Slot0..7`](obj.Slot0..7) - note: unreliable on entities
+* - [`.Slot0..7`](obj.Slot0..7) - unreliable on entities (can crash game)
 * - [`.Station`](obj.Station) - possibly only guard staff?
 * [`.StatusEffects`](obj.StatusEffects)
 * [`.SubType`](obj.SubType)
