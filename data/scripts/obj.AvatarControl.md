@@ -4,7 +4,7 @@ In escape mode, this property of `Prisoner` and `Avatar` entity objects indicate
 
 ##Syntax
 
-```
+```lua
 local userCanControl = entity.AvatarControl -- boolean
 
 Prisoner.AvatarControl = [true|false] -- not tested
