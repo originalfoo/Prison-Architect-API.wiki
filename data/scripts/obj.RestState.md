@@ -8,6 +8,8 @@ Defines whether an [Entity](Entities) is rested, needs rest, or is resting.
 
 This property is not present on entities which have `Properties DoesNotTire` in their `materials.txt` definition.
 
+> Note: Prisoners rest requirements are handled by their `Needs.Sleep` which gradually increases throughout the day, and can be decreased by suitable needs providers (namely, a `Bed`).
+
 ##Syntax
 
 ```lua
@@ -38,8 +40,6 @@ end
 * [Tired Armed Guards](http://steamcommunity.com/sharedfiles/filedetails/?id=497223473)
 
 ##Notes
-
-> Prisoners rest requirements are handled by their `Needs.Sleep` which gradually increases throughout the day, and can be decreased by suitable needs providers (namely, a `Bed`).
 
 When the `Energy` value of an entity drops to a certain point, the entity will become "Tired" and its `RestState` will be set to `'RestStateRequired'`.  It's not yet known which `Energy` values relate to which `RestState` values, or whether the two properties can be used independently of each other.
 
