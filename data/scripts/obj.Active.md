@@ -20,6 +20,8 @@ Values:
 * `false` - the camera is inactive
 * `nil` - the object is not a CCTV camera
 
+> Not yet tested to see what happens when setting the property - does it actually change camera state or is it quickly overwritten by internal game code?
+
 ##Example
 
 ```lua
@@ -35,14 +37,28 @@ end
 
 ##Notes
 
-While active, the camera will rotate from side to side (the rotation being limited by adjacent walls) and the fog of war will be cleared for up to 20 tiles in front of the camera. While inactive, the camera will remain stationary and will not clear the fog of war.
+While active:
 
-> Not yet tested to see what happens when setting the property - does it actually change camera state or is it quickly overwritten by internal game code?
+* The camera will rotate in the direction (and speed?) specified by it's `RotateDir` property.
+ * It will clear the "fog of war" for up to 20 tiles within it's cone of view (something like a 30° arc emanating from the camera).
+ * The rotation arc is limited by adjacent `Walls` and is periodically refreshed based on `WallCheckTimer`.
+ * When the camera reaches the limit of its arc, its `RotateDir` will be updated to make it rotate in the opposite direction.
+
+While inactive:
+
+* It will not clear the fog of war
+* It will not rotate
+
+In the base game, the camera must have one or more incoming `Connections` from a monitor; if any of the connections are `Triggered`, the camera will be active.
+
+To prevent users from simply connecting a switch or other logic signal to the camera in order to activate it, it must be `Triggered` (and thus activated) with a value of `5`.
 
 ##See Also
 
 * [`obj.Or`](obj.Or)
 * [`obj.RotateDir`](obj.RotateDir)
+* [`obj.Triggered`](obj.Triggered)
 * [`obj.WallCheckTimer`](obj.WallCheckTimer)
 * [`obj.Walls`](obj.Walls)
 * [`Cctv` (object)](Cctv \(object\))
+* [`CctvMonitor` (object)](CctvMonitor \(object\))
