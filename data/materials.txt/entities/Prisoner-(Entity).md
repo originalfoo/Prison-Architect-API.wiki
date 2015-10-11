@@ -6,13 +6,13 @@ This entity object represents a prisoner, and has a vast array of properties.
 
 The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 
-```
-# Taken from PA v1.0
+* [`Name`](Name) `Prisoner`
+* [`MoveSpeedFactor`](MoveSpeedFactor) 0.500000
+* [`Toughness`](Toughness) 20.0000
+* [`RenderDepth`](RenderDepth) 2
 
+```
 BEGIN Object     
-    Name                 Prisoner  
-    MoveSpeedFactor      0.500000  
-    Toughness            20.0000  
     RenderDepth          2  
     BlockedBy            Wall  
     BlockedBy            StaticObject  
