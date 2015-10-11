@@ -1,1 +1,1 @@
-stub
+Found on any Entity object that doesn't have the `DoesNotTire` property, this property indicates whether the entity is tired, resting or rested.
