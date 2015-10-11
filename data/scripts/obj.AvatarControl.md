@@ -2,13 +2,12 @@
 
 ##Overview
 
-In escape mode, this property of `Prisoner` and `Avatar` entity objects indicates whether the end-user has or can control them.
+In escape mode, this property of `Prisoner` and `Avatar` entity objects indicates whether the end-user has or can control them. This is only possible in escape mode, it does not work in sandbox mode (thanks to Dubpub for testing).
 
 ##Syntax
 
 ```lua
 local userCanControl = entity.AvatarControl -- boolean
-
 ```
 
 Values:
@@ -20,6 +19,20 @@ Values:
 Setting the value of this property generally has no effect, other than sometimes crashing the game (eg. if you try setting it on a `Warden` object). As such it should be treated as a read-only property.
 
 ##Example
+
+```
+-- find player-controllable prisoners
+
+local prisoners = this.GetNearbyObjects( 'Prisoner', 100000 )
+
+local controllable = {} -- to store the list
+
+for prisoner in next, prisoners do
+  if prisoner.AvatarControl then
+    controllable[ #controllable + 1 ] = prisoner
+  end
+end
+```
 
 ##Notes
 
