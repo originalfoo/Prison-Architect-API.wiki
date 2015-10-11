@@ -65,7 +65,7 @@ The following properties seem to apply to the entity:
 * [`PlayerOrderPos`](obj.PlayerOrderPos)
 * [`Pos`](obj.Pos)
 * [`RestState`](obj.RestState)
-* [`Slot0..7`](obj.Slot0..7)
+* - [`Slot0..7`](obj.Slot0..7) - unreliable, may crash game if used
 * - [`Station`](obj.Station) - not sure?
 * [`SubType`](obj.SubType)
 * - [`TargetObject`](obj.TargetObject) - not sure?
