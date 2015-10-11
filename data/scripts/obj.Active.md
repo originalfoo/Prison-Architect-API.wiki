@@ -9,9 +9,9 @@ This property seems specific to [CCTV cameras](Cctv \(object\)) and indicates wh
 ##Syntax
 
 ```lua
-local state = someCamera.Active
+local state = someCCTV.Active
 
-someCamera.Active = [true|false] -- untested
+someCCTV.Active = [true|false] -- untested
 ```
 
 Values:
