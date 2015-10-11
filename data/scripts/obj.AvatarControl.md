@@ -1,3 +1,5 @@
+> Setting the value of this property can crash the game
+
 ##Overview
 
 In escape mode, this property of `Prisoner` and `Avatar` entity objects indicates whether the end-user has or can control them.
@@ -7,7 +9,6 @@ In escape mode, this property of `Prisoner` and `Avatar` entity objects indicate
 ```lua
 local userCanControl = entity.AvatarControl -- boolean
 
-Prisoner.AvatarControl = [true|false] -- not tested
 ```
 
 Values:
@@ -15,6 +16,8 @@ Values:
 * `true` - the player has or can control the entity
 * `false` - the player cannot control the entity
 * `nil` - equivalent meaning to `false`
+
+Setting the value of this property generally has no effect, other than sometimes crashing the game. As such it should be treated as a read-only property.
 
 ##Example
 
