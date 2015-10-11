@@ -53,6 +53,7 @@ In the base game, the camera must have one or more incoming `.Connections` from 
 
 ##See Also
 
+* [`obj.Connections`](obj.Connections)
 * [`obj.Or`](obj.Or)
 * [`obj.RotateDir`](obj.RotateDir)
 * [`obj.Triggered`](obj.Triggered)
