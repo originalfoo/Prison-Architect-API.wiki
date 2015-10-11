@@ -22,7 +22,7 @@ If the property becomes `nil` (which can *sometimes* happen if the targeted obje
 
 ##See Also
 
-* [`obj.Attacking`](obj.Attacking)
+* [`obj.Attacker`](obj.Attacker)
 * [`obj.Damage`](obj.Damage)
 * [`Prisoner` (Entity)](Prisoner \(Entity\))
 * [`Guard` (Entity)](Prisoner \(Guard\))
