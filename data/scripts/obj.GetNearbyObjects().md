@@ -1,17 +1,17 @@
 ##Overview
 
-This method is available on all map objects (see [Game Objects] for a complete list) and can be used to search for external objects of any type within a defined range of the object that initiates the search.
+This method is available on all [Scriptable Objects](Scriptable Objects) and can be used to search for external objects of any type within a defined range of the object that initiates the search.
 
 ##Syntax
 
 ```lua
-local results = someObj.GetNearbyObjects( cirteria, range )
+local results = someObj.GetNearbyObjects( 'cirteria', range )
 ```
 
 Where:
 
 * `someObj` is a map object and is used as the origin point of the search
-* `criteria` is a string defining either
+* `'criteria'` is a string defining either:
  * an object type (defined by the `Name` property in `materials.txt`, see [Game Objects](Game Objects) for a list)
  * an object property (any valid `Properties` value from `materials.txt`)
 * `range` is a number defining the distance from `someObj` that is searched (probably a square region)
