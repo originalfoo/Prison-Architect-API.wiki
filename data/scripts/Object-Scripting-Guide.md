@@ -75,51 +75,7 @@ end
 
 The `Delay` (update interval) is defined in terms of game seconds (where each second is equivalent to a prison minute). Try and make `Delay` as big as possible, as that will minimise CPU load and performance issues.
 
-## Save-Load Cycle
 
-When a savegame is loaded, all the scripting environments are reinitialised from scratch, almost as if your objects had only just been placed on the map. The notable difference is that the `Create()` event is not called.
-
-To deal with restoring your script state, you can do some trickery with the `Update()` event - or more specifically the function that handles it. Here's an example:
-
-```lua
--- despam Update
-local Now   = Game.Time
-local Delay = 2 -- game seconds = prison minutes
-local Ready = Now() + Delay
-
-function Create() -- called once when your object is first placed on map
-
-  -- your code here
-
-  -- replace Update() with RecurringUpdate()
-  _G.Update = _G.RecurringUpdate
-  _G.RecurringUpdate = nil
-end
-
-function Update() -- called once when savegame is loaded
-
-  -- your code here
-
-  -- replace Update() with RecurringUpdate()
-  _G.Update = _G.RecurringUpdate
-  _G.RecurringUpdate = nil
-end
-
-function RecurringUpdate() -- called repeatedly, every frame
-  if Now() > Ready then
-
-    -- your code here
-
-    Ready = Now() + Delay
-  end
-end
-```
-
-The code sample above is a great template for your scripts:
-
-* `Create()` is called only once, when your object is first placed on map
-* `Update()` is called once, whenever a save game is loaded
-* `RecurringUpdate()` is called repeatedly thereafter, and it's despammed to minimise performance impacts
 
 ## Additional Performance Tricks
 
