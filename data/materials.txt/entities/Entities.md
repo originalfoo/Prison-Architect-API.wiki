@@ -2,6 +2,8 @@
 
 Entity objects define all the people in your prison, including staff, prisoners, contractors and call-in services.
 
+Standard game entities are listed in the sidebar -->
+
 ## [materials.txt](materials.txt)
 
 All entities are defined in [`materials.txt`](materials.txt).
