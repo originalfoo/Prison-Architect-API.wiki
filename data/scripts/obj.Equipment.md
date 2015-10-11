@@ -78,4 +78,4 @@ The numeric values may change if materials.txt is edited (it's not clear what wi
 * [obj.Carrying](obj.Carrying)
 * [obj.Slot0..7](obj.Slot0..7)
 * [obj.Contents](obj.Contents)
-* [Entity Objects](Entity Objects)
+* [Entities](Entities)
