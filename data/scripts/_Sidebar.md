@@ -21,6 +21,7 @@
 * [`AnimateRotation`](obj.AnimateRotation)
 * [`AnimateVelocity`](obj.AnimateVelocity)
 * [`Attacker`](obj.Attacker)
+* [`AvatarControl`](obj.AvatarControl)
 * [`BodyArmour`](obj.BodyArmour)
 * [`BoilingPoint`](obj.BoilingPoint)
 * [`Carried`](obj.Carried)
