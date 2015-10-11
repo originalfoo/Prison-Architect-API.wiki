@@ -27,8 +27,8 @@ The age of a tree is used to determine which [SubType](obj.SubType) (sprite) is 
 
 ##See Also
 
-* [`obj.Garbage`](obj.Garbage)
-* [`obj.Weight`](obj.Weight)
+* [`.Garbage`](obj.Garbage)
+* [`.Weight`](obj.Weight)
 * [`Garbage` (Object)](Garbage \(Object\))
 * [`Prisoner` (Entity)](Prisoner \(Entity\))
 * [`Tree` (Object)](Tree \(Object\))
