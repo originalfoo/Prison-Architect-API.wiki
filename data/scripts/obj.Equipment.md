@@ -7,9 +7,21 @@ This property is specific to Entity objects and indicates what type of equipment
 
 ##Syntax
 
+```lua
+local equipped = someObj.Equipment -- string
+
+someObj.Equipment = <number> -- PA Bug 9969
+```
+
+Values:
+
+* See "Notes" section below.
+
 ##Example
 
 ##Notes
+
+In the game it seems that entities (such as Workman, Guard, etc) can be equipped with more than one item, yet the property only relates to a single item (PA Bug 10170).
 
 The standard equipment available in the game includes:
 
@@ -70,7 +82,7 @@ The standard equipment available in the game includes:
 55. `'Soap'`
 56. `'Photo'`
 
-The numeric values may change if materials.txt is edited (it's not clear what will happen in this scenario). A value of `0` seems to remove any equipment (is it dropped? - not tested) and a value of 57 or above seems to leave the entity with their arms out holding some imaginary invisible object.
+The numeric values may change if `materials.txt` is edited (it's not clear what will happen in this scenario). A value of `0` seems to remove any equipment (is it dropped? - not tested) and a value of `57` or above seems to leave the entity with their arms out holding some imaginary invisible object.
 
 ##See Also
 
