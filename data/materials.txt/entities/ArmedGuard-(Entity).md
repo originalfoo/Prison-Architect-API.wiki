@@ -76,8 +76,8 @@ They also expose the usual [Methods](Object Methods).
 
 ##See Also
 
+* [`Dog` (Entity)](Dog \(Entity\))
 * [`Guard` (Entity)](Guard \(Entity\))
 * [`DogHandler` (Entity)](DogHandler \(Entity\))
-* [`Dog` (Entity)](Dog \(Entity\))
 * [`RiotGuard` (Entity)](RiotGuard \(Entity\))
 * [`Soldier` (Entity)](Soldier \(Entity\))
