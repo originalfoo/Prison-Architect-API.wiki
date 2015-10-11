@@ -31,7 +31,39 @@ Armed guards can be assigned to patrols and deployed to rooms.
 
 ##[Scripting](Object Scripting Guide)
 
-?
+* - [`.Age`](obj.Age) - not checked
+* [`.AnimateRotation`](obj.AnimateRotation)
+* [`.AnimateVelocity`](obj.AnimateVelocity)
+* - [`.Attacker`](obj.Attacker) - not checked
+* [`.BodyArmour`](obj.BodyArmour)
+* [`.Carried`](obj.Carried)
+* [`.CarrierId`](obj.CarrierId)
+* [`.Carrying`](obj.Carrying)
+* [`.Damage`](obj.Damage)
+* [`.Dest`](obj.Dest)
+* [`.Energy`](obj.Energy)
+* [`.Equipment`](obj.Equipment)
+* [`.FollowerId`](obj.FollowerId)
+* [`.Gang`](obj.Gang) - always in gang `0` (white)
+* [`.Id`](obj.Id)
+* [`.JobId`](obj.JobId)
+* [`.Name`](obj.Name)
+* - [`.Office`](obj.Office) - not checked
+* [`.Or`](obj.Or)
+* [`.Patrol`](obj.Patrol)
+* [`.PlayerOrderPos`](obj.PlayerOrderPos)
+* [`.Pos`](obj.Pos)
+* [`.RestState`](obj.RestState)
+* - [`.Slot0..7`](obj.Slot0..7) - unreliable on entities, may crash game
+* [`.Station`](obj.Station)
+* [`.SubType`](obj.SubType)
+* - [`.TargetObject`](obj.TargetObject) - not checked
+* [`.Tooltip`](obj.Tooltip)
+* [`.Type`](obj.Type)
+* [`.Vel`](obj.Vel)
+* [`.Walls`](obj.Walls)
+* - [`.Weight`](obj.Weight) - not checked
+* - [`.WorldObject`](obj.WorldObject) - always returns nil
 
 ##Example Mods
 
