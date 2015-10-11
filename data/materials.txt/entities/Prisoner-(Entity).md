@@ -19,7 +19,7 @@ The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 
 ##[Scripting](Object Scripting Guide)
 
-Prisoner entities are known to have at least the following properties:
+Prisoner entities expose the following [Properties](Object Properties):
 
 * [`.Age`](obj.Age)
 * [`.AnimateRotation`](obj.AnimateRotation)
@@ -62,7 +62,7 @@ Prisoner entities are known to have at least the following properties:
 * - [`.Weight`](obj.Weight) - not sure?
 * - [`.WorldObject`](obj.WorldObject) - doesn't seem to do anything
 
-Several [Methods](Methods) are also exposed.
+They also expose the usual [Methods](Object Methods)
 
 ## See Also
 
