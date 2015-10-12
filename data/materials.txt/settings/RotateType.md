@@ -39,7 +39,7 @@ The setting must be put inside a `Sprite` block:
 
 In the following examples, we will focus on what the actual sprite images look like inside the `sprites.png` file, and what the results are when placed on the map in the 4 available rotations.
 
-`RotateType 0`:
+#### RotateType 0:
 
 ![RotateType 0 Sprite](./data/materials.txt/settings/RotateType0Sprite.png)
 
