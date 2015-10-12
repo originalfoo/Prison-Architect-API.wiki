@@ -5,9 +5,12 @@
 
 * [`Name`](Name) `<id>`
 * [`BlockedBy`](BlockedBy)
- * `Wall`
+ * `Cable` (power not wire)
+ * `LargePipe`
+ * `SmallPipe`
  * `StaticObject`
  * `UtilityStation`
+ * `Wall`
 * [`Equipment`](Equipment) `<id>`
 * [`Group`](Group) `<id>`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
