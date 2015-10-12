@@ -4,7 +4,7 @@ The `Price` setting defines the cost or revenue associated with whatever is bein
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 ```
     Price <value>
