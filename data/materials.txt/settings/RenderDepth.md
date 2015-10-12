@@ -30,9 +30,9 @@ Almost everything uses layer `2`:
 
 ##Notes
 
-Layer 2 is where the prisoners are so anything lower is under them, anything higher is above them.
+Layer `2` is where the prisoners and most other things are; anything lower is under them, anything higher is above them.
 
-Anything on layer 2 or below will generate a shadow; anything above wont.
+Anything on layer `2` or below will generate a shadow; anything above wont.
 
 ##See Also
 
