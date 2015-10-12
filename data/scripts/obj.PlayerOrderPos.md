@@ -50,6 +50,8 @@ end
 
 ##Notes
 
+Respects [`BlockedBy`](BlockedBy) restrictions.
+
 This property can be extremely useful for debugging pathfinding of custom entities due to the fact that it illustrates their path.
 
 To send an entity to a location without showing the path, use `this.NavigateTo()` or `Object.NavigateTo()`.
