@@ -9,6 +9,7 @@
  * `StaticObject`
  * `UtilityStation`
 * [`Equipment`](Equipment) `<id>`
+* [`Group`](Group) `<id>`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
 * [`Price`](Price) `<number>`
 * [`Properties`](Properties)
