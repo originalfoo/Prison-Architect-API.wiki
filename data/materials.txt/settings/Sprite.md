@@ -25,7 +25,7 @@ If referring to a `sprites.png`, it can be used multiple times, once per sprite 
 ```
     BEGIN Sprite
         x <x> y <y> w <w> h <h>
-        RotateType <rotateType>
+        RotateType <mode>
         BEGIN Marker
             x <mY> y <mX>
             orientation.x <orX> orientation.y <orY>
@@ -33,6 +33,13 @@ If referring to a `sprites.png`, it can be used multiple times, once per sprite 
         END
     END
 ```
+
+Where:
+
+* `<x>` and `<y>` are offset counts in `32px` steps from the top-left of the file `(0, 0)`, which define the top-left of the south-facing part of your sprite `(<x>, <y>)` in your `sprites.png`
+* `<w>` and `<h>` are offset counts in `32px` steps from `(<x>, <y>)` that define the bottom-left of the south-facing part of your sprite `(<x>+<w>, <y>+<h>)` in your `sprites.png`
+* `RotateType` is optional, for more details see [`RotateType`](RotateType)
+* `Marker` block is optional, for more details see [`Marker`](Marker)
 
 ##Examples
 
