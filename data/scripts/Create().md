@@ -24,5 +24,5 @@ end
 
 * [`Update()`](Update\(\))
 * [`Object.Spawn()`](Object.Spawn\(\))
-* [Events](Object Events)
-* [Save-Load Cycle](Save-Load Cycle Guide)
+* [Object Events](Object Events)
+* [Save-Load Cycle Guide](Save-Load Cycle Guide)
