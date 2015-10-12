@@ -6,7 +6,7 @@ The `Equipment` setting defines what equipment an [Entity](Entities) is carrying
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 ```
     Equipment <id>
