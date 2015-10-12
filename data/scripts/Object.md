@@ -6,7 +6,7 @@ The notable exception is [`Object.Spawn()`](Object.Spawn\(\)) which is incredibl
 
 ##Methods
 
-The only time methods of the `Object` global should be used is when referencing objects by name (or when you want to spawn an object). In all other circumstances use the [Object Methods](Object Methods).
+The only time methods of the `Object` global should be used is when referencing objects by name (or when you want to spawn an object). In all other circumstances use the [Object Methods](Object Methods) instead.
 
 * [`Object.ApplyVelocity()`](Object.ApplyVelocity\(\))
 * [`Object.ClearRouting()`](Object.ClearRouting\(\))
