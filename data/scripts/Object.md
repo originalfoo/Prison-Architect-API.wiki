@@ -4,9 +4,9 @@ The `Object` global provides a small library of methods, most of which can be mo
 
 The notable exception is [`Object.Spawn()`](Object.Spawn\(\)) which is incredibly useful.
 
-The only time methods of the `Object` global should be used is when referencing objects by name. In all other circumstances use the [Object Methods](Object Methods).
-
 ##Methods
+
+The only time methods of the `Object` global should be used is when referencing objects by name (or when you want to spawn an object). In all other circumstances use the [Object Methods](Object Methods).
 
 * [`Object.ApplyVelocity()`](Object.ApplyVelocity\(\))
 * [`Object.ClearRouting()`](Object.ClearRouting\(\))
