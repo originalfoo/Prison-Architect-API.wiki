@@ -21,7 +21,7 @@ Where `<property>` can be one (per use) of the following:
 
 ##Example
 
-A `Guard` should (must?) be a member of `Staff` and all people must be an `Entity`. Oh, and this one `DoesNotTire`. He's an unstoppable machine!
+A `Guard` should (must?) be a member of `Staff` and all people must (should?) be an `Entity`. Oh, and this one `DoesNotTire`. He's an unstoppable machine!
 
 ```
     Properties Entity
