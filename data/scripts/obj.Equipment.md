@@ -87,8 +87,9 @@ The numeric values may change if `materials.txt` is edited (it's not clear what 
 
 ##See Also
 
-* [obj.BodyArmour](obj.BodyArmour)
-* [obj.Carrying](obj.Carrying)
-* [obj.Slot0..7](obj.Slot0..7)
-* [obj.Contents](obj.Contents)
+* [`.BodyArmour`](obj.BodyArmour)
+* [`.Carrying`](obj.Carrying)
+* [`.Slot0..7`](obj.Slot0..7)
+* [`.Contents`](obj.Contents)
 * [Entities](Entities)
+* [Equipment](Equipment) (`materials.txt`)
