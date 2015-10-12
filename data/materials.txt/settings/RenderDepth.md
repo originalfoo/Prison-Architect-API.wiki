@@ -1,6 +1,6 @@
 ##Overview
 
-The `RenderDepth` setting determines which layer the object will be rendered in on the map.
+The `RenderDepth` setting determines which layer the object will be rendered in when it appears on the map.
 
 ##Syntax
 
