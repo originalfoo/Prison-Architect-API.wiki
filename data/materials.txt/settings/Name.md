@@ -4,7 +4,7 @@ The `Name` setting is **mandatory** and must be specified for all definitions. I
 
 ##Syntax
 
-This mandatory setting is used in `materials.txt` and must be within a definition block. It can appear only once per definition block.
+This mandatory setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 ```
     Name <id>
