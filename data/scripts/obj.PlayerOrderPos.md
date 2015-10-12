@@ -1,8 +1,30 @@
+>Further investigation required
+
 ##Overview
 
-This property allows you to simulate the user left-clicking on an [Entity object](Entities) and then right-clicking on the map to order it to that position. A green line will be shown on the map indicating the path the entity will take.
+This property is specific to [Entities](Entities) and causes them to move to a new location whilst highlighting the remainder of the route to that location.
 
 ##Syntax
+
+```
+local dest = someEntity.PlayerOrderPos -- {x,y}
+
+local x = someEntity.PlayerOrderPos.x
+local y = someEntity.PlayerOrderPos.y
+
+someEntity.PlayerOrderPos.x = <number>
+someEntity.PlayerOrderPos.y = <number>
+```
+
+Values:
+
+* `.PlayerOrderPos` will either be:
+ * A table with `.x` and `.y` properties
+ * `nil` if not applicable (eg. not an entity, or entity not currently using `.PlayerOrderPos`)
+* `.PlayerOrderPos.x` is the x co-ordinate of the destination
+* `.PlayerOrderPos.y` is the y co-ordinate of the destination
+
+> Need to test what happens once entity reaches destination - does `.PlayerOrderPos` get deleted, or just it's `.x` and `.y` properties (or do they get set to `nil` or `-1` etc)?
 
 ##Example 1
 
