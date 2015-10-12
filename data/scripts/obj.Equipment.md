@@ -1,4 +1,4 @@
-> Were you looking for the [`Equipment`](Equipment) `materials.txt` setting?
+> Were you looking for [`Equipment`](Equipment) (`materials.txt` setting)?
 >
 > [PA Bug 9969](http://bugs.introversion.co.uk/view.php?id=9969), [PA Bug 10170](http://bugs.introversion.co.uk/view.php?id=10170)
 
