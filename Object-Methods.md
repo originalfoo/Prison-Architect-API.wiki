@@ -15,4 +15,4 @@ All [Scriptable Objects](Scriptable Objects) expose the following methods:
 
 * [Object](Object) - contains alternate versions of the methods listed above
 * [Object.Spawn()](Object.Spawn\(\)) - spawn a new object
-* [Properties](Properties) - properties exposed by scriptable objects
+* [Object Properties](Object Properties) - properties exposed by scriptable objects
