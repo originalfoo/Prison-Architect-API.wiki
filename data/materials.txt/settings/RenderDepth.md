@@ -18,7 +18,7 @@ Where <layer> is a number:
 * `3` - Ceiling (eg. lights, cctv)
 * `4` - Airspace (rarely used)
 
-If not specified, a default `RenderDepth` of `?` is used. (need to check)
+If not specified, a default `RenderDepth` of `(need to check)` is used. (need to check)
 
 ##Example
 
@@ -31,6 +31,8 @@ Almost everything uses layer 2:
 ##Notes
 
 Layer 2 is where the prisoners are so anything lower is under them, anything higher is above them.
+
+Anything on layer 2 or below will generate a shadow; anything above wont.
 
 ##See Also
 
