@@ -10,6 +10,8 @@ The setting is used in `materials.txt` and must be within a definition block. It
     BlockedBy <group>
 ```
 
+Where `<group>` is any valid [`Group`](Group) used in `materials.txt`.
+
 ##Examples
 
 Most objects are blocked by `Wall`, `StaticObject` and `UtilityStation` groups, so you'll see this a lot:
