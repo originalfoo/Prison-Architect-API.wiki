@@ -14,10 +14,17 @@ Where `<property>` can be one (per use) of the following:
 
 * `Administrator` - Entities only: Require an `Office` (Room) to work from
 * `DoesNotTire` - Entities only: Never get tired, never need rest
+* `DontAvoid`
+* `Electrical`
 * `Entity` - The object is an Entity (person)
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
+* `Processor`
+* `RoomSpecific` - Objects only: Auto-hide on Objects menu until suitable room in view
 * `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
 * `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
+* `SaticObject`
+* `Utility`
+* `Wired`
 
 ##Example
 
