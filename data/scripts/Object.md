@@ -1,6 +1,6 @@
 ##Overview
 
-The `Object` global provides a small library of methods, most of which have better alternatives for common use.
+The `Object` global provides a small library of methods, most of which can be more easily accessed as [Object Methods](Object Methods).
 
 The notable exception is [`Object.Spawn()`](Object.Spawn\(\)) which is incredibly useful.
 
