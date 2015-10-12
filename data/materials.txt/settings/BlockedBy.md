@@ -32,7 +32,7 @@ In the case of [Entities](Entities) and [Vehicles](Vehicles), `BlockedBy` restri
 
 The `BlockedBy` settings are not exposed to scripts, however they will block movement of scripted objects.
 
-Scripts can, however, search for certain collections of object (see [.GetNearbyObjects()](obj.GetNearbyObjects\(\))) and also search for materials (see [Object.GetMaterial()](Object.GetMaterial\(\))).
+Scripts can, however, search for certain collections of object (see [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\))) and also search for materials (see [`Object.GetMaterial()`](Object.GetMaterial\(\))).
 
 ##See Also
 
