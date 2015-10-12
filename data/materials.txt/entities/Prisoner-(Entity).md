@@ -55,6 +55,7 @@ Prisoner entities expose the following [Properties](Object Properties):
 * [`.StatusEffects`](obj.StatusEffects)
 * [`.SubType`](obj.SubType)
 * [`.TargetObject`](obj.TargetObject)
+* [`.Timer`](obj.Timer)
 * [`.Tooltip`](obj.Tooltip)
 * [`.Type`](obj.Type)
 * [`.Vel`](obj.Vel)
