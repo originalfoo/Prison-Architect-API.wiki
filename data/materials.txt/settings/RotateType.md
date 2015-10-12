@@ -63,9 +63,17 @@ pic
 
 pic
 
-`RotateType 4`:
+#### RotateType 4
 
-pic
+A single forward-facing sprite is defined:
+* `x`,`y` defines the top-left corner of the sprite
+* `w`,`h` defines the bottom-left corner of the sprite
+
+![RotateType 0 Sprite](./data/materials.txt/settings/RotateType0Sprite.png)
+
+Each time the object is rotated on the map, the same sprite is used (without rotation):
+
+![RotateType 0 Rotations](./data/materials.txt/settings/RotateType0Rotations.png)
 
 `RotateType 6`:
 
