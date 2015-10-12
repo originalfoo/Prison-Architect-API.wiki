@@ -39,9 +39,15 @@ The setting must be put inside a `Sprite` block:
 
 In the following examples, we will focus on what the actual sprite images look like inside the `sprites.png` file, and what the results are when placed on the map in the 4 available rotations.
 
-#### RotateType 0:
+#### RotateType 0
+
+A single forward-facing sprite is defined:
+* `x`,`y` defines the top-left corner of the sprite
+* `w`,`h` defines the bottom-left corner of the sprite
 
 ![RotateType 0 Sprite](./data/materials.txt/settings/RotateType0Sprite.png)
+
+Each time the object is rotated on the map, the sprite is rotated through 90°:
 
 ![RotateType 0 Rotations](./data/materials.txt/settings/RotateType0Rotations.png)
 
