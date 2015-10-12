@@ -30,4 +30,4 @@ function Update( elapsedTime )
 end
 ```
 
-All top-level code (such as variable and function declarations) will be run straight away, but to do anything meaningful on an ongoing basis you'll have to use [Events](Events).
+All top-level code (such as variable and function declarations) will be run straight away, but to do anything meaningful on an ongoing basis you'll have to use [Object Events](Object Events).
