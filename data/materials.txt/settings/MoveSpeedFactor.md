@@ -4,8 +4,6 @@
 
 The optional `MoveSpeedFactor` setting is a movement speed multiplier for [Entities](Entities).
 
-When used in an entity definition, it sets the default speed for the entity. When used on any other type of definition, the speed modifier is applied when the entity is carrying or walking on/through/under the equipment, object or material.
-
 ##Syntax
 
 This optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
@@ -25,6 +23,8 @@ Half normal speed:
 ```
 
 ##Notes
+
+When used in an entity definition, it sets the default speed for the entity. When used on any other type of definition, the speed modifier is applied when the entity is carrying or walking on/through/under the equipment, object or material.
 
 It is not clear what the default speed is for entities.
 
