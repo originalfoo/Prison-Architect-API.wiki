@@ -1,4 +1,4 @@
-> This property needs more investigation
+> This property requires further investigation
 >
 > [PA Bug 9969](http://bugs.introversion.co.uk/view.php?id=9969)
 
