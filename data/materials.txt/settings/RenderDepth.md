@@ -7,7 +7,7 @@ The `RenderDepth` setting determines which layer the object will be rendered in 
 The setting is used in `materials.txt` and must be within a definition block. It can be only used once per definition block.
 
 ```
-RenderDepth <layer>
+    RenderDepth <layer>
 ```
 
 Where <layer> is a number:
