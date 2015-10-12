@@ -14,6 +14,8 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 Where `<id>` is a reference to the a piece of `Equipment` defined elsewhere in `materials.txt`.
 
+If not specified the entity defaults to having no equipment.
+
 It can only be used in definitions which also include the [`Properties Entity`](Properties) setting.
 
 ##Example
