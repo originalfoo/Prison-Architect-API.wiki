@@ -10,7 +10,7 @@ This mandatory setting is used in `materials.txt` and must be within a definitio
 
 **`.spritebank` format:**
 
-If referring to a `.spritebank`, it can be used only once per object definition (multiple sprites can be defined in the `.spritebank` file if needed):
+If referring to a `.spritebank`, which is the old and problematic way of doing things, it can be used only once per object definition (multiple sprites can be defined in the `.spritebank` file if needed):
 
 ```
     Sprite <id>
@@ -20,7 +20,7 @@ Where `<id>` is the `Name` of a sprite defined in the relevant `.spritebank` fil
 
 **`sprites.png` format:**
 
-If referring to a `sprites.png`, it can be used multiple times, once per sprite being defined:
+If referring to a `sprites.png`, which is the new and less-problematic way of doing things, it can be used multiple times, once per sprite being defined:
 
 ```
     BEGIN Sprite
