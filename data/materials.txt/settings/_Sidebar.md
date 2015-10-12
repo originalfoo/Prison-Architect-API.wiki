@@ -22,6 +22,8 @@
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`Research`](Research) `<id>`
 * [`Sprite`](Sprite) `<id, or block...>`
+ * `x <offset> y <offset>`
+ * `w <count> h <count>`
  * [`RotateType`](RotateType) `<mode>`
  * [`Marker ...`](Marker)
 * [`SpriteVariants`](SpriteVariants) `<number>`
