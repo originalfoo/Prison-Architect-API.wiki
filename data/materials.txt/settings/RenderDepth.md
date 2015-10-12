@@ -10,7 +10,7 @@ This optional setting is used in `materials.txt` and must be within a definition
     RenderDepth <layer>
 ```
 
-Where <layer> is a number:
+Where `<layer>` is a number:
 
 * `0` - Terrain (eg. grass)
 * `1` - Floor (eg. pressure pads)
