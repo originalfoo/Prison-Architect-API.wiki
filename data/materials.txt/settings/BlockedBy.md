@@ -35,11 +35,11 @@ Most objects are blocked by `Wall`, `StaticObject` and `UtilityStation` groups, 
 
 In the case of [Entities](Entities), `BlockedBy` restricts their placement and movement. For all other object types, `BlockedBy` only affects placement.
 
+Items with [`RenderDepth`](RenderDepth) `3` are not usually blocked by `StaticObject` but are blocked by `UtilityStation` and `Wall`.
+
 ##[Scripting](Object Scripting Guide)
 
-When spawning items with [`Object.Spawn()`](Object.Spawn\(\)), or changing [`.Pos`](obj.Pos), the `BlockedBy` settings are completely ignored.
-
-However, when using `.NavigateTo()` or `.PlayerOrderPos`, the normal restrictions apply.
+When spawning items with [`Object.Spawn()`](Object.Spawn\(\)), or changing [`.Pos`](obj.Pos), the `BlockedBy` settings are completely ignored. However, when using [`.NavigateTo()`](obj.NavigateTo\(\)) or [`.PlayerOrderPos`](obj.PlayerOrderPos), the normal restrictions apply.
 
 Tip: Scripts can search for certain collections of object (see [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\))) and materials (see [`Object.GetMaterial()`](Object.GetMaterial\(\))).
 
