@@ -3,8 +3,7 @@
 
 **Settings:**
 
-<sup>*</sup> = multi-use
-... = `BEGIN..END` block
+> <sup>*</sup> = multi-use \n ... = `BEGIN..END` block
 
 * [`Name`](Name) `<id>`
 * [`BlockedBy`<sup>*</sup>](BlockedBy) `<id>`
