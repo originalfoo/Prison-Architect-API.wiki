@@ -8,23 +8,35 @@ The `RotateType` setting defines how a sprite is rendered when the defined item 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block.
+The setting is used in `materials.txt` and must be within the `Sprite` block within a definition block. The setting can be used only once per `Sprite` block.
 
 ```
-        RotateType <mode>
+    BEGIN Sprite
+        x <x> y <y> w <w> h <h>
+        RotateType 4
+    END
 ```
 
-Where `<mode>` defines the way in which sprites are defined and how they are rendered for various rotations. In most cases you don't need to draw sprites facing in every direction - usually the game can just horizontally or vertically mirror a sprite where needed to 'fill in the gaps'.
+Where:
+* `<x>` and `<y>` define the top-left corner of the south-facing sprite
+ * ...except when `<mode>` is `5` or `6` where they define the top-left corner of the toolbar sprite
+* `<w>` and `<h>` define the bottom-right corner of the south-facing sprite
+ * except when `<mode>` is `5` or `6` where they define the bottom-right corner of the toolbar sprite
+* `<mode>` determines the number of sprites in the set, and how they are used in relation to the south, west, north and east rotations.
+
+In most cases you don't need to draw sprites for every direction - the game can mirror or rotate where needed to 'fill in the gaps' depending on the `RotateType` being used.
 
 The available values for `<mode>` are:
 
-* `0` - front-facing sprite only
-* `1` - front-, back- and left-facing sprites
-* `2` - front- and left-facing sprites
-* `3` - same as `1` but without tilted rotation; front-, back- and left-facing sprites
-* `4` - same as `0` but without auto-rotation; front-facing sprite only
+* `0` - south-facing sprite only
+* `1` - south-, north- and west-facing sprites
+* `2` - south- and west-facing sprites
+* `3` - same as `1` but without tilted rotation
+* `4` - same as `0` but without auto-rotation
 * `5` - same as `6` but `5` isn't currently used
-* `6` - left-, front-, right- and back-facing sprites, with sprite-sized gaps between them, and a `ToolbarSprite` at the end.
+* `6` - west-, south-, east- and north-facing sprites, with sprite-sized gaps between them, and a toolbar sprite at the end
+
+If the setting is omitted, a default of `RotateType 0` is used.
 
 ##Examples
 
@@ -41,13 +53,13 @@ In the following examples, we will focus on what the actual sprite images look l
 
 #### RotateType 0
 
-A single forward-facing sprite is defined:
+A single south-facing sprite is defined:
 * `x`,`y` defines the top-left corner of the sprite
 * `w`,`h` defines the bottom-left corner of the sprite
 
 ![RotateType 0 Sprite](./data/materials.txt/settings/RotateType0Sprite.png)
 
-Each time the object is rotated on the map, the sprite is rotated through 90°:
+Each time the object is rotated on the map, the south-facing sprite is rotated through 90°:
 
 ![RotateType 0 Rotations](./data/materials.txt/settings/RotateType0Rotations.png)
 
@@ -65,13 +77,13 @@ pic
 
 #### RotateType 4
 
-A single forward-facing sprite is defined:
+A single south-facing sprite is defined:
 * `x`,`y` defines the top-left corner of the sprite
 * `w`,`h` defines the bottom-left corner of the sprite
 
 ![RotateType 0 Sprite](./data/materials.txt/settings/RotateType4Sprite.png)
 
-Each time the object is rotated on the map, the same sprite is used (without rotation):
+The south-facing sprite is re-used, without auto-rotation, regardless of how the object is rotated on the map:
 
 ![RotateType 0 Rotations](./data/materials.txt/settings/RotateType4Rotations.png)
 
