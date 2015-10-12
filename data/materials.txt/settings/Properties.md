@@ -4,7 +4,7 @@ The `Properties` setting applies to most types of definition and is used to defi
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used multiple times per definition block, once per each applicable `<property>`.
+This optional setting is used in `materials.txt` and must be within a definition block. It can be used multiple times per definition block, once per each applicable `<property>`.
 
 ```
     Properties <property>
