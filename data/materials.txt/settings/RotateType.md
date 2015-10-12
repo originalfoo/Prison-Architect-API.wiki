@@ -8,7 +8,7 @@ The `RotateType` setting defines how a sprite is rendered when the defined item 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within the `Sprite` block within a definition block. The setting can be used only once per `Sprite` block.
+The setting is used in `materials.txt` and must be within a `Sprite` block within your definition block. The setting can be used only once per `Sprite` block.
 
 ```
     BEGIN Sprite
