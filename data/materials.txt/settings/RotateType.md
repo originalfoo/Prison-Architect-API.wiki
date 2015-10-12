@@ -94,9 +94,9 @@ pic
 
 `RotateType` is a sub-setting of `Sprite`. In order for `RotateType` to work property, the `x`, `y`, `w` and `h` properties of the parent `Sprite` must be correctly defined as illustrated above.
 
-In-game, the default placement of all objects is front-facing. The player can change rotation whilst placing by pressing the `R` key to cycle through the four available rotations: Front (default), Left, Back and Right.
+In-game, the default placement of all objects is south-facing. The player can change rotation whilst placing by pressing the `R` key to cycle through the four available rotations: South (default), west, north and east.
 
-The front-facing sprite is also used as the default `ToolbarSprite`, except when using `RotateType 6` which defines its own `ToolbarSprite` in the last position.
+The south-facing sprite is also used as the default `ToolbarSprite`, except when using `RotateType` `5` or `6` which defines their own toolbar sprite in the last position. The `ToolbarSprite` setting in `materials.txt` can be used to directly specify a toolbar sprite.
 
 > `RotateType 6`, which includes a `ToolbarSprite` could potentially offer a way to define room icons via `sprites.png`? (untested)
 
