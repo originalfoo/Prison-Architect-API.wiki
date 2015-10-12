@@ -32,7 +32,7 @@ The `<id>` value of the `Name` setting is referred to in scripts as the object o
 
 It is most commonly used in relation to functions such as [.GetNearbyObjects()](obj.GetNearbyObjects\(\))), [Object.GetMaterial()](Object.GetMaterial\(\))) and [Object.Spawn()](Object.Spawn\(\))).
 
-It is also exposed by the [`.Type`](obj.Type) property. It is *not* exposed by the [`.Name`](obj.Name) property. This helps make things as confusing as fuck.
+It is also exposed by the [`.Type`](obj.Type) property. It is *not* exposed by the [`.Name`](obj.Name) or [`.Id`](obj.Id) properties. This helps make things as confusing as fuck.
 
 ##See Also
 
