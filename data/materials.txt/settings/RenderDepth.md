@@ -14,7 +14,7 @@ Where <layer> is a number:
 
 * `0` - Terrain (eg. grass)
 * `1` - Floor (eg. pressure pads)
-* `2` - Clutter (eg. all entities, vehicles, and just about everything else)
+* `2` - Entities (eg. all entities & vehicles, most objects & utilities)
 * `3` - Ceiling (eg. lights, cctv)
 * `4` - Airspace (rarely used)
 
