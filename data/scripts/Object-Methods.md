@@ -14,5 +14,6 @@ All [Scriptable Objects](Scriptable Objects) expose the following methods:
 ##See Also
 
 * [Object](Object) - contains alternate versions of the methods listed above
+* [Object.GetMaterial()](Object.GetMaterial\(\)) - get name of material at certain location
 * [Object.Spawn()](Object.Spawn\(\)) - spawn a new object
 * [Object Properties](Object Properties) - properties exposed by scriptable objects
