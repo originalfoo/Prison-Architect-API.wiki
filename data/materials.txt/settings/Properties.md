@@ -15,9 +15,9 @@ Where `<property>` can be one (per use) of the following:
 * `Administrator` - Entities only: Require an `Office` (Room) to work from
 * `DoesNotTire` - Entities only: Never get tired, never need rest
 * `Entity` - The object is an Entity (person)
-* `Guard` - Entities only: The entity is prison security (also gives them Prison Keys)
+* `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
 * `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
-* `Staff` - Entities only: The entity is a member of staff (also gives then Staff Keys)
+* `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
 
 ##Example
 
