@@ -10,9 +10,16 @@ The optional setting is used in `materials.txt` and must be within a definition 
     BlockedBy <group>
 ```
 
-Where `<group>` is any valid [`Group`](Group) used in `materials.txt`.
+Where `<group>` is any valid [`Group`](Group) used in `materials.txt`:
 
-Objects default to not being blocked by anything.
+* `Cable` - the large manually placed power cables
+* `LargePipe`
+* `SmallPipe`
+* `StaticObject`
+* `UtilityStation`
+* `Wall`
+
+If no `BlockedBy` settings are defined, your item defaults to not being blocked by anything.
 
 ##Examples
 
@@ -26,13 +33,15 @@ Most objects are blocked by `Wall`, `StaticObject` and `UtilityStation` groups, 
 
 ##Notes
 
-In the case of [Entities](Entities) and [Vehicles](Vehicles), `BlockedBy` restricts their placement and movement. For all other object types, `BlockedBy` only affects placement.
+In the case of [Entities](Entities), `BlockedBy` restricts their placement and movement. For all other object types, `BlockedBy` only affects placement.
 
 ##[Scripting](Object Scripting Guide)
 
-The `BlockedBy` settings are not exposed to scripts, however they will block movement of scripted objects.
+When spawning items with [`Object.Spawn()`](Object.Spawn\(\)), or changing [`.Pos`](obj.Pos), the `BlockedBy` settings are completely ignored.
 
-Scripts can, however, search for certain collections of object (see [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\))) and also search for materials (see [`Object.GetMaterial()`](Object.GetMaterial\(\))).
+However, when using `.NavigateTo()` or `.PlayerOrderPos`, the normal restrictions apply.
+
+Tip: Scripts can search for certain collections of object (see [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\))) and materials (see [`Object.GetMaterial()`](Object.GetMaterial\(\))).
 
 ##See Also
 
