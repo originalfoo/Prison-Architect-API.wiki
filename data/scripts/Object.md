@@ -1,10 +1,10 @@
 ##Overview
 
-The `Object` global provides a small library of methods, most of which have better alternatives.
+The `Object` global provides a small library of methods, most of which have better alternatives for common use.
 
 The notable exception is [`Object.Spawn()`](Object.Spawn\(\)) which is incredibly useful.
 
-All of the other methods (and a few extras) are exposed as [Object Methods](Object Methods) - which are much easier to use and improve code readability.
+The only time methods of the `Object` global should be used is when referencing objects by name. In all other circumstances use the [Object Methods](Object Methods).
 
 ##Methods
 
@@ -18,3 +18,7 @@ All of the other methods (and a few extras) are exposed as [Object Methods](Obje
 * [`Object.SetProperty()`](Object.SetProperty\(\))
 * [`Object.Sound()`](Object.Sound\(\))
 * [`Object.Spawn()`](Object.Spawn\(\)) - actually useful
+
+##See Also
+
+* [Object Methods](Object Methods) - did we mention this already?
