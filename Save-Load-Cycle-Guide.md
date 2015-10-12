@@ -9,11 +9,11 @@ Your scripts must handle the save-load cycle to prevent strange things happening
 When saving a game, the following data will NOT be stored in the `.prison` file:
 
 * Custom variables of any type (including functions) whether local or global
-* Custom [Properties](Object Properties) that are not one of the following types:
+* Custom [Object Properties](Object Properties) that are _not_ one of the following types:
  * `boolean`
  * `number`
  * `string`
-* Custom [Methods](Object Methods)
+* Custom [Object Methods](Object Methods)
 
 Thus, you must reinitialise all of these when the save is loaded...
 
