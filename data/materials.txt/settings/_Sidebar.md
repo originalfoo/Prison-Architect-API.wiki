@@ -3,32 +3,23 @@
 
 **Settings:**
 
+<sup>*</sup> = multi-use
+
 * [`Name`](Name) `<id>`
-* [`BlockedBy`](BlockedBy)
- * `Cable` (power not wire)
- * `LargePipe`
- * `SmallPipe`
- * `StaticObject`
- * `UtilityStation`
- * `Wall`
+* <sup>*</sup>[`BlockedBy`](BlockedBy) `<id>`
 * [`Equipment`](Equipment) `<id>`
-* [`Group`](Group) `<id>`
+* <sup>*</sup>[`Group`](Group) `<id>`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
 * [`Price`](Price) `<number>`
-* [`Properties`](Properties)
- * `Administrator`
- * `DoesNotTire`
- * `Entity`
- * `Guard`
- * `Scriptable`
- * `Staff`
+* <sup>*</sup>[`Properties`](Properties) `<id>`
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`Research`](Research) `<id>`
-* [`Sprite`](Sprite) `<id, or block...>`
+* [`Sprite`](Sprite) `<id>`
+* <sup>*</sup>[`Sprite ...`](Sprite \(sprites.png\))
  * `x <offset> y <offset>`
  * `w <count> h <count>`
  * [`RotateType`](RotateType) `<mode>`
- * [`Marker ...`](Marker)
+ * <sup>*</sup>[`Marker ...`](Marker)
 * [`SpriteVariants`](SpriteVariants) `<number>`
 * [`Toughness`](Toughness) `<number>`
 * [`ViewRange`](ViewRange) `<number>`
