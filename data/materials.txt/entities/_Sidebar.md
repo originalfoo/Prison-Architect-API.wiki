@@ -1,7 +1,11 @@
 * [Home](Home)
 * [materials.txt](materials.txt)
-* [Game Objects](Game Objects)
+* [Scriptable Objects](Scriptable Objects)
 * **[Entities](Entities)**
+
+**Guides:**
+
+* [Object Scripting](Object Scripting Guide)
 
 **Prisoners:**
 
