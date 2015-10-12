@@ -41,7 +41,9 @@ In the following examples, we will focus on what the actual sprite images look l
 
 `RotateType 0`:
 
-pic
+![RotateType 0 Sprite](RotateType0Sprite.png)
+
+![RotateType 0 Rotations](RotateType0Rotations.png)
 
 `RotateType 1`:
 
