@@ -21,15 +21,9 @@
  * `Staff`
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`Research`](Research) `<id>`
-* [`Sprite`](Sprite) `<id or definition>`
- * `x <offset> y <offset>`
- * `w <count> h <count>`
+* [`Sprite`](Sprite) `<id, or block...>`
  * [`RotateType`](RotateType) `<mode>`
- * [`Marker`](Marker)
-  * `x <pos> y <pos>`
-  * `orientation.x <dir>`
-  * `orientation.y <dir>`
-  * `Index <slotId>`
+ * [`Marker ...`](Marker)
 * [`SpriteVariants`](SpriteVariants) `<number>`
 * [`Toughness`](Toughness) `<number>`
 * [`ViewRange`](ViewRange) `<number>`
