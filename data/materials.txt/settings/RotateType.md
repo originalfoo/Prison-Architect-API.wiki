@@ -14,7 +14,9 @@ The setting is used in `materials.txt` and must be within a definition block.
         RotateType <mode>
 ```
 
-Where `<mode>` defines the way in which sprite rotation is handled:
+Where `<mode>` defines the way in which sprites are defined and how they are rendered for various rotations. In most cases you don't need to draw sprites facing in every direction - usually the game can just horizontally or vertically mirror a sprite where needed to 'fill in the gaps'.
+
+The available values for `<mode>` are:
 
 * `0` - front-facing sprite only
 * `1` - front-, back- and left-facing sprites
@@ -22,7 +24,7 @@ Where `<mode>` defines the way in which sprite rotation is handled:
 * `3` - same as `1` but without tilted rotation; front-, back- and left-facing sprites
 * `4` - same as `0` but without auto-rotation; front-facing sprite only
 * `5` - same as `6` but `5` isn't currently used
-* `6` - left-, front-, right- and back-facing sprites, with sprite-sized gaps between them, and a toolbar sprite at the end.
+* `6` - left-, front-, right- and back-facing sprites, with sprite-sized gaps between them, and a `ToolbarSprite` at the end.
 
 ##Examples
 
@@ -35,7 +37,7 @@ The setting must be put inside a `Sprite` block:
     END
 ```
 
-In the remainder of the examples, we will focus on what the actual sprite images look like inside the `sprites.png` file...
+In the following examples, we will focus on what the actual sprite images look like inside the `sprites.png` file, and what the results are when placed on the map in the 4 available rotations.
 
 `RotateType 0`:
 
