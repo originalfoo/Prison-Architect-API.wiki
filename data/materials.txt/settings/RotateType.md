@@ -13,16 +13,16 @@ The setting is used in `materials.txt` and must be within the `Sprite` block wit
 ```
     BEGIN Sprite
         x <x> y <y> w <w> h <h>
-        RotateType 4
+        RotateType <mode>
     END
 ```
 
 Where:
 * `<x>` and `<y>` define the top-left corner of the south-facing sprite
- * ...except when `<mode>` is `5` or `6` where they define the top-left corner of the toolbar sprite
+ * ...but in `<mode>` `5` or `6` they define top-left corner of toolbar sprite
 * `<w>` and `<h>` define the bottom-right corner of the south-facing sprite
- * except when `<mode>` is `5` or `6` where they define the bottom-right corner of the toolbar sprite
-* `<mode>` determines the number of sprites in the set, and how they are used in relation to the south, west, north and east rotations.
+ * ...but in `<mode>` `5` or `6` they define bottom-right corner of toolbar sprite
+* `<mode>` determines the number of sprites in the set, and how they are used in relation to the south, west, north and east rotations
 
 In most cases you don't need to draw sprites for every direction - the game can mirror or rotate where needed to 'fill in the gaps' depending on the `RotateType` being used.
 
