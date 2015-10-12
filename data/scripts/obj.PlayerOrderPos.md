@@ -50,7 +50,7 @@ end
 
 ##Notes
 
-Respects [`BlockedBy`](BlockedBy) restrictions and [`MoveSpeedFactor`](MoveSpeedFactor) adjustments.
+Respects [`BlockedBy`](BlockedBy), [`DontAvoid`](DontAvoid) and [`MoveSpeedFactor`](MoveSpeedFactor) settings in `materials.txt`.
 
 This property can be extremely useful for debugging pathfinding of custom entities due to the fact that it illustrates their path.
 
