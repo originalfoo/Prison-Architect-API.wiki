@@ -41,9 +41,9 @@ In the following examples, we will focus on what the actual sprite images look l
 
 `RotateType 0`:
 
-![RotateType 0 Sprite](./data/materials.txt/RotateType0Sprite.png)
+![RotateType 0 Sprite](./data/materials.txt/settings/RotateType0Sprite.png)
 
-![RotateType 0 Rotations](./data/materials.txt/RotateType0Rotations.png)
+![RotateType 0 Rotations](./data/materials.txt/settings/RotateType0Rotations.png)
 
 `RotateType 1`:
 
