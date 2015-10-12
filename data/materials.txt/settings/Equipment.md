@@ -1,3 +1,5 @@
+> Were you looking for [`.Equipment`](obj.Equipment) (scripting property)?
+
 ##Overview
 
 The `` setting relates to 
