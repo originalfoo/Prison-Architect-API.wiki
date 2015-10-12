@@ -58,11 +58,10 @@ To send an entity to a location without showing the path, use `this.NavigateTo()
 
 ##See Also
 
-* `obj.Dest`
-* `obj.Or`
-* `obj.Pos`
-* `obj.Vel`
-* `this.ClearRouting()`
-* `this.NavigateTo()`
-* `Object.ClearRouting()`
-* `Object.NavigateTo()`
+* [`.Dest`](obj.Dest)
+* [`.Or`](obj.Or)
+* [`.Patrol`](obj.Patrol)
+* [`.Pos`](obj.Pos)
+* [`.Vel`](obj.Vel)
+* [`.ClearRouting()`](obj..ClearRouting\(\))
+* [`.NavigateTo()`](.NavigateTo\(\))
