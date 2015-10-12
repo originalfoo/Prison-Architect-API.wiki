@@ -22,7 +22,7 @@ If not specified, a default `RenderDepth` of `2` is used. (need to confirm)
 
 ##Example
 
-Almost everything uses layer 2:
+Almost everything uses layer `2`:
 
 ```
     RenderDepth 2 
