@@ -1,0 +1,26 @@
+* [Home](Home)
+* [`materials.txt`](materials.txt)
+
+**Settings:**
+
+* [`Name`](Name) `<id>`
+* [`BlockedBy`](BlockedBy)
+ * `Wall`
+ * `StaticObject`
+ * `UtilityStation`
+* [`Equipment`](Equipment) `<id>`
+* [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
+* [`Price`](Price) `<number>`
+* [`Properties`](Properties)
+ * `Administrator`
+ * `DoesNotTire`
+ * `Entity`
+ * `Guard`
+ * `Scriptable`
+ * `Staff`
+* [`RenderDepth`](RenderDepth) `<number>`
+* [`Research`](Research) `<id>`
+* [`Sprite`](Sprite) `<id>`
+* [`SpriteVariants`](SpriteVariants) `<number>`
+* [`Toughness`](Toughness) `<number>`
+* [`ViewRange`](ViewRange) `<number>`
