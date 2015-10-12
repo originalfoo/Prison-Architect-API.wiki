@@ -1,16 +1,42 @@
 ##Overview
 
-The `` setting relates to 
+The `Properties` setting applies to most types of definition and is used to define some of the more important properties (some of which are only applicable to certain types of definition).
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block.
+The setting is used in `materials.txt` and must be within a definition block. It can be used multiple times per definition block, once per each applicable `<property>`.
 
 ```
+    Properties <property>
+```
+
+Where `<property>` can be one (per use) of the following:
+
+* `Administrator` - Entities only: Require an `Office` (Room) to work from
+* `DoesNotTire` - Entities only: Never get tired, never need rest
+* `Entity` - The object is an Entity (person)
+* `Guard` - Entities only: The entity is prison security (also gives them Prison Keys)
+* `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
+* `Staff` - Entities only: The entity is a member of staff (also gives then Staff Keys)
+
+##Example
+
+A `Guard` should (must?) be a member of `Staff` and all people must be an `Entity`. Oh, and this one `DoesNotTire`. He's an unstoppable machine!
+
+```
+    Properties Entity
+    Properties Staff
+    Properties Guard
+    Properties DoesNotTire
 ```
 
 ##Notes
 
+
+
+##[Scripting](Object Scripting Guide)
+
+The [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\)) method is able to search based on property value, for example you can search for all `Entity` objects, all `Staff` objects and so on.
 ##See Also
 
 * 
