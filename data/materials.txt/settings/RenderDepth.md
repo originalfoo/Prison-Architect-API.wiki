@@ -4,7 +4,7 @@ The `RenderDepth` setting determines which layer the object will be rendered in 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be only used once per definition block.
+This optional setting is used in `materials.txt` and must be within a definition block. It can be only used once per definition block.
 
 ```
     RenderDepth <layer>
@@ -18,7 +18,7 @@ Where <layer> is a number:
 * `3` - Ceiling (eg. lights, cctv)
 * `4` - Airspace (rarely used)
 
-If not specified, a default `RenderDepth` of `(need to check)` is used. (need to check)
+If not specified, a default `RenderDepth` of `2` is used. (need to confirm)
 
 ##Example
 
