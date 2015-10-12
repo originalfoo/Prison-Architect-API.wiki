@@ -5,22 +5,22 @@
 
 **[Guides](Guides):**
 
-* [Lua Basics](Lua Basics)
-* [Save-Load Cycle](Save-Load Cycle)
+* [Lua Basics](Lua Basics Guide)
+* [Save-Load Cycle](Save-Load Cycle Guide)
 
-**[Globals](Globals):**
+**[Globals](Object Globals):**
 
 * [`Game`](Game)
 * [`me`](me)
 * [`Object`](Object)
 * [`this`](this)
 
-**[Events](Events):**
+**[Events](Object Events):**
 
 * [`Create()`](Create\(\))
 * [`Update()`](Update\(\))
 
-**[Methods](Methods):**
+**[Methods](Object Methods):**
 
 * [`.ApplyVelocity()`](obj.ApplyVelocity\(\))
 * [`.ClearRouting()`](obj.ClearRouting\(\))
@@ -31,7 +31,7 @@
 * [`.NavigateTo()`](obj.NavigateTo\(\))
 * [`.Sound()`](obj.Sound\(\))
 
-**[Properties](Properties):**
+**[Properties](Object Properties):**
 
 * [`.Active`](obj.Active)
 * [`.Age`](obj.Age)
@@ -48,14 +48,14 @@
 * [`.CellId`](obj.CellId)
 * [`.CellIdTimer`](obj.CellIdTimer)
 * [`.CloseTimer`](obj.CloseTimer)
-* [`.Connections`](obj.Connections)
+* [`.Connections`](obj.Connections) /!\\
 * [`.Contents`](obj.Contents)
 * [`.Damage`](obj.Damage)
 * [`.Dest`](obj.Dest)
 * [`.Door`](obj.Door)
 * [`.Energy`](obj.Energy)
 * [`.Equipment`](obj.Equipment)
-* [`.ExternalPower`](obj.ExternalPower)
+* [`.ExternalPower`](obj.ExternalPower) /!\\
 * [`.FollowerId`](obj.FollowerId)
 * [`.Gang`](obj.Gang)
 * [`.Garbage`](obj.Garbage)
@@ -68,7 +68,7 @@
 * [`.Name`](obj.Name)
 * [`.Needs`](obj.Needs)
 * [`.Office`](obj.Office)
-* [`.On`](obj.On)
+* [`.On`](obj.On) /!\\
 * [`.Open`](obj.Open)
 * [`.OpenDir`](obj.OpenDir)
 * [`.OpenOnTrigger`](obj.OpenOnTrigger)
@@ -79,7 +79,7 @@
 * [`.Patrol`](obj.Patrol)
 * [`.PlayerOrderPos`](obj.PlayerOrderPos)
 * [`.Pos`](obj.Pos)
-* [`.Powered`](obj.Powered)
+* [`.Powered`](obj.Powered) /!\\
 * [`.Quantity`](obj.Quantity)
 * [`.RemotelyOpenable`](obj.RemotelyOpenable)
 * [`.RestState`](obj.RestState)
@@ -101,5 +101,5 @@
 * [`.WallCheckTimer`](obj.WallCheckTimer)
 * [`.Walls`](obj.Walls)
 * [`.Weight`](obj.Weight)
-* [`.Wired`](obj.Wired)
-* [`.WorldObject`](obj.WorldObject)
+* [`.Wired`](obj.Wired) /!\\
+* [`.WorldObject`](obj.WorldObject) /!\\
