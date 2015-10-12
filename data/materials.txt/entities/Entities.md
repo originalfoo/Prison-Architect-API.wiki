@@ -21,6 +21,7 @@ A list of applicable settings (and common values, where applicable) is shown bel
 * [`Properties`](Properties) `DoesNotTire`
 * **[`Properties`](Properties) `Entity`**
 * [`Properties`](Properties) `Guard`
+* [`Properties`](Properties) `Scriptable` - required if you want to script the entity
 * [`Properties`](Properties) `Staff`
 * **[`RenderDepth`](RenderDepth) `2`**
 * [`Research`](Research)
