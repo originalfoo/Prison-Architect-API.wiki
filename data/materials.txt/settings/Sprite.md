@@ -49,7 +49,7 @@ Where:
     Sprite Janitor
 ```
 
-**`sprites.png` example:**
+**sprites.png example:**
 
 ```
     BEGIN Sprite
