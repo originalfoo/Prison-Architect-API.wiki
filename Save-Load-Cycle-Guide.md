@@ -2,6 +2,8 @@
 
 Your scripts must handle the save-load cycle to prevent strange things happening when a savegame is loaded. In this guide we'll look at what happens when a game is saved and loaded, and then implement a robust solution to dealing with the side-effects.
 
+> This guide assumes you are already familiar with [Object Events](Object Events)
+
 ##Saving
 
 When saving a game, the following data will NOT be stored in the `.prison` file:
