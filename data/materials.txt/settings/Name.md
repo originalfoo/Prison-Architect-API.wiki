@@ -7,7 +7,7 @@ The `Name` setting is **mandatory** and must be specified for all definitions. I
 The setting is used in `materials.txt` and must be within a definition block. It can appear only once per definition block.
 
 ```
-Name <id>
+    Name <id>
 ```
 
 Where `<id>` is the id of the object, eg. `Prisoner` for a prisoner entity.
