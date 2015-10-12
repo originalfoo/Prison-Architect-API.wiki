@@ -91,5 +91,5 @@ The numeric values may change if `materials.txt` is edited (it's not clear what 
 * [`.Carrying`](obj.Carrying)
 * [`.Slot0..7`](obj.Slot0..7)
 * [`.Contents`](obj.Contents)
+* [`Equipment`](Equipment) (in `materials.txt`)
 * [Entities](Entities)
-* [Equipment](Equipment) (`materials.txt`)
