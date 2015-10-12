@@ -4,7 +4,7 @@ The `BlockedBy` setting(s) state which groups of object will block placement or 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can appear multiple times per definition block, once for each [`Group`](Group) as applicable.
+The optional setting is used in `materials.txt` and must be within a definition block. It can appear multiple times per definition block, once for each [`Group`](Group) as applicable.
 
 ```
     BlockedBy <group>
