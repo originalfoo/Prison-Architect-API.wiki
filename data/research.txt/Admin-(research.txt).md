@@ -17,7 +17,7 @@ Where `<entityId>` is the id of a entity defined in [`materials.txt`](materials.
 > * [`Properties`](Properties) [`Staff`](Staff)
 > * [`Properties`](Properties) [`Administrator`](Administrator)
 >
-> For bonus points, give the fucker a Clipboard, because it's a major status symbol amongst administration staff and they will love you long time for it:
+> For bonus points, give the fucker a `Clipboard`, because it's a major status symbol amongst administration staff and they will love you long time for it:
 > 
 > * [`Equipment`](Equipment) `Clipboard`
 
