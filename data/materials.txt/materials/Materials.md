@@ -11,8 +11,8 @@ The following list includes all possible settings applicable to Materials. Bulle
 **`BEGIN Material`**
 
 * **[`Name`](Name) `<materialId>`**
-* [`BlockMovement`](BlockMovement) true|false
-* [`BlockVisibility`](BlockVisibility) true|false
+* [`BlockMovement`](BlockMovement) `true|false`
+* [`BlockVisibility`](BlockVisibility) `true|false`
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`IndoorOutdoor`](IndoorOutdoor) `<mode>`
 * [`MoveCost`](MoveCost) `<number>`
