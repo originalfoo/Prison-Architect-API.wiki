@@ -8,16 +8,18 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 
 ```
-    ...
+    MaxStackSize <number>
 ```
 
-Where:
+Where `<number>` is an integer defining how many units can be put in to the stack.
 
-* 
+A default of `MaxStackSize 0` will be used if the setting is not defined.
 
 ##Example
 
 ##Notes
+
+> Some definitions from the base game have a value of `-1`. Not sure if this has any special significance other than being equivalent to 0?
 
 ##[Scripting](Object Scripting Guide)
 
