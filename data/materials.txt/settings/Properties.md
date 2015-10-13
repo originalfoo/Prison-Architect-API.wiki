@@ -16,6 +16,7 @@ Where `<property>` can be one (per use) of the following:
 * `BlockMovement`
 * `BuiltOnWall`
 * `CanPlaceOnRoad` - Objects only: Can be built on top of roads (eg. `RoadGate`)
+* `CutsceneMarker`
 * `DoesNotTire` - Entities only: Never get tired, never need rest
 * `DontAvoid`
 * `Door` - Objects only: The object is a door
