@@ -42,3 +42,5 @@ In order to complete the research the player must not only spawn the specified e
   * [`Properties`](Properties) [`Administrator`](Administrator)
   * [`Equipment`](Equipment) `Clipboard` - don't forget the clipboard!
 * [Entities](Entities)
+* [`Office` (Room)](Office \(Room\))
+* [`.Office`](obj.Office)
