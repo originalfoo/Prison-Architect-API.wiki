@@ -4,7 +4,7 @@ The `AutoOrderQuantity` setting defines the number of units you want the object 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The conditionally-optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 
 ```
