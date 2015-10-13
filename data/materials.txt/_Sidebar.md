@@ -3,7 +3,8 @@
 * [`data/`](data)
 * **[`materials.txt`](materials.txt)**
 
-**All Settings:**
+
+**Settings:**
 
 > `*` = multi-use per block<br />`...` = `BEGIN...END` block
 
@@ -12,27 +13,38 @@
 * [`AutoOrder`](AutoOrder) [`<objectId>`](Objects)
 * [`AutoOrderQuantity`](AutoOrderQuantity) `<num>`
 * [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
+* [`BlockMovement`](BlockMovement) true|false
+* [`BlockVisibility`](BlockVisibility) true|false
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Equipment`](Equipment) `<equipmentId>`
 * [`Group`](Group) [`<groupId>`](group)
 * [`Height`](Height) `<tiles>`
+* [`IndoorOutdoor`](IndoorOutdoor) `<mode>`
 * [`MadeOf`](MadeOf) `<id>`
 * [`MaxStackSize`](MaxStackSize) `<number>|-1`
+* [`MoveCost`](MoveCost) `<number>`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
 * [`NumSlots`](NumSlots) `<number>`
+* [`NumSprites`](NumSprites) `<number>`
+* [`ObjectRequired`](ObjectRequired) `<consumableId>`
 * [`Price`](Price) `<number>`
 * [`Properties *`](Properties) `<id>`
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`RenderPostOffset`](RenderPostOffset) `<number>`
 * [`RenderPreOffset`](RenderPreOffset) `<number>`
 * [`Research`](Research) [`<researchId>`](Name \(research.txt\))
+* [`SoftEdged`](SoftEdged) `<mode>`
 * [`Sprite`](Sprite) `<spriteId>`
 * [`Sprite ... *`](Sprite \(sprites.png\))
   * `x <offset> y <offset>`
   * `w <offset> h <offset>`
   * [`RotateType`](RotateType) `<mode>`
   * [`Marker ... *`](Marker)
+* [`Sprite0..N ...`](SpriteN)
+  * `x <x> y <y>`
+* [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
 * [`SpriteScale`](SpriteScale) `<number>`
+* [`SpriteType`](SpriteType) `<mode>`
 * [`SpriteVariants`](SpriteVariants) `<number>`
 * [`StackSprite`](StackSprite) `<spriteId>`
 * [`Teleportable`](Teleportable) `true|false`
@@ -44,24 +56,11 @@
   * [`Worker *`](Worker) [`<entityId>`](Entities)
 * [`Workgroup`](Workgroup) `<id>`
 
-TODO:
 
 
-Materials:
 
-Name
-BlockMovement true|false
-BlockVisibility true|false
-MoveCost num
-SoftEdged mode
-IndoorOutdoor mode
-Price
-ConstructionTime -1 = not on menu
-SpriteType mode
-SpriteOverlayScale
-NumSprites
-BEGIN Sprite0... x y END
-ObjectRequired materialId
+
+
 
 
 Rooms:
