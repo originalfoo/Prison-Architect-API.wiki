@@ -4,7 +4,7 @@ The `AutoOrder` setting defines the id of whatever it is you want the object bei
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The conditionally-optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 
 ```
