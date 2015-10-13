@@ -1,18 +1,22 @@
 ## Overview
 
-Materials.txt is one of the most commonly modded files in PA. It defines almost everything that you're likely to see on the map. As such, it can be a bit daunting the fist time you encounter it, so we'll break it down in to some distinct categories...
+Materials.txt is one of the most commonly modded files in PA. It defines almost everything that you're likely to see on the map.
 
 > Note: You can [view the latest materials.txt here](https://github.com/aubergine10/PrisonArchitectAPI/blob/master/main/data/materials.txt).
 
-* [Callouts](Callouts)
-* [Equipments](Equipments)
+##Definition Blocks & Categories
+
+There are several types of definition block in this file as listed below. In addition, through various additional settings within the definition block, several distinct categories of definition become apparent, each with their own pattern of settings and features.
+
+* [`BEGIN Callout ...`](Callouts)
+* [`BEGIN Equipment ...`](Equipments)
   * Contraband:
     * [Luxury](Luxury) (`Properties` `Luxuries`)
     * [Narcotic](Narcotic) (`Properties` `Narcotics`)
   * [Tool](Tool) (`Properties` `Tool`)
   * [Weapon](Weapon) (`Properties` `Weapons`)
-* [Materials](Materials)
-* [Objects](Objects)
+* [`BEGIN Material ...`](Materials)
+* [`BEGIN Object ...`](Objects)
   * [Consumables](Consumables) (`Properties` `Material`)
   * [Cutscene Markers](Cutscene Markers) (`Properties` `CutsceneMarker`)
   * [Doors](Doors) (`Properties` `Door`)
@@ -21,4 +25,4 @@ Materials.txt is one of the most commonly modded files in PA. It defines almost 
   * [Static Objects] (`Properties` `StaticObject`)
   * [Utilities](Utilities) (`Properties` `Utility`)
   * [Vehicles](Vehicles) (`Properties` `Vehicle`)
-* [Rooms](Rooms)
+* [`BEGIN Room ...`](Rooms)
