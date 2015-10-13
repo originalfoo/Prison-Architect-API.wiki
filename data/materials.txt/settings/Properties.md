@@ -25,6 +25,7 @@ Where `<property>` can be one (per use) of the following:
 * `Material`
 * `Processor`
 * `RoomSpecific` - Objects only: Auto-hide on Objects menu until suitable room in view
+* `Rubbish`
 * `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
 * `Sellable`
 * `SlowDelivery`
