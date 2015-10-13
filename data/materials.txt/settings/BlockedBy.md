@@ -46,3 +46,4 @@ Tip: Scripts can search for certain collections of object (see [`.GetNearbyObjec
 ##See Also
 
 * [`Group`](Group)
+* [`Properties`](Properties) [`BlockMovement`](BlockMovement)
