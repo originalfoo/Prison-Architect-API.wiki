@@ -5,13 +5,14 @@
 
 **All Settings:**
 
-* [`Admin`](Admin)
-* [`Cost`](Cost)
-* [`CostPerUse`](CostPerUse)
-* [`Name`](Name)
-* [`Requires`](Requires)
-* [`Sprite`](Sprite)
-* [`Time`](Time)
-* [`Type`](Type)
-* [`X, Y`](chalkboard)
-* [`NonWideX, NonWideY`](chalkboard)
+* [`Name`](Name \(research.txt\)) `<researchId>`
+* [`Type`](Type \(research.txt\)) `Ability|Entity`
+* [`Requires`](Requires \(research.txt\)) `<researchId>`
+* [`Admin`](Admin \(research.txt\)) [`<entityId>`](Entities)
+* [`Cost`](Cost \(research.txt\)) `<number>`
+* [`CostPerUse`](CostPerUse \(research.txt\)) `<number>`
+* [`Time`](Time \(research.txt\)) `<number>`
+* [`X`](Corkboard \(research.txt\)) `<pos>`
+* [`Y`](Corkboard \(research.txt\)) `<pos>`
+* [`NonWideX`](Corkboard \(research.txt\)) `<pos>`
+* [`NonWideY`](Corkboard \(research.txt\)) `<pos>`
