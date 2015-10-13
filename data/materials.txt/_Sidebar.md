@@ -13,8 +13,8 @@
 * [`AutoOrder`](AutoOrder) [`<objectId>`](Objects)
 * [`AutoOrderQuantity`](AutoOrderQuantity) `<num>`
 * [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
-* [`BlockMovement`](BlockMovement) true|false
-* [`BlockVisibility`](BlockVisibility) true|false
+* [`BlockMovement`](BlockMovement) `true|false`
+* [`BlockVisibility`](BlockVisibility) `true|false`
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Equipment`](Equipment) `<equipmentId>`
 * [`Group`](Group) [`<groupId>`](group)
@@ -40,7 +40,7 @@
   * `w <offset> h <offset>`
   * [`RotateType`](RotateType) `<mode>`
   * [`Marker ... *`](Marker)
-* [`Sprite0..N ...`](SpriteN)
+* [`Sprite0..N ... *`](SpriteN)
   * `x <x> y <y>`
 * [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
 * [`SpriteScale`](SpriteScale) `<number>`
