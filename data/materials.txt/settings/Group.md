@@ -19,7 +19,7 @@ Where `<groupId>` can be one of the following:
 * `SmallPipe` - small water pipes
 * `StaticObject` - most immovable objects
 * `UtilityStation` - large utilities (power generator, water pump)
-* `Wall` - walls
+* `Wall` - seems to be defined by [`BlockMovement`](BlockMovement) property on [Materials](Materials)
 
 ##Example
 
