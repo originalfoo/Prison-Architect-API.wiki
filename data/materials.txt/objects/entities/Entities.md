@@ -13,9 +13,9 @@ A list of applicable settings (and common values, where applicable) is shown bel
 `BEGIN Object`
 
 * **[`Name`](Name)**
-* [`BlockedBy`](BlockedBy) `Wall`
-* [`BlockedBy`](BlockedBy) `StaticObject`
-* [`BlockedBy`](BlockedBy) `UtilityStation`
+* [`BlockedBy`](BlockedBy) [`Wall`](Group#wall)
+* [`BlockedBy`](BlockedBy) [`StaticObject`](Group#staticobject)
+* [`BlockedBy`](BlockedBy) [`UtilityStation`](Group#utilitystation)
 * [`Equipment`](Equipment)
 * [`MoveSpeedFactor`](MoveSpeedFactor)
 * [`Price`](Price)
