@@ -35,7 +35,7 @@ A list of applicable settings (and common values, where applicable) is shown bel
 * [`Properties`](Properties) [`Guard`](Guard)
 * [`Properties`](Properties) [`Scriptable`](Scriptable) - required if you want to script the entity
 * [`Properties`](Properties) [`Staff`](Staff)
-* **[`RenderDepth`](RenderDepth) `2`**
+* [`RenderDepth`](RenderDepth) `2`
 * [`Research`](Research)
 * **[`Sprite`](Sprite)**
 * [`SpriteVariants`](SpriteVariants)
