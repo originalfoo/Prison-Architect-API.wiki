@@ -1,6 +1,6 @@
 ##Overview
 
-This setting is only applicable to [Materials](Materials) and determines whether the material blocks visibility of entities.
+The `BlockVisibility` setting is only applicable to [Materials](Materials) and determines whether the material blocks visibility of entities.
 
 ##Syntax
 
