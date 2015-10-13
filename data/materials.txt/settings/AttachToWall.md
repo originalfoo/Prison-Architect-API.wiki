@@ -43,8 +43,11 @@ For a south-facing object, the `.Pos.x` gets offset by and the `.Pos.y` gets off
 
 ##See Also
 
+* [`BlockedBy`](BlockedBy) [`Wall`](Group#wall)
+* [`Group`](Group) [`Wall`](Group#wall)
 * [`Marker`](Marker)
 * [`NumSlots`](NumSlots)
+* [`Properties`](Properties) [`BuiltOnWall`](BuiltOnWall)
 * [`RotateType`](RotateType)
 * [`.Or`](obj.Or)
 * [`.Pos`](obj.Pos)
