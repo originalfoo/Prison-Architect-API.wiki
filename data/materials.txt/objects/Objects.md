@@ -24,7 +24,9 @@ To move the object to the "Staff" menu you'll need to add the following setting:
 
 ##[materials.txt](materials.txt)
 
-The following list includes all possible settings applicable to Objects. Note that some may be incompatible with each other or give strange results. For more specific lists of settings, see the various object categories listed in the sidebar.
+The following list includes all possible settings applicable to Objects. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
+
+Note that some may be incompatible with each other or give strange results. For more specific lists of settings, see the various object categories listed in the sidebar.
 
 `BEGIN Object`
 
