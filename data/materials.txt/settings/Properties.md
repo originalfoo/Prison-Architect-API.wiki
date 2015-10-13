@@ -26,6 +26,7 @@ Where `<property>` can be one (per use) of the following:
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
 * `Improvised` - Equipment only: 
 * `Material`
+* `Metal` - Equipment only(?): sets of metal detectors
 * `MobileObject` - laundry basket
 * `NoImport` - Equipment only: 
 * `PrisonersCanWork` - Rooms only: ...
@@ -39,6 +40,7 @@ Where `<property>` can be one (per use) of the following:
 * `SlowDelivery`
 * `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
 * `StaticObject`
+* `Tools` - Equipment only: ?
 * `Uncloneable` - prevents the item from being cloned with clone tool
 * `Utility`
 * `Vehicle`
