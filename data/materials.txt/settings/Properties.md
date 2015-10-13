@@ -27,8 +27,9 @@ Where `<property>` can be one (per use) of the following:
 * `RoomSpecific` - Objects only: Auto-hide on Objects menu until suitable room in view
 * `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
 * `Sellable`
+* `SlowDelivery`
 * `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
-* `SaticObject`
+* `StaticObject`
 * `Utility`
 * `Wired`
 
