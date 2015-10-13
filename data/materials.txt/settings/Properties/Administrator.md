@@ -1,6 +1,6 @@
 ##Overview
 
-The `Administrator` setting is only applicable to [Entities](Entities) and indicates that they require an [Office](Office \(Room\)) to work from.
+The `Administrator` setting is only applicable to [Entities](Entities) and indicates that they require an [Office (Room)](Office \(Room\)) to work from.
 
 ##Syntax
 
@@ -8,14 +8,10 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 
 ```
-    ...
+    Properties Administrator
 ```
 
-Where:
-
-* 
-
-##Example
+##Example Mods
 
 ##Notes
 
