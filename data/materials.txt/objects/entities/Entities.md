@@ -4,6 +4,14 @@ Entity objects define all the people in your prison, including staff, prisoners,
 
 Standard game entities are listed in the sidebar.
 
+##Notes
+
+In order for an entity to appear on the "Staff" menu a [`Price`](Price) must be defined (even if it is `0`), and the [`ConstructionTime`](ConstructionTime) must be greater than or equal to `0`.
+
+While the three `BlockedBy` settings are optional, they are always specified otherwise entities would start walking through walls, etc.
+
+The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity layer, anything above it appears in front of the entity layer. A notable mod that uses a different value is the Aviation mod (see scripted examples below).
+
 ## [materials.txt](materials.txt)
 
 All entities are defined in [`materials.txt`](materials.txt).
@@ -34,14 +42,6 @@ A list of applicable settings (and common values, where applicable) is shown bel
 
 `END`
 
-##Notes
-
-In order for an entity to appear on the "Staff" menu a price must be defined (even if it is `0`).
-
-While the three `BlockedBy` values are optional, they are almost always specified otherwise entities would start walking through walls, etc.
-
-The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity layer, anything above it appears in front of the entity layer. A notable mod that uses a different value is the Aviation mod (see scripted examples below).
-
 ##Example Mods
 
 Basic customisations:
@@ -58,3 +58,8 @@ Scripting examples:
 * [Automated Gang Sorter Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=504869556) - sets prisoner uniform colour based on gang affiliation
 * [Prisoner Suppressor Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=507507010) - suppresses prisoners
 * [SCP Architect: Euclid Pack Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=531982135) - adds some unusual entities that do unusual things :)
+
+##See Also
+
+* [Callouts](Callouts)
+* [Vehicles](Vehicles)
