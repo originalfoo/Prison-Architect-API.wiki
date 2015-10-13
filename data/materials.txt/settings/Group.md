@@ -44,5 +44,6 @@ While the `Group` property isn't exposed via the scripting API, it's possible to
 ##See Also
 
 * [`BlockedBy`](BlockedBy)
+* [`Properties`](Properties) [`BlockMovement`](BlockMovement)
 * [`Properties`](Properties) [`StaticObject`](StaticObject)
 * [`Properties`](Properties) [`Utility`](Utility)
