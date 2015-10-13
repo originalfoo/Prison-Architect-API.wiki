@@ -24,7 +24,7 @@ Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) settin
 
 ##Example Mods
 
-* [Improved Workshop Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=514236957) - spawns a dummy object that has these properties in order to bulk-purchase trees whenever more trees are needed.
+* [Improved Workshop Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=514236957) - spawns a dummy object that has these settings in order to bulk-purchase trees whenever more trees are needed.
 
 ##Notes
 
