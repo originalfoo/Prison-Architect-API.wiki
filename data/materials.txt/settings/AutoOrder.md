@@ -13,10 +13,13 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 Where `<id>` is the value of the `Name` setting for the object you want to regularly order. 
 
+Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) setting.
+
 ##Example
 
 ```
     AutoOrder Tree
+    AutoOrderQuantity 10
 ```
 
 ##Example Mods
@@ -25,7 +28,7 @@ Where `<id>` is the value of the `Name` setting for the object you want to regul
 
 ##Notes
 
-Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) - the item being defined will automatically order the specified quantity of the specified item type once per day. It will also place an order as soon as it's first spawned on the map.
+The item being defined will automatically order the specified quantity of the specified item type once per day. It will also place an order as soon as it's first spawned on the map.
 
 ##[Scripting](Object Scripting Guide)
 
