@@ -1,11 +1,9 @@
 * [Home](Home)
 * [`materials.txt`](materials.txt)
 
-**Object Settings:**
+**All Settings:**
 
 > `*` = multi-use per block<br />`...` = `BEGIN...END` block
->
-> [Object Scripting Guide](Object Scripting Guide)
 
 * [`Name`](Name) `<objectId>`
 * [`AttachToWall`](AttachToWall) `true|false`
