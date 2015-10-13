@@ -31,7 +31,50 @@ While the `Avatar` defaults to using the `Sonny` sprite, the user can change to 
 
 ##[Scripting](Object Scripting Guide)
 
-`Avatar` entities have the same properties and methods as a [`Prisoner`](Prisoner \(Entity\)) entity.
+`Avatar` entities expose the following [Properties](Object Properties):
+
+* - [`.Age`](obj.Age) - need to confirm
+* [`.AnimateRotation`](obj.AnimateRotation)
+* [`.AnimateVelocity`](obj.AnimateVelocity)
+* [`.Attacker`](obj.Attacker)
+* [`.AvatarControl`](obj.AvatarControl) - only in escape mode
+* - [`.BodyArmour`](obj.BodyArmour) - possibly only guard staff?
+* [`.Carried`](obj.Carried)
+* [`.CarrierId`](obj.CarrierId)
+* [`.Carrying`](obj.Carrying)
+* - [`.Category`](obj.Category) - possibly only prisoners?
+* [`.CellId`](obj.CellId)
+* [`.CellIdTimer`](obj.CellIdTimer)
+* [`.Damage`](obj.Damage)
+* [`.Dest`](obj.Dest)
+* - [`.Energy`](obj.Energy) - possibly only guard staff?
+* [`.Equipment`](obj.Equipment)
+* [`.FollowerId`](obj.FollowerId)
+* - [`.Gang`](obj.Gang) - possibly only prisoners?
+* [`.Id`](obj.Id)
+* - [`.JobId`](obj.JobId) - need to check
+* - [`.Misbehaviour`](obj.Misbehaviour) - possibly only prisoners?
+* [`.Name`](obj.Name)
+* - [`.Needs`](obj.Needs) - possibly only prisoners?
+* [`.Or`](obj.Or)
+* - [`.Patrol`](obj.Patrol) - possibly only guard staff?
+* [`.PlayerOrderPos`](obj.PlayerOrderPos)
+* [`.Pos`](obj.Pos)
+* - [`.RestState`](obj.RestState) - possibly only guard staff?
+* - [`.Slot0..7`](obj.Slot0..7) - unreliable on entities (can crash game)
+* - [`.Station`](obj.Station) - possibly only guard staff?
+* - [`.StatusEffects`](obj.StatusEffects) - possibly only prisoners?
+* [`.SubType`](obj.SubType)
+* [`.TargetObject`](obj.TargetObject)
+* [`.Timer`](obj.Timer)
+* [`.Tooltip`](obj.Tooltip)
+* [`.Type`](obj.Type)
+* [`.Vel`](obj.Vel)
+* [`.Walls`](obj.Walls)
+* - [`.Weight`](obj.Weight) - not sure?
+* - [`.WorldObject`](obj.WorldObject) - doesn't seem to do anything
+
+They also expose the usual [Methods](Object Methods)
 
 ##See Also
 
