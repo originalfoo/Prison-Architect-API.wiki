@@ -17,9 +17,11 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 `Administrator` entities usually have the following additional settings:
 
-* [`Equipment`](Equipment) `Clipboard` - some sort of status symbol for prison staff
+* [`Equipment`](Equipment) `Clipboard` - some sort of status symbol for admin staff
 * [`Properties`](Properties) [`Entity`](Entity) - because administrators are people too!
 * [`Properties`](Properties) [`Staff`](Staff) - give them staff keys
+
+They are able to perform research, as specified in tasks defined in [`research.txt`](research.txt) > [`Admin`](Admin \(research.txt\)), but only if they have their own [`Office` (Room)](Office \(Room\)).
 
 ##[Scripting](Object Scripting Guide)
 
