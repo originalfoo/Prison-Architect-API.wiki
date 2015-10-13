@@ -15,7 +15,7 @@ Where `<number>` is the *not-necessarily-US-dollars* dollar cost per spawn of an
 Subtract $100 from player bank account whenever they spawn something unlocked by the research...
 
 ```
-    Cost -100
+    CostPerUse -100
 ```
 
 ##Notes
