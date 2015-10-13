@@ -7,16 +7,20 @@ Objects form the vast majority of definitions in `materials.txt` so we've furthe
 To make an object appear on the "Objects" menu, define the following settings in it's `materials.txt` definition block:
 
 * [`Name`](Name)
-* [`Price`](Price)
-* [`ConstructionTime`](ConstructionTime)
+* [`Price`](Price) - `0` or above
+* [`ConstructionTime`](ConstructionTime) - `0` or above
 
 > Note: Adding [`Properties`](Properties) [`RoomSpecific`](RoomSpecific) will auto-hide the object on the "Objects" menu until the applicable room is visible near the centre of the map (applicable rooms define the object as `RequireObject` or `LikelyObject`). If there are no applicable rooms, the user will only be able to see it when they click the `+` button in the bottom-right corner of the menu to unhide all objects.
 
-To make the object appear on the "Utilities" menu you'll need to define at least one of the following settings:
+To move the object to the "Utilities" menu you'll need to add at least one of the following settings:
 
 * [`Group`](Group) [`UtilityStation`](Group#utilitystation)
 * [`Properties`](Properties) [`Utility`](Utility) (not checked)
 * [`Properties`](Properties) [`Wired`](Wired)
+
+To move the object to the "Staff" menu you'll need to add the following setting:
+
+* [`Properties`](Properties) [`Entity`](Entity)
 
 ##[materials.txt](materials.txt)
 
