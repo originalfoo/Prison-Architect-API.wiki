@@ -8,21 +8,36 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 
 ```
-    Properties
+    Properties Entity
 ```
 
-Where:
-
-* 
-
 ##Example Mods
+
+Basic customisations:
+
+* [Improved Staff Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=254672134) - increases `ViewRange` of range of `Workman` and `Gardener` entities
+* [Consuela the janitor Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=517565887) - changes sprite of `Janitor` entities
+
+Scripting examples:
+
+* [Tired Armed Guards Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=497223473) - makes `ArmedGuard` get tired and rest in `Armoury`
+* [Aviation Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=384096586) - uses entities to create helicopters that fly in prisoners and emergency services!
+* [Chad's Drinks Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=373758059) - provides a service engineer that goes round fixing things
+* [Developer Utility Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=496092460) - uses entities simply to run scripts (clever use of the fact they don't need constructing)
+* [Automated Gang Sorter Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=504869556) - sets prisoner uniform colour based on gang affiliation
+* [Prisoner Suppressor Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=507507010) - suppresses prisoners
+* [SCP Architect: Euclid Pack Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=531982135) - adds some unusual entities that do unusual things :)
 
 ##Notes
 
 Entities can be spawned in the following ways:
 
 * Arrive by `PrisonBus` (`Prisoner` entities only)
+* Automatically arrive depending on rooms, reform programmes, etc:
+  * `Visitors`
+  * `ParoleLawyer`, `Teacher`, etc.
 * Direct placement by player via the "Staff" menu
+* [Callouts](Callouts)
 * Spawned via [`Object.Spawn()`](Object.Spawn\(\))
 
 In order for an entity to appear on the "Staff" menu, you must also define a `Price` and ensure their `ConstructionTime` is `0` or above.
