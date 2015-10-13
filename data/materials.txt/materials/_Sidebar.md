@@ -4,7 +4,7 @@
 * [`materials.txt`](materials.txt)
 * **[Materials](Materials)**
 
-> `!` = Not buildable
+> `!` = Not placable by player
 
 **Foundations:**
 
