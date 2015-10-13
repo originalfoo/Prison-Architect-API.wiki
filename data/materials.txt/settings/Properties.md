@@ -21,6 +21,7 @@ Where `<property>` can be one (per use) of the following:
 * `Door` - Objects only: The object is a door
 * `Electrical`
 * `Entity` - The object is an Entity (person)
+* `ExplodeWhenWet`
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
 * `Material`
 * `Processor`
