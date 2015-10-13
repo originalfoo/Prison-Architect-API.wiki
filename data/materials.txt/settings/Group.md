@@ -6,7 +6,7 @@ The `Group` setting allows multiple objects to be put in to pre-defined collecti
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 ```
     Group <groupId>
