@@ -26,6 +26,7 @@ Where `<property>` can be one (per use) of the following:
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
 * `Material`
 * `MobileObject` - laundry basket
+* `PrisonersCanWork` - Rooms only: ...
 * `Processor`
 * `RequiresSector` - Rooms only: ...
 * `RoomSpecific` - Objects only: Auto-hide on Objects menu until suitable room in view
