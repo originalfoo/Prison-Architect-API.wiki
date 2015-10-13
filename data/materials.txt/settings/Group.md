@@ -29,9 +29,9 @@ The primary use of `Group` seems to be in relation to `BlockedBy` settings which
 
 It appears that some definitions have hard-coded groups, for example `ElectricalCable` and the various walls (need to check).
 
-Items in the `StaticObject` group almost always also have the `Properties` `StaticObject` setting. It's not clear why there are two very similar settings.
+Items in the `StaticObject` group almost always also have the [`Properties`](Properties) [`StaticObject`](StaticObject) setting. It's not clear why there are two very similar settings.
 
-Likewise, there is a `Properties` `Utility` and `Group` `UtilityStation` - it's not clear exactly what the difference is.
+Likewise, there is a [`Properties`](Properties) [`Utility`](Utility) and `Group` `UtilityStation` - it's not clear what the difference is.
 
 ##[Scripting](Object Scripting Guide)
 
