@@ -12,44 +12,44 @@ This optional setting is used in `materials.txt` and must be within a definition
 
 Where `<property>` can be one (per use) of the following:
 
-* `Administrator` - Entities only: Require an `Office` (Room) to work from
-* `BlockMovement`
-* `BuiltOnWall`
-* `CanPlaceOnRoad` - Objects only: Can be built on top of roads (eg. `RoadGate`)
-* `CutsceneMarker`
-* `DoesNotTire` - Entities only: Never get tired, never need rest
-* `DontAvoid`
-* `Door` - Objects only: The object is a door
-* `Electrical`
-* `Entity` - The object is an Entity (person)
-* `ExplodeWhenWet`
-* `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
-* `Improvised` - Equipment only: 
-* `Luxuries` - Equipment only: 
-* `Material`
-* `Metal` - Equipment only(?): sets of metal detectors
-* `MobileObject` - laundry basket
-* `Narcotics` - Equipment only:
-* `NoImport` - Equipment only: 
-* `PrisonersCanWork` - Rooms only: ...
-* `Processor`
-* `RangedWeapon` - Equipment only: 
-* `RequiresSector` - Rooms only: ...
-* `RoomSpecific` - Objects only: Auto-hide on Objects menu until suitable room in view
-* `Rubbish`
-* `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
-* `Sellable`
-* `ShelfObject`
-* `SlowDelivery`
-* `Smelly` - Equipment only(?): Dogs can smell it
-* `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
-* `StaticObject`
-* `Tools` - Equipment only: ?
-* `Uncloneable` - prevents the item from being cloned with clone tool
-* `Utility`
-* `Vehicle`
-* `Weapons` - Equipment only: 
-* `Wired`
+* [`Administrator`](Administrator) - Entities only: Require an `Office` (Room) to work from
+* [`BlockMovement`](BlockMovement) 
+* [`BuiltOnWall`](BuiltOnWall) 
+* [`CanPlaceOnRoad`](CanPlaceOnRoad) - Objects only: Can be built on top of roads (eg. `RoadGate`)
+* [`CutsceneMarker`](CutsceneMarker) 
+* [`DoesNotTire`](DoesNotTire) - Entities only: Never get tired, never need rest
+* [`DontAvoid`](DontAvoid) 
+* [`Door`](Door) - Objects only: The object is a door
+* [`Electrical`](Electrical) 
+* [`Entity`](Entity) - The object is an Entity (person)
+* [`ExplodeWhenWet`](ExplodeWhenWet) 
+* [`Guard`](Guard) - Entities only: The entity is prison security (gives them Prison Keys)
+* [`Improvised`](Improvised) - Equipment only: 
+* [`Luxuries`](Luxuries) - Equipment only: 
+* [`Material`](Material) 
+* [`Metal`](Metal) - Equipment only(?): sets of metal detectors
+* [`MobileObject`](MobileObject) - laundry basket
+* [`Narcotics`](Narcotics) - Equipment only:
+* [`NoImport`](NoImport) - Equipment only: 
+* [`PrisonersCanWork`](PrisonersCanWork) - Rooms only: ...
+* [`Processor`](Processor) 
+* [`RangedWeapon`](RangedWeapon) - Equipment only: 
+* [`RequiresSector`](RequiresSector) - Rooms only: ...
+* [`RoomSpecific`](RoomSpecific) - Objects only: Auto-hide on Objects menu until suitable room in view
+* [`Rubbish`](Rubbish) 
+* [`Scriptable`](Scriptable) - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
+* [`Sellable`](Sellable) 
+* [`ShelfObject`](ShelfObject) 
+* [`SlowDelivery`](SlowDelivery) 
+* [`Smelly`](Smelly) - Equipment only(?): Dogs can smell it
+* [`Staff`](Staff) - Entities only: The entity is a member of staff (gives then Staff Keys)
+* [`StaticObject`](StaticObject) 
+* [`Tools`](Tools) - Equipment only: ?
+* [`Uncloneable`](Uncloneable) - prevents the item from being cloned with clone tool
+* [`Utility`](Utility) 
+* [`Vehicle`](Vehicle) 
+* [`Weapons`](Weapons) - Equipment only: 
+* [`Wired`](Wired) 
 
 ##Example
 
