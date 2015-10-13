@@ -2,18 +2,34 @@
 
 Objects form the vast majority of definitions in `materials.txt` so we've further broken them down in to categories which can be seen in the sidebar. Each category has some distinct patterns in terms of settings used, etc.
 
+##Notes
+
+To make an object appear on the "Objects" menu, define the following settings in it's `materials.txt` definition block:
+
+* `Name`
+* `Price`
+* `ConstructionTime`
+
+> Note: Adding `Properties` `RoomSpecific` will auto-hide the object on the "Objects" menu until the applicable room is visible near the centre of the map (applicable rooms define the object as `RequireObject` or `LikelyObject`). If there are no applicable rooms, the user will only be able to see it when they click the `+` button in the bottom-right corner of the menu to unhide all objects.
+
+To make the object appear on the "Utilities" menu you'll need to define at least one of the following settings:
+
+* `Group` `Utility`
+* `Properties` `Utility` (not checked)
+* `Properties` `Wired`
+
 ##materials.txt
 
 The following list includes all possible settings applicable to Objects. Note that some may be incompatible with each other or give strange results. For more specific lists of settings, see the various object categories listed in the sidebar.
 
 `BEGIN Object`
 
-* [`Name`](Name) `<objectId>`
-* [`AttachToWall`](AttachToWall) `true|false`
-* [`AutoOrder`](AutoOrder) `<objectId>`
-* [`AutoOrderQuantity`](AutoOrderQuantity) `<number>`
-* [`BlockedBy *`](BlockedBy) `<groupId>`
-* [`ConstructionTime`](ConstructionTime) `<number>`
+* **[`Name`](Name)**
+* [`AttachToWall`](AttachToWall)
+* [`AutoOrder`](AutoOrder)
+* [`AutoOrderQuantity`](AutoOrderQuantity)
+* [`BlockedBy *`](BlockedBy)
+* [`ConstructionTime`](ConstructionTime)
 * [`Equipment`](Equipment) `<equipmentId>`
 * [`Group *`](Group) `<groupId>`
 * [`Height`](Height) `<tiles>`
