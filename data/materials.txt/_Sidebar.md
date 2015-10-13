@@ -12,7 +12,7 @@
 * [`BlockedBy *`](BlockedBy) `<groupId>`
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Equipment`](Equipment) `<equipmentId>`
-* [`Group *`](Group) `<groupId>`
+* [`Group`](Group) `<groupId>`
 * [`Height`](Height) `<tiles>`
 * [`MadeOf`](MadeOf) `<id>`
 * [`MaxStackSize`](MaxStackSize) `<number>|-1`
