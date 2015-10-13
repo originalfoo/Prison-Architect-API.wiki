@@ -12,6 +12,8 @@ While the three `BlockedBy` settings are optional, they are always specified oth
 
 The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity layer, anything above it appears in front of the entity layer. A notable mod that uses a different value is the Aviation mod (see scripted examples below).
 
+[`Administrator`](Administrator) staff, who crave [`Equipment`](Equipment) `Clipboard`, each require an [`Office` (Room)](Office \(Room\)) before they become active or can carry out any assigned research tasks defined in [`research.txt`](research.txt) (see [`Admin`](Admin \(research.txt\)) setting).
+
 ## [materials.txt](materials.txt)
 
 All entities are defined in [`materials.txt`](materials.txt).
