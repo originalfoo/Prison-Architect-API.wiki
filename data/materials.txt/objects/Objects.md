@@ -32,10 +32,10 @@ The following list includes all possible settings applicable to Objects. Note th
 * [`AttachToWall`](AttachToWall)
 * [`AutoOrder`](AutoOrder)
 * [`AutoOrderQuantity`](AutoOrderQuantity)
-* [`BlockedBy *`](BlockedBy)
+* [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
 * [`ConstructionTime`](ConstructionTime)
 * [`Equipment`](Equipment) `<equipmentId>`
-* [`Group *`](Group) `<groupId>`
+* [`Group *`](Group) [`<groupId>`](group)
 * [`Height`](Height) `<tiles>`
 * [`MadeOf`](MadeOf) `<id>`
 * [`MaxStackSize`](MaxStackSize) `<number>|-1`
@@ -46,7 +46,7 @@ The following list includes all possible settings applicable to Objects. Note th
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`RenderPostOffset`](RenderPostOffset) `<number>`
 * [`RenderPreOffset`](RenderPreOffset) `<number>`
-* [`Research`](Research) `<researchId>`
+* [`Research`](Research) [`<researchId>`](Name \(research.txt\))
 * [`Sprite`](Sprite) `<spriteId>`
 * [`Sprite ... *`](Sprite \(sprites.png\))
   * `x <offset> y <offset>`
@@ -62,7 +62,7 @@ The following list includes all possible settings applicable to Objects. Note th
 * [`ViewRange`](ViewRange) `<number>`
 * [`Width`](Width) `<tiles>`
 * [`Workers ...`](Workers)
-  * [`Worker *`](Worker) `<entityId>`
+  * [`Worker *`](Worker) [`<entityId>`](Entities)
 * [`Workgroup`](Workgroup) `<id>`
 
 `END`
