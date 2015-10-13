@@ -1,26 +1,14 @@
+> This page relates to the `sprites.png`-related setting.
+>
+> If you were looking for the `.spritebank`-related setting, see [Sprite](Sprite).
+
 ##Overview
 
 The `Sprite` setting is used to define what something will look like on the map (and also in menus, depending on the type of thing being defined).
 
-> There are different formats of this setting (see below). This page serves as a brief overview, and links to more detailed documentation for each format.
-
 ##Syntax
 
-This mandatory setting is used in `materials.txt` and must be within a definition block.
-
-**.spritebank format:**
-
-If referring to a `.spritebank`, which is the old and problematic way of doing things, it can be used only once per object definition (multiple sprites can be defined in the `.spritebank` file if needed):
-
-```
-    Sprite <id>
-```
-
-Where `<id>` is the `Name` of a sprite defined in the relevant `.spritebank` file.
-
-**sprites.png format:**
-
-If referring to a `sprites.png`, which is the new and less-problematic way of doing things, it can be used multiple times, once per sprite being defined:
+This optional setting is almost always used in `materials.txt` and must be within a definition block. It can be used multiple times per definition block.
 
 ```
     BEGIN Sprite
@@ -41,15 +29,7 @@ Where:
 * `RotateType` is optional, for more details see [`RotateType`](RotateType)
 * `Marker` block is optional, for more details see [`Marker`](Marker)
 
-##Examples
-
-**.spritebank example:**
-
-```
-    Sprite Janitor
-```
-
-**sprites.png example:**
+##Example
 
 ```
     BEGIN Sprite
@@ -76,8 +56,6 @@ Where:
 
 Depending on the type of thing you are defining, there may be restrictions on which format of sprite definition you can use. For example, `Room` definitions can only use the `.spritebank` format.
 
-The `.spritebank` format is notoriously troublesome to work with, because you have to duplicate the whole file from the base game in to your mod, and then make the desired changes. This means that only one mod at a time can update the `.spritebank` (if multiple mods try, only the last one will succeed as it will overwrite the previous one, and so on). It also means that if a new release of the game comes out, with an updated `.spritebank`, your mod will _not_ incorporate those changes without a manual update from you.
-
 For detailed information, see:
 
 * [`.spritebank`](.spritebank) - the old way of doing things
@@ -98,6 +76,7 @@ You can access the slots on your object with the [`.Slot0..7`](obj.Slot0..7) pro
 
 ##See Also
 
+* [`Sprite`](Sprite)
 * [`Marker`](Marker)
 * [`RotateType`](RotateType)
 * [`SpriteVariants`](SpriteVariants)
