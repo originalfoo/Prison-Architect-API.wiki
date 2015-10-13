@@ -30,5 +30,5 @@ A default of `MaxStackSize 0` will be used if the setting is not defined.
 * [Stack (Object)]
 * [Box (Object)]
 * [Consumables](Consumables)
-* [.Contents](obj.Contents)
-* [.Quantity](obj.Quantity)
+* [`.Contents`](obj.Contents)
+* [`.Quantity`](obj.Quantity)
