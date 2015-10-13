@@ -1,3 +1,5 @@
+> [PA MotherBug 9631](http://bugs.introversion.co.uk/view.php?id=9631) - don't use this setting on [Doors](Doors)!
+
 ##Overview
 
 The `Wired` setting indicates that an [Object](Objects) can have wired connections, allowing it to transmit data to other `Wired` objects.
@@ -12,6 +14,8 @@ The setting is used in `materials.txt` and must be within a definition block. It
 ```
 
 ##Notes
+
+Some categories of [Object](Objects), such as [Entities](Entities) and [Vehicles](Vehicles), probably won't behave as expected if you make them `Wired`. (need to check)
 
 ##[Scripting](Object Scripting Guide)
 
