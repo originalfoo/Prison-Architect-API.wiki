@@ -8,13 +8,13 @@ The `BlockMovement` property/setting prevents entities from walking through the 
 
 The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
-For material definitions use:
+For material definitions (`Material` definition block) use:
 
 ```
     BlockMovement true
 ```
 
-For everything else use:
+For everything else (`Object` definition block) use:
 
 ```
     Properties BlockMovement
