@@ -8,7 +8,7 @@
 * [`Name`](Name) `<objectId>`
 * [`AttachToWall`](AttachToWall) `true|false`
 * [`AutoOrder`](AutoOrder) `<objectId>`
-* [`AutoOrderQuantity`](AutoOrderQuantity) `<number>`
+* [`AutoOrderQuantity`](AutoOrderQuantity) `<num>`
 * [`BlockedBy *`](BlockedBy) `<groupId>`
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Equipment`](Equipment) `<equipmentId>`
