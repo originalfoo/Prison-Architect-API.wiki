@@ -18,6 +18,7 @@ Where `<property>` can be one (per use) of the following:
 * `Electrical`
 * `Entity` - The object is an Entity (person)
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
+* `Material`
 * `Processor`
 * `RoomSpecific` - Objects only: Auto-hide on Objects menu until suitable room in view
 * `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
