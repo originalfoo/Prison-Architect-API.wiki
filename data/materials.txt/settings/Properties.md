@@ -32,6 +32,7 @@ Where `<property>` can be one (per use) of the following:
 * `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
 * `StaticObject`
 * `Utility`
+* `Vehicle`
 * `Wired`
 
 ##Example
