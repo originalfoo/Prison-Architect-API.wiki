@@ -1,3 +1,5 @@
+> Were you looking for [`materials.txt`](materials.txt): [`Properties`](Properties) [`Administrator`](Administrator)?
+
 ##Overview
 
 The mandatory `Admin` setting indicates which member of your `Administration` staff should perform the research.
