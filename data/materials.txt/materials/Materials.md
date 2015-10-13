@@ -6,6 +6,27 @@ Materials are used for terrain textures, floors, walls and building foundations.
 
 ##[materials.txt](materials.txt)
 
+The following list includes all possible settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
+
+`BEGIN Material`
+
+* **[`Name`](Name) `<materialId>`**
+* [`BlockMovement`](BlockMovement) true|false
+* [`BlockVisibility`](BlockVisibility) true|false
+* [`ConstructionTime`](ConstructionTime) `<number>`
+* [`IndoorOutdoor`](IndoorOutdoor) `<mode>`
+* [`MoveCost`](MoveCost) `<number>`
+* [`NumSprites`](NumSprites) `<number>`
+* [`ObjectRequired`](ObjectRequired) `<consumableId>`
+* [`Price`](Price) `<number>`
+* [`SoftEdged`](SoftEdged) `<mode>`
+* [`Sprite0..N ...`](SpriteN)
+  * `x <x> y <y>`
+* [`SpriteType`](SpriteType) `<mode>`
+* [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
+
+`END`
+
 ##Notes
 
 The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
