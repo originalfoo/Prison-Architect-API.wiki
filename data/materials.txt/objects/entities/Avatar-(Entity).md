@@ -17,6 +17,8 @@ The Avatar entity is defined in [`materials.txt`](materials.txt).
 
 ##Notes
 
+This entity seems to be only applicable to "Escape Mode".
+
 This unique entity represents the end-user when they are playing the game as a [`Prisoner`](Prisoner \(Entity\)) rather than a [`Warden`](Warden \(Entity\)). Unlike all other entities, which are essentially NPCs, the `Avatar` provides a wide range of interactions which are directly controlled by the player.
 
 > The avatar is greatly enhanced (in terms of user control and features) in the v1.0 release. Prior to that (in the alpha releases) the avatar was heavily nerfed.
