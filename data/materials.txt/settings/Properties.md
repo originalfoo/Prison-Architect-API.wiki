@@ -34,6 +34,7 @@ Where `<property>` can be one (per use) of the following:
 * `SlowDelivery`
 * `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
 * `StaticObject`
+* `Uncloneable` - prevents the item from being cloned with clone tool
 * `Utility`
 * `Vehicle`
 * `Wired`
