@@ -30,6 +30,7 @@ Where `<property>` can be one (per use) of the following:
 * `Rubbish`
 * `Scriptable` - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
 * `Sellable`
+* `ShelfObject`
 * `SlowDelivery`
 * `Staff` - Entities only: The entity is a member of staff (gives then Staff Keys)
 * `StaticObject`
