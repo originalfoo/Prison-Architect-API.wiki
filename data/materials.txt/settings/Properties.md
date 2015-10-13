@@ -33,6 +33,7 @@ Where `<property>` can be one (per use) of the following:
 * `NoImport` - Equipment only: 
 * `PrisonersCanWork` - Rooms only: ...
 * `Processor`
+* `RangedWeapon` - Equipment only: 
 * `RequiresSector` - Rooms only: ...
 * `RoomSpecific` - Objects only: Auto-hide on Objects menu until suitable room in view
 * `Rubbish`
