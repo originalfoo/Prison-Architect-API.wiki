@@ -1,6 +1,6 @@
 * [Home](Home)
 * [materials.txt](materials.txt)
-* [Scriptable Objects](Scriptable Objects)
+* [Objects](Objects)
 * **[Entities](Entities)**
 
 **Guides:**
