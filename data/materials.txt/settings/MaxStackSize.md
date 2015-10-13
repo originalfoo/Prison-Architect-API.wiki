@@ -25,4 +25,10 @@ A default of `MaxStackSize 0` will be used if the setting is not defined.
 
 ##See Also
 
-* 
+* [`Properties`](Properties) [`ShelfObject`](ShelfObject)
+* [`StackSprite`](StackSprite)
+* [Stack (Object)]
+* [Box (Object)]
+* [Consumables](Consumables)
+* [.Contents](obj.Contents)
+* [.Quantity](obj.Quantity)
