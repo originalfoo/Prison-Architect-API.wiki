@@ -1,26 +1,37 @@
+> [PA Bug 10052](http://bugs.introversion.co.uk/view.php?id=10052)
+
 ##Overview
 
-The `` setting
+The `BlockMovement` property/setting prevents entities from walking through the object being defined.
 
 ##Syntax
 
 The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
+For material definitions use:
 
 ```
-    ...
+    BlockMovement true
 ```
 
-Where:
+For everything else use:
 
-* 
+```
+    Properties BlockMovement
+```
 
-##Example
+It would be nice if material definitions used the [same approach](http://bugs.introversion.co.uk/view.php?id=10193) for consistency, but meh.
+
+##Example Mods
 
 ##Notes
 
+This property can sometimes make it impossible for workers to dismantle or dump an object.
+
 ##[Scripting](Object Scripting Guide)
+
+The property isn't exposed to the scripting environment, however [`.NavigateTo()`](obj.NavigateTo\(\)) and [`.PlayerOrderPos`](obj.PlayerOrderPos) will respect the setting.
 
 ##See Also
 
-* 
+* [`Properties`](Properties) [`DontAvoid`](DontAvoid)
