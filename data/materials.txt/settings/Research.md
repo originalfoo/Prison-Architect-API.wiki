@@ -7,10 +7,10 @@ The `Research` setting defines which research is required to enable whatever is 
 This optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 ```
-    Research <id>
+    Research <researchId>
 ```
 
-Where `<id>` is the `Name` of a research task defined in `research.txt`.
+Where `<researchId>` is the [`Name`](Name \(research.txt\)) of a research task defined in [`research.txt`](research.txt).
 
 ##Example
 
@@ -22,8 +22,10 @@ Where `<id>` is the `Name` of a research task defined in `research.txt`.
 
 The player must complete the specified research in order to unlock whatever it is that's being defined.
 
-Research is performed by `Properties Staff` [Entities](Entities) in their [`Office` (Room)](Office \(Room\)).
+Research is performed by `Properties Administrator` [Entities](Entities) in their [`Office` (Room)](Office \(Room\)).
 
 ##See Also
 
-* 
+* [`Properties`](Properties) [`Administrator`](Administrator)
+* [`research.txt`](research.txt): [`Name`](Name \(research.txt\))
+* [Entities](Entities)
