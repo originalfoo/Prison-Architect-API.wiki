@@ -29,6 +29,12 @@ The following list includes all possible settings applicable to Materials. Bulle
 
 ##Notes
 
+To get a material on the "Foundations" menu, it needs to define at least the following settings:
+
+* [`Name`](Name) `<materialId>`
+* [`ConstructionTime`](ConstructionTime) `<number>`
+* [`Price`](Price) `<number>`
+
 The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
 The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the fire.
@@ -45,12 +51,6 @@ Access to materials is extremely limited in the scripting API.
 While very limited, these features have facilitated things like gardening/vegetable mods that only allow growing plants on soil (dirt, grass, etc) and other mods to make 'wandering' entities which are constrained by walls.
 
 The "Commands" materials generally relate to user interactions on the Foundations menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
-
-To get a material on the "Foundations" menu, it needs to define at least the following settings:
-
-* [`Name`](Name) `<materialId>`
-* [`ConstructionTime`](ConstructionTime) `<number>`
-* [`Price`](Price) `<number>`
 
 ##See Also
 
