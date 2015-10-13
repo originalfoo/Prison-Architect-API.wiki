@@ -13,6 +13,7 @@ This optional setting is used in `materials.txt` and must be within a definition
 Where `<property>` can be one (per use) of the following:
 
 * `Administrator` - Entities only: Require an `Office` (Room) to work from
+* `CanPlaceOnRoad` - Objects only: Can be built on top of roads (eg. `RoadGate`)
 * `DoesNotTire` - Entities only: Never get tired, never need rest
 * `DontAvoid`
 * `Door` - Objects only: The object is a door
