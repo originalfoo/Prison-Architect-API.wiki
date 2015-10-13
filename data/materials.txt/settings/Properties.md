@@ -24,6 +24,7 @@ Where `<property>` can be one (per use) of the following:
 * `Entity` - The object is an Entity (person)
 * `ExplodeWhenWet`
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
+* `Improvised` - Equipment only: 
 * `Material`
 * `MobileObject` - laundry basket
 * `NoImport` - Equipment only: 
