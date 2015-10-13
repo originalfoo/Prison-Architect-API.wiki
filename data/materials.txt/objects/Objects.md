@@ -18,7 +18,7 @@ To make the object appear on the "Utilities" menu you'll need to define at least
 * [`Properties`](Properties) [`Utility`](Utility) (not checked)
 * [`Properties`](Properties) [`Wired`](Wired)
 
-##materials.txt
+##[materials.txt](materials.txt)
 
 The following list includes all possible settings applicable to Objects. Note that some may be incompatible with each other or give strange results. For more specific lists of settings, see the various object categories listed in the sidebar.
 
