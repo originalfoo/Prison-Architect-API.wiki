@@ -21,7 +21,7 @@
 * [`Height`](Height) `<tiles>`
 * [`IndoorOutdoor`](IndoorOutdoor) `<mode>`
 * [`MadeOf`](MadeOf) `<id>`
-* [`MaxStackSize`](MaxStackSize) `<number>|-1`
+* [`MaxStackSize`](MaxStackSize) `<number>`
 * [`MoveCost`](MoveCost) `<number>`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
 * [`NumSlots`](NumSlots) `<number>`
