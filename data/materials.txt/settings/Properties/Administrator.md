@@ -29,6 +29,10 @@ They are able to perform research, as specified in tasks defined in [`research.t
 
 You can determine whether an `Administrator` is assigned an office via the [`.Office`](obj.Office) property. Unfortunately, that's about all you can do because the scripting API doesn't provide access to rooms yet :(
 
+You can determine whether they have a `Clipboard` via the [`.Equipment`](obj.Equipment) property, or maybe the [`.Carrying`](obj.Carrying) property.
+
+You might be able to work out if they are researching by looking at their [`.Tooltip`](obj.Tooltip) property.
+
 ##See Also
 
 * [`Properties`](Properties) [`Entity`](Entity)
