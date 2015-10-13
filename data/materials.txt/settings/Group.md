@@ -15,6 +15,10 @@ Where `<id>` can be one of the following:
 
 * StaticObject
 * UtilityStation
+* LargePipe
+* SmallPipe
+* Cable - not actually defined on ElectricalCable lol
+* Wall
 
 ##Example
 
