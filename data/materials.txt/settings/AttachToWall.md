@@ -6,7 +6,7 @@ The `AttachToWall` setting is only applicable for Objects (and their derivatives
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 ```
     AttachToWall true|false
