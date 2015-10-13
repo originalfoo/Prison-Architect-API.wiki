@@ -10,7 +10,7 @@ This optional setting is used in `materials.txt` and must be within a definition
     Properties <property>
 ```
 
-Where `<property>` can be one (per use) of the following:
+Where `<property>` can be one (per use of the `Properties` setting) of the following:
 
 * [`Administrator`](Administrator) - Entities only: Require an `Office` (Room) to work from
 * [`BlockMovement`](BlockMovement) 
