@@ -9,12 +9,12 @@
 
 * [`Name`](Name) `<objectId>`
 * [`AttachToWall`](AttachToWall) `true|false`
-* [`AutoOrder`](AutoOrder) `<objectId>`
+* [`AutoOrder`](AutoOrder) [`<objectId>`](Objects)
 * [`AutoOrderQuantity`](AutoOrderQuantity) `<num>`
-* [`BlockedBy *`](BlockedBy) `<groupId>`
+* [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Equipment`](Equipment) `<equipmentId>`
-* [`Group`](Group) `<groupId>`
+* [`Group`](Group) [`<groupId>`](group)
 * [`Height`](Height) `<tiles>`
 * [`MadeOf`](MadeOf) `<id>`
 * [`MaxStackSize`](MaxStackSize) `<number>|-1`
@@ -25,13 +25,13 @@
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`RenderPostOffset`](RenderPostOffset) `<number>`
 * [`RenderPreOffset`](RenderPreOffset) `<number>`
-* [`Research`](Research) `<researchId>`
+* [`Research`](Research) [`<researchId>`](Name \(research.txt\))
 * [`Sprite`](Sprite) `<spriteId>`
 * [`Sprite ... *`](Sprite \(sprites.png\))
- * `x <offset> y <offset>`
- * `w <offset> h <offset>`
- * [`RotateType`](RotateType) `<mode>`
- * [`Marker ... *`](Marker)
+  * `x <offset> y <offset>`
+  * `w <offset> h <offset>`
+  * [`RotateType`](RotateType) `<mode>`
+  * [`Marker ... *`](Marker)
 * [`SpriteScale`](SpriteScale) `<number>`
 * [`SpriteVariants`](SpriteVariants) `<number>`
 * [`StackSprite`](StackSprite) `<spriteId>`
@@ -41,7 +41,7 @@
 * [`ViewRange`](ViewRange) `<number>`
 * [`Width`](Width) `<tiles>`
 * [`Workers ...`](Workers)
- * [`Worker *`](Worker) `<entityId>`
+  * [`Worker *`](Worker) [`<entityId>`](Entities)
 * [`Workgroup`](Workgroup) `<id>`
 
 TODO:
