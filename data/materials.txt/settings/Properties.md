@@ -15,6 +15,7 @@ Where `<property>` can be one (per use) of the following:
 * `Administrator` - Entities only: Require an `Office` (Room) to work from
 * `DoesNotTire` - Entities only: Never get tired, never need rest
 * `DontAvoid`
+* `Door` - Objects only: The object is a door
 * `Electrical`
 * `Entity` - The object is an Entity (person)
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
