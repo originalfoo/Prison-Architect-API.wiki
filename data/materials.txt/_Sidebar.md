@@ -14,7 +14,7 @@
 * [`AutoOrderQuantity`](AutoOrderQuantity) `<num>`
 * [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
 * [`BlockMovement`](BlockMovement) `true|false`
-* [`BlockVisibility`](BlockVisibility)`true|false`
+* [`BlockVisibility`](BlockVisibility) `true|fals`
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Equipment`](Equipment) `<equipmentId>`
 * [`Group`](Group) [`<groupId>`](group)
