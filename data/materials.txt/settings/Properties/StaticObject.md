@@ -1,6 +1,8 @@
+> Were you looking for [`Group`](Group)|[`BlockedBy`](BlockedBy): [`StaticObject`]?
+
 ##Overview
 
-The `` setting
+The `StaticObject` property defines the object to be a [static](Statics) (something that doesn't move) and adds two new options to its info panel: "Dismantle" and "Dump".
 
 ##Syntax
 
@@ -8,19 +10,23 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 
 ```
-    ...
+    Properties StaticObject
 ```
 
-Where:
-
-* 
-
-##Example
+##Example Mods
 
 ##Notes
+
+When an object is dismantled, it is returned to `Storage` (Room).
+
+When an object is dumped, it is converted to a `Garbage` object and then taken to the `Garbage` (Room) where it will later be collected by a truck and removed from the map.
+
+The `Properties BlockMovement` setting can sometimes block workmen from dismantling/dumping an object.
 
 ##[Scripting](Object Scripting Guide)
 
 ##See Also
 
-* 
+* [`Properties`](Properties) [`Garbage`](Garbage)
+* [`Garbage` (Room)](Garbage \(Room\))
+* [`.Garbage`](obj.Garbage)
