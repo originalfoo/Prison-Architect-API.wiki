@@ -12,7 +12,7 @@ Where `<entityId>` is the id of a entity defined in [`materials.txt`](materials.
 
 > The entity definition in `materials.txt` must contain at least the following settings in its definition block (to make them a proper `Administrator`):
 >
-> * [`Name`] `<entityId>`
+> * [`Name`](Name) `<entityId>`
 > * [`Properties`](Properties) [`Entity`](Entity)
 > * [`Properties`](Properties) [`Staff`](Staff)
 > * [`Properties`](Properties) [`Administrator`](Administrator)
