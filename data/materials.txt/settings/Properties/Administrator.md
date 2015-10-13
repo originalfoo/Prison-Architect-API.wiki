@@ -1,3 +1,5 @@
+> Were you looking for [`research.txt`](research.txt): [`Admin`](Admin \(research.txt\))?
+
 ##Overview
 
 The `Administrator` setting is only applicable to [Entities](Entities) and indicates that they require an [`Office` (Room)](Office \(Room\)) to work from, and are capable of performing [research](research.txt).
@@ -21,7 +23,7 @@ The setting is used in `materials.txt` and must be within a definition block. It
 * [`Properties`](Properties) [`Entity`](Entity) - because administrators are people too!
 * [`Properties`](Properties) [`Staff`](Staff) - give them staff keys
 
-They are able to perform research, as specified in tasks defined in [`research.txt`](research.txt) > [`Admin`](Admin \(research.txt\)), but only if they have their own [`Office` (Room)](Office \(Room\)).
+They are able to perform research, as specified in tasks defined in [`research.txt`](research.txt): [`Admin`](Admin \(research.txt\)), but only if they have their own [`Office` (Room)](Office \(Room\)).
 
 ##[Scripting](Object Scripting Guide)
 
