@@ -11,9 +11,9 @@ The setting is used in `materials.txt` and must be within a definition block. It
     ...
 ```
 
-Where:
+Where `<id>` can be one of the following:
 
-* 
+* StaticObject
 
 ##Example
 
