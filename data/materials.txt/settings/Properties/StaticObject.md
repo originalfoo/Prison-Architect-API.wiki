@@ -1,4 +1,4 @@
-> Were you looking for [`Group`](Group)|[`BlockedBy`](BlockedBy): [`StaticObject`]?
+> Were you looking for [`Group`](Group) [`StaticObject`](Group) or [`BlockedBy`](BlockedBy) [`StaticObject`](Group)?
 
 ##Overview
 
