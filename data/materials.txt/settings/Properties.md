@@ -25,9 +25,11 @@ Where `<property>` can be one (per use) of the following:
 * `ExplodeWhenWet`
 * `Guard` - Entities only: The entity is prison security (gives them Prison Keys)
 * `Improvised` - Equipment only: 
+* `Luxuries` - Equipment only: 
 * `Material`
 * `Metal` - Equipment only(?): sets of metal detectors
 * `MobileObject` - laundry basket
+* `Narcotics` - Equipment only:
 * `NoImport` - Equipment only: 
 * `PrisonersCanWork` - Rooms only: ...
 * `Processor`
