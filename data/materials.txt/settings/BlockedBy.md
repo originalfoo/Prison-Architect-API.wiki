@@ -21,6 +21,12 @@ Where `<group>` is any valid [`Group`](Group) used in `materials.txt`:
 
 If no `BlockedBy` settings are defined, your item defaults to not being blocked by anything.
 
+> There was also an additional group which seems to have been removed (from the game's `materials.txt` anyway) sometime between Alpha 34 and the initial 1.0 release:
+>
+> * `MustBeOutdoors` - required that the object had to be outdoors
+>
+> This value seems to have been replaced by `Requirement Type Outdoor` on [Rooms](Rooms), and there no longer seems to be a way to require that certain objects are placed outdoors.
+
 ##Examples
 
 Most objects are blocked by `Wall`, `StaticObject` and `UtilityStation` groups, so you'll see this a lot:
