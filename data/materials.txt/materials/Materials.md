@@ -20,7 +20,7 @@ The following list includes all possible settings applicable to Materials. Bulle
 * [`ObjectRequired`](ObjectRequired) `<consumableId>`
 * [`Price`](Price) `<number>`
 * [`SoftEdged`](SoftEdged) `<mode>`
-* [`Sprite0..N ...`](SpriteN)
+* [`Sprite0..N ... *`](SpriteN)
   * `x <x> y <y>`
 * [`SpriteType`](SpriteType) `<mode>`
 * [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
