@@ -27,6 +27,8 @@ The `Properties BlockMovement` setting can sometimes block workmen from dismantl
 
 ##See Also
 
+* [`BlockedBy`](BlockedBy) [`StaticObject`](Group)
+* [`Group`](Group) [`StaticObject`](Group)
 * [`Properties`](Properties) [`Garbage`](Garbage)
 * [`Garbage` (Room)](Garbage \(Room\))
 * [`.Garbage`](obj.Garbage)
