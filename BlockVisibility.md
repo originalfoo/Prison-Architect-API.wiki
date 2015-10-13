@@ -26,6 +26,9 @@ Defaults to `false`.
 
 This setting is only used on wall-like materials (but not fence-like materials which you could see through).
 
+When visibility is blocked, it also affects ranged [Weapons](Weapons).
+
 ##See Also
 
 * [`BlockMovement`](BlockMovement)
+* [`ViewRange`](ViewRange)
