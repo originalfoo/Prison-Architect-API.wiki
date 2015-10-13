@@ -34,4 +34,5 @@ You can determine whether an `Administrator` is assigned an office via the [`.Of
 * [Entities](Entities)
 * [`Office` (Room)](Office \(Room\))
 * Clipboard
+* [`research.txt`](research.txt) > [`Admin`](Admin \(research.txt\))
 * [`.Office`](obj.Office)
