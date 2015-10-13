@@ -1,4 +1,6 @@
 * [Home](Home)
+* [Creating a Mod](Creating a Mod)
+* [`data/`](data)
 * [materials.txt](materials.txt)
 * [Scriptable Objects](Scriptable Objects)
 * **[Object Scripting Guide](Object Scripting Guide)**

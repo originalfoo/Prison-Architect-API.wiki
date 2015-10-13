@@ -1,5 +1,7 @@
 * [Home](Home)
-* [`materials.txt`](materials.txt)
+* [Creating a Mod](Creating a Mod)
+* [`data/`](data)
+* **[`materials.txt`](materials.txt)**
 
 **All Settings:**
 
