@@ -1,3 +1,5 @@
+> Were you looking for [`materials.txt`](materials.txt): [`Name`](Name)?
+
 ##Overview
 
 This setting defines the id of the research, which is then referenced by other settings that need to rely on completion of the research task.
@@ -23,4 +25,6 @@ If there is already a definition using the same `<researchId>`, **the existing d
 ##See Also
 
 * [`Requires`](Requires \(research.txt\))
-* [`materials.txt`](materials.txt): [`Research`](Research)
+* [`materials.txt`](materials.txt):
+  * [`Name`](Name)
+  * [`Research`](Research)
