@@ -35,5 +35,5 @@ The setting is not exposed to the scripting environment, and further more the [`
 
 ##See Also
 
-* [Stephen Hawking](https://www.youtube.com/watch?v=u0ZgedSFMJ8&list=PL39_ud5aKSvmFNC1SPl8K5fokjplgXWt-)
+* [Constructing an apple pie](https://www.youtube.com/watch?v=zSgiXGELjbc)
 * [`Object.Spawn()`](Object.Spawn\(\))
