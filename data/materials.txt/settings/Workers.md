@@ -1,6 +1,8 @@
+> This setting [might be deprecated](http://bugs.introversion.co.uk/view.php?id=10187), it's odd that it isn't required for all processors.
+
 ##Overview
 
-The `` setting
+The `Workers` block is used to define one or more [`Worker`](Worker) entity type idss for a `Processor`.
 
 ##Syntax
 
@@ -8,19 +10,9 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 
 ```
-    ...
+    BEGIN Workers
+        Worker <entityId>
+    END
 ```
 
-Where:
-
-* 
-
-##Example
-
-##Notes
-
-##[Scripting](Object Scripting Guide)
-
-##See Also
-
-* 
+For more information see [`Worker`](Worker).
