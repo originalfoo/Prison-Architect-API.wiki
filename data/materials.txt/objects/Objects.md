@@ -6,7 +6,7 @@ Objects form the vast majority of definitions in `materials.txt` so we've furthe
 
 To make an object appear on the "Objects" menu, define the following settings in it's `materials.txt` definition block:
 
-* [`Name`](Name)
+* [`Name`](Name) `<objectId>`
 * [`Price`](Price) - `0` or above
 * [`ConstructionTime`](ConstructionTime) - `0` or above
 
