@@ -10,8 +10,9 @@ The mandatory `Admin` setting indicates which member of your `Administration` st
 
 Where `<entityId>` is the id of a entity defined in [`materials.txt`](materials.txt).
 
-> The entity definition in `materials.txt` must contain at least the following three settings in its definition block (to make them a proper `Administrator`):
+> The entity definition in `materials.txt` must contain at least the following settings in its definition block (to make them a proper `Administrator`):
 >
+> * [`Name`] `<entityId>`
 > * [`Properties`](Properties) [`Entity`](Entity)
 > * [`Properties`](Properties) [`Staff`](Staff)
 > * [`Properties`](Properties) [`Administrator`](Administrator)
