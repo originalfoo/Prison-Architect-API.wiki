@@ -24,5 +24,6 @@ There are several types of definition block in this file as listed below. In add
   * [Trash](Trash) (`Properties` `Rubbish`)
   * [Statics](Statics) (`Properties` `StaticObject`)
   * [Utilities](Utilities) (`Properties` `Utility`)
+    * [Wireables](Wireables) (`Properties` `Wired`)
   * [Vehicles](Vehicles) (`Properties` `Vehicle`)
 * [`BEGIN Room ...`](Rooms)
