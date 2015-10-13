@@ -15,7 +15,9 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 ##Notes
 
-Some categories of [Object](Objects), such as [Entities](Entities) and [Vehicles](Vehicles), probably won't behave as expected if you make them `Wired`. (need to check)
+Some categories of [Object](Objects), such as [Entities](Entities) and [Vehicles](Vehicles), probably won't behave as expected if you make them `Wired` (need to do more testing). [Doors](Doors) in particular definitely do not like being `Wired` and will fail in spectacular ways.
+
+If you are creating a custom `Wired` object, it will be useless without some scripting...
 
 ##[Scripting](Object Scripting Guide)
 
