@@ -17,6 +17,12 @@ The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 * [`Properties`](Properties) `Entity`
 * [`Properties`](Properties) `DoesNotTire`
 
+##Notes
+
+`Prisoner` entities have the most extensive range of features of all [Objects](Objects), yet alone [Entities](Entities), giving each one a unique character.
+
+They can perform a wide range of tasks including working, fighting, satisfying needs, escaping, etc.
+
 ##[Scripting](Object Scripting Guide)
 
 Prisoner entities expose the following [Properties](Object Properties):
