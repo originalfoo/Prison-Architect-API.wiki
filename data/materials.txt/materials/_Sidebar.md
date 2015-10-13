@@ -42,17 +42,17 @@
 > `ConcreteTiles` can also be used indoors
 
 * [`ConcreteTiles`](ConcreteTiles \(Material\))
+* [`Gravel`](Gravel \(Material\))
 * [`PavingStone`](PavingStone \(Material\))
+* [`Stone`](Stone \(Material\))
 
 **Outdoor Terrain**
 
 * [`Dirt`](Dirt \(Material\))
 * [`Grass`](Grass \(Material\))
-* [`Gravel`](Gravel \(Material\))
 * [`LongGrass !`](LongGrass \(Material\))
 * [`Mud !`](Mud \(Material\))
 * [`Sand`](Sand \(Material\))
-* [`Stone`](Stone \(Material\))
 * [`Water !`](Water \(Material\))
 
 **Roads**
