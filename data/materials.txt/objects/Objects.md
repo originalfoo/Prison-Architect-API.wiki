@@ -14,7 +14,7 @@ To make an object appear on the "Objects" menu, define the following settings in
 
 To make the object appear on the "Utilities" menu you'll need to define at least one of the following settings:
 
-* [`Group`](Group) `Utility`
+* [`Group`](Group) [`UtilityStation`](Group#utilitystation)
 * [`Properties`](Properties) [`Utility`](Utility) (not checked)
 * [`Properties`](Properties) [`Wired`](Wired)
 
