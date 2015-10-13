@@ -9,8 +9,8 @@ There are several categories and subcategories of item that can be defined in `m
 * [Callouts](Callouts)
 * [Equipments](Equipments)
  * Contraband:
-  * [Luxury](Luxury) (`Properties` `Luxuries`)
-  * [Narcotic](Narcotic) (`Properties` `Narcotics`)
+   * [Luxury](Luxury) (`Properties` `Luxuries`)
+   * [Narcotic](Narcotic) (`Properties` `Narcotics`)
  * [Tool](Tool) (`Properties` `Tool`)
  * [Weapon](Weapon) (`Properties` `Weapons`)
 * [Materials](Materials)
