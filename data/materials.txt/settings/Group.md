@@ -23,9 +23,13 @@ Where `<groupId>` can be one of the following:
 
 ##Example
 
+```
+    Group StaticObject
+```
+
 ##Notes
 
-The primary use of `Group` seems to be in relation to `BlockedBy` settings which limit where items can be placed or where entities can walk.
+The primary use of `Group` seems to be in relation to [`BlockedBy`](BlockedBy) settings which limit where items can be placed or where entities can walk.
 
 It appears that some definitions have hard-coded groups, for example `ElectricalCable` and the various walls (need to check).
 
