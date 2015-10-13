@@ -16,13 +16,13 @@ The following list includes all possible settings applicable to Materials. Bulle
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`IndoorOutdoor`](IndoorOutdoor) `<mode>`
 * [`MoveCost`](MoveCost) `<number>`
-* [`NumSprites`](NumSprites) `<number>`
+* **[`NumSprites`](NumSprites) `<number>`**
 * [`ObjectRequired`](ObjectRequired) `<consumableId>`
 * [`Price`](Price) `<number>`
 * [`SoftEdged`](SoftEdged) `<mode>`
-* [`Sprite0..N ... *`](SpriteN)
-  * `x <x> y <y>`
-* [`SpriteType`](SpriteType) `<mode>`
+* **[`Sprite0..N ... *`](SpriteN)** - at least one block
+  * **`x <x> y <y>`**
+* **[`SpriteType`](SpriteType) `<mode>`**
 * [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
 
 **`END`**
