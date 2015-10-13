@@ -22,7 +22,7 @@ A list of applicable settings (and common values, where applicable) is shown bel
 
 `BEGIN Object`
 
-* **[`Name`](Name)**
+* **[`Name`](Name) `<entityId>`**
 * [`BlockedBy`](BlockedBy) [`Wall`](Group#wall)
 * [`BlockedBy`](BlockedBy) [`StaticObject`](Group#staticobject)
 * [`BlockedBy`](BlockedBy) [`UtilityStation`](Group#utilitystation)
