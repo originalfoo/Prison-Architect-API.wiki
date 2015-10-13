@@ -22,7 +22,7 @@ There are several types of definition block in this file as listed below. In add
   * [Doors](Doors) (`Properties` `Door`)
   * [Entities](Entities) (`Properties` `Entity`)
   * [Trash](Trash) (`Properties` `Rubbish`)
-  * [Static Objects] (`Properties` `StaticObject`)
+  * [Statics] (`Properties` `StaticObject`)
   * [Utilities](Utilities) (`Properties` `Utility`)
   * [Vehicles](Vehicles) (`Properties` `Vehicle`)
 * [`BEGIN Room ...`](Rooms)
