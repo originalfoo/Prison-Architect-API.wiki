@@ -1,11 +1,32 @@
+> To avoid confusion with ground and building materials (this page), we refer to [`Properties`](Properties) [`Material`](Material) objects as [Consumables](Consumables)
+
 ##Overview
+
+Materials are used for terrain textures, floors, walls and building foundations. There are a few special ones for fire damage (which are themselves non-flammable) and several non-placeable ones that are mostly used in campaign scenarios.
 
 ##[materials.txt](materials.txt)
 
 ##Notes
 
+The non-buildable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
+
+The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the fire.
+
+The `Water` material seems to be hard-coded to prevent tunnelling.
+
 ##[Scripting](Object Scripting Guide)
+
+Access to materials is extremely limited in the scripting API.
+
+* [`Object.GetMaterial()`](Object.GetMaterial\(\)) returns the `<materialId>` for a given `x,y` co-ordinate on the map.
+* [`.Walls`](obj.Walls) gives some idea of whether there are walls adjacent to a specific map tile (although it doesn't handle walls on opposite sides very well)
+
+While very limited, these features have facilitated things like gardening/vegetable mods that only allow growing plants on soil (dirt, grass, etc) and other mods to make 'wandering' entities which are constrained by walls.
+
+The "Commands" materials generally relate to user interactions on the Foundations menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
 
 ##See Also
 
-* 
+* [`Properties`](Properties) [`Material`](Material) aka [Consumables](Consumables)
+* [`Object.GetMaterial()`](Object.GetMaterial\(\))
+* [`.Walls`](obj.Walls)
