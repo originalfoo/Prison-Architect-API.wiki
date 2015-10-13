@@ -1,6 +1,6 @@
 ##Overview
 
-The `` setting
+The `AutoOrder` setting defines the id of whatever it is you want the object being defined to regularly order.
 
 ##Syntax
 
@@ -8,19 +8,30 @@ The setting is used in `materials.txt` and must be within a definition block. It
 
 
 ```
-    ...
+    AutoOrder <id>
 ```
 
-Where:
-
-* 
+Where `<id>` is the value of the `Name` setting for the object you want to regularly order. 
 
 ##Example
 
+```
+    AutoOrder Tree
+```
+
+##Example Mods
+
+* [Improved Workshop Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=514236957) - spawns a dummy object that has these properties in order to bulk-purchase trees whenever more trees are needed.
+
 ##Notes
+
+Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) - the item being defined will automatically order the specified quantity of the specified item type once per day. It will also place an order as soon as it's first spawned on the map.
 
 ##[Scripting](Object Scripting Guide)
 
+The scripting API doesn't expose either setting, however you can define a dummy object and then spawn it if you want to programmatically order items.
+
 ##See Also
 
-* 
+* [`AutoOrderQuantity`](AutoOrderQuantity)
+* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
