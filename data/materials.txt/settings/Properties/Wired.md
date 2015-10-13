@@ -13,6 +13,11 @@ The setting is used in `materials.txt` and must be within a definition block. It
     Properties Wired
 ```
 
+##Example Mods
+
+* [Circuit Isolator](http://steamcommunity.com/sharedfiles/filedetails/?id=528388013) - uses wired connections to switch between power circuits
+* [Road Sensors](http://steamcommunity.com/sharedfiles/filedetails/?id=485302724) - uses wired connections to open road gates
+
 ##Notes
 
 Some categories of [Object](Objects), such as [Entities](Entities) and [Vehicles](Vehicles), probably won't behave as expected if you make them `Wired` (need to do more testing). [Doors](Doors) in particular definitely do not like being `Wired` and will fail in spectacular ways.
