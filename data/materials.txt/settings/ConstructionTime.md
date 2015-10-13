@@ -35,5 +35,5 @@ The setting is not exposed to the scripting environment, and further more the [`
 
 ##See Also
 
-* [Constructing an apple pie](https://www.youtube.com/watch?v=zSgiXGELjbc)
+* [Constructing an apple pie from scratch](https://www.youtube.com/watch?v=zSgiXGELjbc)
 * [`Object.Spawn()`](Object.Spawn\(\))
