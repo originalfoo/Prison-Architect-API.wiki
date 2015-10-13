@@ -8,7 +8,7 @@
 > [Object Scripting Guide](Object Scripting Guide)
 
 * [`Name`](Name) `<objectId>`
-* [`AttaachToWall`](AttaachToWall) `true|false`
+* [`AttachToWall`](AttachToWall) `true|false`
 * [`AutoOrder`](AutoOrder) `<objectId>`
 * [`AutoOrderQuantity`](AutoOrderQuantity) `<number>`
 * [`BlockedBy *`](BlockedBy) `<groupId>`
