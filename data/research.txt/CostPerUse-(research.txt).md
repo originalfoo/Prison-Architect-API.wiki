@@ -1,6 +1,6 @@
 ##Overview
 
-The `CostPerUse` setting adds a per-use cost to whatever it is that the research unlocks.
+The `CostPerUse` setting adds a per-spawn cost to whatever it is that the research unlocks.
 
 ##Syntax
 
@@ -8,11 +8,11 @@ The `CostPerUse` setting adds a per-use cost to whatever it is that the research
     CostPerUse <number>
 ```
 
-Where `<number>` is the *not-necessarily-US-dollars* dollar cost per use of anything unlocked by the research. It should be a negative number (cost) rather than positive (revenue).
+Where `<number>` is the *not-necessarily-US-dollars* dollar cost per spawn of anything unlocked by the research. It should be a negative number (cost) rather than positive (revenue).
 
 ##Example
 
-Subtract $100 from player bank account whenever they use something unlocked by the research...
+Subtract $100 from player bank account whenever they spawn something unlocked by the research...
 
 ```
     Cost -100
