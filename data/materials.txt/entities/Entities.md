@@ -29,7 +29,7 @@ A list of applicable settings (and common values, where applicable) is shown bel
 * **[`Sprite`](Sprite)**
 * [`SpriteVariants`](SpriteVariants)
 * [`Toughness`](Toughness)
-* [`ViewRange`](ViewRange)
+* [`ViewRange`](ViewRange)  
 `END`
 
 ##Notes
