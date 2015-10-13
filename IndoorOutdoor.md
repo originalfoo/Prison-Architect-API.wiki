@@ -1,0 +1,37 @@
+##Overview
+
+This `IndoorOutdoor` setting is only applicable to [Materials](Materials) and determines whether the material can be placed indoors, outdoors or both.
+
+##Syntax
+
+This optional setting is used in `materials.txt` and must be within a [Material](Materials) definition block. The setting can be used only once per definition block.
+
+```
+    IndoorOutdoor <mode>
+```
+
+Where `<mode>` is one of the following:
+
+* `0` - both indoor and outdoor
+* `1` - outdoor only
+* `2` - indoor only (only after foundations fully constructed)
+
+If not specified, it defaults to `0`.
+
+##Example
+
+Indoor only...
+
+```
+    IndoorOutdoor 2
+```
+
+##Example Mods
+
+##Notes
+
+The only material in the base game that can be built both indoor and outdoor is `ConcreteTile`.
+
+##See Also
+
+* [`MoveCost`](MoveCost)
