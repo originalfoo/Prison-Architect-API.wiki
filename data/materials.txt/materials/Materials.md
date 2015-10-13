@@ -8,7 +8,7 @@ Materials are used for terrain textures, floors, walls and building foundations.
 
 The following list includes all possible settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
 
-`BEGIN Material`
+**`BEGIN Material`**
 
 * **[`Name`](Name) `<materialId>`**
 * [`BlockMovement`](BlockMovement) true|false
@@ -25,7 +25,7 @@ The following list includes all possible settings applicable to Materials. Bulle
 * [`SpriteType`](SpriteType) `<mode>`
 * [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
 
-`END`
+**`END`**
 
 ##Notes
 
