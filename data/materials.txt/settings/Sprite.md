@@ -1,4 +1,6 @@
-> This page relates to `.spritebank`-related sprite setting. If you were looking for `sprites.png` setting, see [Sprite (sprites.png)](Sprite \(sprites.png\)).
+> This page relates to the `.spritebank`-related sprite setting.
+>
+> If you were looking for `sprites.png` setting, see [Sprite (sprites.png)](Sprite \(sprites.png\)).
 
 ##Overview
 
