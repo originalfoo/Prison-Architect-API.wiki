@@ -6,20 +6,20 @@
 > <sup>`*`</sup> = multi-use <br />`...` = `BEGIN..END` block
 
 * [`Name`](Name) `<id>`
-* [`BlockedBy`<sup>`*`</sup>](BlockedBy) `<id>`
+* [<sup>`*`</sup>`BlockedBy`](BlockedBy) `<id>`
 * [`Equipment`](Equipment) `<id>`
-* [`Group`<sup>`*`</sup>](Group) `<id>`
+* [<sup>`*`</sup>`Group`](Group) `<id>`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
 * [`Price`](Price) `<number>`
-* [`Properties`<sup>`*`</sup>](Properties) `<id>`
+* [<sup>`*`</sup>`Properties`](Properties) `<id>`
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`Research`](Research) `<id>`
 * [`Sprite`](Sprite) `<id>`
-* [`Sprite ...`<sup>`*`</sup>](Sprite \(sprites.png\))
+* [<sup>`*`</sup>`Sprite ...`](Sprite \(sprites.png\))
  * `x <offset> y <offset>`
  * `w <count> h <count>`
  * [`RotateType`](RotateType) `<mode>`
- * [`Marker ...`<sup>`*`</sup>](Marker)
+ * [<sup>`*`</sup>`Marker ...`](Marker)
 * [`SpriteVariants`](SpriteVariants) `<number>`
 * [`Toughness`](Toughness) `<number>`
 * [`ViewRange`](ViewRange) `<number>`
