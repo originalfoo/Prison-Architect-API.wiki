@@ -26,7 +26,7 @@
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
 * [`NumSlots`](NumSlots) `<number>`
 * [`NumSprites`](NumSprites) `<number>`
-* [`ObjectRequired`](ObjectRequired) `<consumableId>`
+* [`ObjectRequired`](ObjectRequired) [`<consumableId>`](Consumables)
 * [`Price`](Price) `<number>`
 * [`Properties *`](Properties) `<id>`
 * [`RenderDepth`](RenderDepth) `<number>`
