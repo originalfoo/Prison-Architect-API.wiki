@@ -46,6 +46,12 @@ While very limited, these features have facilitated things like gardening/vegeta
 
 The "Commands" materials generally relate to user interactions on the Foundations menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
 
+To get a material on the "Foundations" menu, it needs to define at least the following settings:
+
+* [`Name`](Name) `<materialId>`
+* [`ConstructionTime`](ConstructionTime) `<number>`
+* [`Price`](Price) `<number>`
+
 ##See Also
 
 * [`Properties`](Properties) [`Material`](Material) aka [Consumables](Consumables)
