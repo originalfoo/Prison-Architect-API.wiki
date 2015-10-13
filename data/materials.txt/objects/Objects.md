@@ -28,7 +28,7 @@ The following list includes all possible settings applicable to Objects. Note th
 
 `BEGIN Object`
 
-* **[`Name`](Name)**
+* **[`Name`](Name) `<objectId>`**
 * [`AttachToWall`](AttachToWall)
 * [`AutoOrder`](AutoOrder)
 * [`AutoOrderQuantity`](AutoOrderQuantity)
