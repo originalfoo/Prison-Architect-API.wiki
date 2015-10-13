@@ -8,7 +8,7 @@ Materials are used for terrain textures, floors, walls and building foundations.
 
 ##Notes
 
-The non-buildable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
+The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
 The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the fire.
 
