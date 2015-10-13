@@ -19,12 +19,12 @@ A list of applicable settings (and common values, where applicable) is shown bel
 * [`Equipment`](Equipment)
 * [`MoveSpeedFactor`](MoveSpeedFactor)
 * [`Price`](Price)
-* [`Properties`](Properties) `Administrator`
-* [`Properties`](Properties) `DoesNotTire`
-* **[`Properties`](Properties) `Entity`**
-* [`Properties`](Properties) `Guard`
-* [`Properties`](Properties) `Scriptable` - required if you want to script the entity
-* [`Properties`](Properties) `Staff`
+* [`Properties`](Properties) [`Administrator`](Administrator)
+* [`Properties`](Properties) [`DoesNotTire`](DoesNotTire)
+* **[`Properties`](Properties) [`Entity`](Entity)**
+* [`Properties`](Properties) [`Guard`](Guard)
+* [`Properties`](Properties) [`Scriptable`](Scriptable) - required if you want to script the entity
+* [`Properties`](Properties) [`Staff`](Staff)
 * **[`RenderDepth`](RenderDepth) `2`**
 * [`Research`](Research)
 * **[`Sprite`](Sprite)**
