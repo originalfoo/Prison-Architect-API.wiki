@@ -10,6 +10,7 @@ All entities are defined in [`materials.txt`](materials.txt).
 
 A list of applicable settings (and common values, where applicable) is shown below in alphabetical order. **Bold** settings are mandatory, all other settings are optional.
 
+`BEGIN Object`
 * **[`Name`](Name)**
 * [`BlockedBy`](BlockedBy) `Wall`
 * [`BlockedBy`](BlockedBy) `StaticObject`
@@ -29,6 +30,7 @@ A list of applicable settings (and common values, where applicable) is shown bel
 * [`SpriteVariants`](SpriteVariants)
 * [`Toughness`](Toughness)
 * [`ViewRange`](ViewRange)
+`END`
 
 ##Notes
 
