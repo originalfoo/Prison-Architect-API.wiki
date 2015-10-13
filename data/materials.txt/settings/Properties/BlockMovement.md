@@ -26,7 +26,9 @@ It would be nice if material definitions used the [same approach](http://bugs.in
 
 ##Notes
 
-This property can sometimes make it impossible for workers to dismantle or dump an object.
+When used on [Materials](Materials), the property automatically adds the material to [`Group Wall`](Group).
+
+When used on [Objects](Objects) can sometimes make it impossible for workers to dismantle or dump a [`StaticObject`](StaticObject).
 
 ##[Scripting](Object Scripting Guide)
 
