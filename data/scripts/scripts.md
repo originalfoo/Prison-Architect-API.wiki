@@ -22,19 +22,21 @@ YourModFolder/data/scripts/MyFirstObject.lua
 
 Each time a scripted object is placed on the map, a new instance of it's script will be created in a sandboxed (isolated) Lua environment.
 
-## Script Structure
+## [`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+
+A brief outline of the structure of a script file is shown below:
 
 ```lua
 -- Code outside of functions runs immediately after script loaded
--- This is useful for defining local variables:
 
+-- This is useful for defining local variables:
 local foo = 'bar' -- Create local variable 'foo', set it's value to "bar"
 
-function Create()
+function Create() -- event
    -- Code here runs after object is fully constructed on map
 end
 
-function Update( elapsedTime )
+function Update( elapsedTime ) -- event
     -- Code here will be run every 'update' (dozens of times per second)
     -- It's strongly recommended to 'despam' this function
 end
