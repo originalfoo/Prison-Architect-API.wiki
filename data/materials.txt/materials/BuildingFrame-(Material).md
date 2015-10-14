@@ -29,7 +29,7 @@ The `BuildingFrame` is constructed from the edges of the building due to the `Bl
 
 If there isn't a [door](Doors) or other gap in the walls, the building construction won't complete; in this scenario the `BuildingFrame` will remain indefinitely until a door is placed.
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 

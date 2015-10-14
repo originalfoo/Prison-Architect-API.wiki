@@ -26,7 +26,7 @@ A layer of `BuildingFrame` material will be constructed first, then the floor wi
 
 If enabled in the "Foundations" menu, `Light` objects will be placed at intervals throughout the building once fully constructed.
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
 
 Not currently scriptable.
 

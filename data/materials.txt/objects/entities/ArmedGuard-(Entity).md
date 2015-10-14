@@ -30,7 +30,7 @@ Unlike most other prison staff, armed guards don't get tired.
 
 Armed guards can be assigned to patrols and deployed to rooms.
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
 
 `ArmedGuard` entities expose the following [Properties](Object Properties):
 

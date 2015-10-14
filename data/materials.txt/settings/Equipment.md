@@ -28,7 +28,7 @@ It can only be used in definitions which also include the [`Properties Entity`](
 
 If the entity becomes unconscious or is killed, they will drop the equipment on the floor at which point it can be picked up by another entity (usually a `Prisoner` or `Workman`).
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
 
 The property is exposed in scripts as [`.Equipment`](obj.Equipment).
 

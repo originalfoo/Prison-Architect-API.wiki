@@ -28,7 +28,7 @@ Where `<entityId>` is the value of a [`Name`](Name) property from the applicable
 
 I literally have no idea what this setting does, as Prisoners seem to be the default workers for all processors, so why restate the obvious?
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
 
 Meh.
 

@@ -27,7 +27,7 @@ The default floor covering for all completed building foundations.
 Interestingly, despite being an indoor-only material, `ConcreteFloor` is automatically placed around any `PerimeterWall` that is built outdoors except for a few places where there are flower decals.
 
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
