@@ -46,7 +46,7 @@ A `ConcreteWall` is automatically constructed around completed `BuildingConcrete
 
 ##[Scripting](Object Scripting Guide)
 
-See [`Object.GetMaterial()`](Object.GetMaterial\(\))
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 
 ##See Also
 
