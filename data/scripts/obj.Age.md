@@ -19,7 +19,7 @@ Values:
 
 ##Example
 
-```
+```lua
 -- if garbage is too old, let's destroy it
 
 local maxAge = 720 -- 60 prison mins * 12hrs (12 real-life minutes)
