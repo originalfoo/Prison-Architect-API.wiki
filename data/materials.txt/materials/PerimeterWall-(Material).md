@@ -27,12 +27,15 @@ The `PerimeterWall` material is a super-strong wall structure for outdoor use th
 
 The `PerimeterWall` is much stronger than it's `BrickWall` and `ConcreteWall` counterparts. In addition, it greatly inhibits tunnelling due to it's very low `MoveCost` value.
 
+When building `PerimeterWall`, the game will often place `ConcreteFloor` adjacent to the wall. Which is strange, considering that `ConcreteFloor` is an indoor-only floor covering.
+
 ##[Scripting](Object Scripting Guide)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 
 ##See Also
 
+* [`ConcreteFloor` (Material)](ConcreteFloor \(Material\))
 * [`BrickWall` (Material)](BrickWall \(Material\))
 * [`ConcreteWall` (Material)](ConcreteWall \(Material\))
 * [`BurntWall` (Material)](BurntWall \(Material\))
