@@ -1,6 +1,6 @@
 ## Getting Started
 
-Most objects that appear on the map can be scripted, but first you have to tell PA that you want them scripted. To do this, add the following to your object definition in [materials.txt](materials.txt):
+Most objects that appear on the map can be scripted, but first you have to tell PA that you want them scripted. To do this, add the following to your object definition in [`materials.txt`](materials.txt):
 
 ```
     Properties           Scripted
@@ -12,9 +12,9 @@ Next, you need to create the script file. It should be in the following folder w
 YourModFolder/data/scripts/
 ```
 
-The filename is should be the [`<objectId>`](Objects) (with same capitalisation as you used in `materials.txt`, otherwise it will not work on Linux) with an extension of `.lua`.
+The filename is should be the [`<objectId>`](Objects) (with same capitalisation as you used in `materials.txt`, otherwise it will not work on Linux) with an extension of [`.lua`](Lua).
 
-For example, if your object's `Name` in `materials.txt` is `MyFirstObject`, PA will expect to find the script here:
+For example, if your object's `Name` in `materials.txt` is `MyFirstObject` then PA will expect to find the script here:
 
 ```
 YourModFolder/data/scripts/MyFirstObject.lua
@@ -28,10 +28,10 @@ Each time a scripted object is placed on the map, a new instance of it's script 
 -- Code outside of functions runs immediately after script loaded
 -- This is useful for defining local variables:
 
-local foo = 'bar' -- create local variable 'foo', set it's value to "bar"
+local foo = 'bar' -- Create local variable 'foo', set it's value to "bar"
 
 function Create()
-   -- code runs here after object is fully constructed on map
+   -- Code here runs after object is fully constructed on map
 end
 
 function Update( elapsedTime )
