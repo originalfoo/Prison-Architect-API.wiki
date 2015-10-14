@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials)
+
 The `Sprite0..N ... *` block is only applicable to [Materials](Materials) and is part of the process used to define the sprites for the material (see Notes section below for full details).
 
 > This doesn't work the same way as most other sprites, if you haven't already done so see [`SpriteType`](SpriteType) setting which determines how many sprite blocks you'll need to define and why.
