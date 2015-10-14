@@ -8,25 +8,24 @@ The Warden entity is vital in sandbox games as it enables other key staff entiti
 
 The entity is defined in [`materials.txt`](materials.txt):
 
-```
-# Taken from PA v1.0
+`BEGIN Object`
 
-BEGIN Object
-    Name                 Warden
-    Price                -1000  
-    RenderDepth          2  
-    ViewRange            3
-    Toughness            5
-    BlockedBy            Wall
-    BlockedBy            StaticObject  
-    BlockedBy            UtilityStation  
-    Research             Warden
-    Sprite               Warden  
-    Properties           Entity
-    Properties           Administrator
-    Properties           Staff
-    Equipment            Clipboard
-END
+* [`Name`](Name) `Warden`
+* [`Price`](Price) `-1000`
+* [`RenderDepth`](RenderDepth) `2`
+* [`ViewRange`](ViewRange) `3`
+* [`Toughness`](Toughness) `5`
+* [`BlockedBy`](BlockedBy) `Wall`
+* [`BlockedBy`](BlockedBy) `StaticObject`
+* [`BlockedBy`](BlockedBy) `UtilityStation`
+* [`Research`](Research) `Warden`
+* [`Sprite`](Sprite) `Warden`
+* [`Properties`](Properties) `Entity`
+* [`Properties`](Properties) `Administrator`
+* [`Properties`](Properties) `Staff`
+* [`Equipment`](Equipment) `Clipboard`
+
+`END`
 ```
 
 ##Notes
