@@ -30,7 +30,7 @@ Unlike most other prison staff, armed guards don't get tired.
 
 Armed guards can be assigned to patrols and deployed to rooms.
 
-##[Scripting](scripts)
+##[scripts](scripts)
 
 `ArmedGuard` entities expose the following [Properties](Object Properties):
 

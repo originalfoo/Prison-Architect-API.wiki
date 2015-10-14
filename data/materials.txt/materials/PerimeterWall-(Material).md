@@ -29,7 +29,7 @@ The `PerimeterWall` is much stronger than it's `BrickWall` and `ConcreteWall` co
 
 When building `PerimeterWall`, the game will often automatically place `ConcreteFloor` material on tiles adjacent to the wall. Which is strange, considering that `ConcreteFloor` is an indoor-only floor covering.
 
-##[Scripting](scripts)
+##[scripts](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 

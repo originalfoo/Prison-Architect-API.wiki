@@ -11,6 +11,6 @@ The ??? entity is defined in [`materials.txt`](materials.txt).
 ??
 ```
 
-##[Scripting](scripts)
+##[scripts](scripts)
 
 ??

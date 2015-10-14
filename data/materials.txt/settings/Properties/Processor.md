@@ -19,7 +19,7 @@ Where:
 
 ##Notes
 
-##[Scripting](scripts)
+##[scripts](scripts)
 
 ##See Also
 

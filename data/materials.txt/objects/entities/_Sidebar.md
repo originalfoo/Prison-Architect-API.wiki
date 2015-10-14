@@ -6,7 +6,7 @@
 
 **Guides:**
 
-* [Object Scripting](scripts)
+* [scripts](scripts)
 
 **Prisoners:**
 

@@ -24,7 +24,7 @@ The `FancyTiles` material is an indoor floor covering with normal movement speed
 
 Often used in chapel and visitor room.
 
-##[Scripting](scripts)
+##[scripts](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

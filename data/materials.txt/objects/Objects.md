@@ -69,6 +69,6 @@ Note that some may be incompatible with each other or give strange results. For 
 
 `END`
 
-##[Scripting](scripts)
+##[scripts](scripts)
 
-All objects can be scripted. To learn more, see the [Object Scripting Guide](scripts).
+All objects can be scripted. To learn more, see the [scripts](scripts).

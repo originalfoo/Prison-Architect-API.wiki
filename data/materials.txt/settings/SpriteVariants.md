@@ -30,7 +30,7 @@ If `<choices>` is less than the number of sprites actually defined, it will limi
 
 It's recommended to keep all sprites the same format when using `SpriteVariants`, otherwise the game will get terribly confused.
 
-##[Scripting](scripts)
+##[scripts](scripts)
 
 Scripts can get and set the sprite index in use at any time via the [`.SubType`](obj.SubType) property. This opens up some interesting possibilities, for example you could set random traits, features or state for your object based on which sprite the game randomly chose for it.
 
