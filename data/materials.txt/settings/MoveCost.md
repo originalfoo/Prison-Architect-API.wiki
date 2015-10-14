@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials)
+
 This `MoveCost` setting is only applicable to [Materials](Materials) and determines what effects the material has on the walking speed of [Entities](Entities).
 
 ![MoveCost](./data/materials.txt/settings/MoveCost.png)
