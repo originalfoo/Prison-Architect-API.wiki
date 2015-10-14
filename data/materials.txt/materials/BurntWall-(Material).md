@@ -2,7 +2,7 @@
 
 [![Foundations](./ui/toolbar/Foundations.png)](Materials)
 
-The `BurntWall` material is is a special kind of wall that automatically overlaid on walls that have suffered prolonged exposure to `Fire`. 
+The `BurntWall` material is is a special kind of wall that is automatically overlaid on walls that have suffered prolonged exposure to `Fire`. 
 
 ##[materials.txt](materials.txt)
 
