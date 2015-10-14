@@ -12,18 +12,18 @@ This optional setting is used in `materials.txt` and must be within a definition
 
 Where `<property>` can be one (per use of the `Properties` setting) of the following:
 
-* [`Administrator`](Administrator) - Entities only: Require an `Office` (Room) to work from
+* [`Administrator`](Administrator) - [Entities only](Entities): Require an `Office` (Room) to work from
 * [`BlockMovement`](BlockMovement) 
 * [`BuiltOnWall`](BuiltOnWall) 
-* [`CanPlaceOnRoad`](CanPlaceOnRoad) - Objects only: Can be built on top of roads (eg. `RoadGate`)
+* [`CanPlaceOnRoad`](CanPlaceOnRoad) - [Objects only](Objects): Can be built on top of roads (eg. `RoadGate`)
 * [`CutsceneMarker`](CutsceneMarker) 
-* [`DoesNotTire`](DoesNotTire) - Entities only: Never get tired, never need rest
+* [`DoesNotTire`](DoesNotTire) - [Entities only](Entities): Never get tired, never need rest
 * [`DontAvoid`](DontAvoid) 
 * [`Door`](Door) - Objects only: The object is a door
 * [`Electrical`](Electrical) 
-* [`Entity`](Entity) - The object is an Entity (person)
+* [`Entity`](Entity) - The object is an [Entity](Entities) (person)
 * [`ExplodeWhenWet`](ExplodeWhenWet) 
-* [`Guard`](Guard) - Entities only: The entity is prison security (gives them Prison Keys)
+* [`Guard`](Guard) - [Entities only](Entities): The entity is prison security (gives them Prison Keys)
 * [`Improvised`](Improvised) - Equipment only: 
 * [`Luxuries`](Luxuries) - Equipment only: 
 * [`Material`](Material) 
@@ -35,21 +35,21 @@ Where `<property>` can be one (per use of the `Properties` setting) of the follo
 * [`Processor`](Processor) 
 * [`RangedWeapon`](RangedWeapon) - Equipment only: 
 * [`RequiresSector`](RequiresSector) - Rooms only: ...
-* [`RoomSpecific`](RoomSpecific) - Objects only: Auto-hide on Objects menu until suitable room in view
-* [`Rubbish`](Rubbish) 
-* [`Scriptable`](Scriptable) - The object is scriptable (see [Object Scripting Guide](Object Scripting Guide))
-* [`Sellable`](Sellable) 
+* [`RoomSpecific`](RoomSpecific) - [Objects only](Objects): Auto-hide on "Objects" menu until suitable room in view
+* [`Rubbish`](Rubbish) - [Objects only](Objects): The item will be taken to [`Garbage` (Room)](Garbage \(Room\))
+* [`Scriptable`](Scriptable) - [Objects only](Objects): The object is [scriptable](Object Scripting Guide))
+* [`Sellable`](Sellable) - [Objects only](Objects): Automatically export the object to Profit $$$
 * [`ShelfObject`](ShelfObject) 
-* [`SlowDelivery`](SlowDelivery) 
+* [`SlowDelivery`](SlowDelivery) - The item must be delivered by truck (it won't magically appear in storage)
 * [`Smelly`](Smelly) - Equipment only(?): Dogs can smell it
-* [`Staff`](Staff) - Entities only: The entity is a member of staff (gives then Staff Keys)
-* [`StaticObject`](StaticObject) 
+* [`Staff`](Staff) - [Entities only](Entities): The entity is a member of staff (gives then Staff Keys)
+* [`StaticObject`](StaticObject) - [Objects only](Objects): The item can be dismantled or dumped
 * [`Tools`](Tools) - Equipment only: ?
 * [`Uncloneable`](Uncloneable) - prevents the item from being cloned with clone tool
-* [`Utility`](Utility) 
-* [`Vehicle`](Vehicle) 
+* [`Utility`](Utility) - [Objects only](Objects): The item is a vehicle (can be used by [Callouts](Callouts))
+* [`Vehicle`](Vehicle) - [Objects only](Objects)
 * [`Weapons`](Weapons) - Equipment only: 
-* [`Wired`](Wired) 
+* [`Wired`](Wired) - [Objects only](Objects)
 
 ##Example
 
