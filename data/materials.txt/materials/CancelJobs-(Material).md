@@ -6,7 +6,7 @@ The `CancelJobs` material is used by the player as a tool to remove walls.
 
 `BEGIN Material`
 
-* [`Name`](Name) `DemolishWalls`
+* [`Name`](Name) `CancelJobs`
 * [`ConstructionTime`](ConstructionTime) `1.00000`
 * [`SoftEdged`](SoftEdged) `-1`
 * `BEGIN` [`Sprite0`](SpriteN) `x 0` `y 3` `END`
