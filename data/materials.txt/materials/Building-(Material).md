@@ -12,7 +12,7 @@ The `Building` material defines the brick building foundations.
 * [`MoveCost`](MoveCost) `0.800000`
 * [`SoftEdged`](SoftEdged) `-1`
 * [`IndoorOutdoor`](IndoorOutdoor) `1`
-* `BEGIN` [`Sprite0`](SpriteN) `x 6  y 14  END`
+* `BEGIN` [`Sprite0`](SpriteN) `x 6` `y 14` `END`
 
 `END`
 
