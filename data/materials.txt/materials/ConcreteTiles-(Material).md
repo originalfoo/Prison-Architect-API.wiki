@@ -24,7 +24,7 @@ The `ConcreteTiles` material is an all-purpose floor covering with faster than n
 
 Can be used both indoor and outdoor.
 
-Automatically placed around `PerimeterWall` and also placed when using `DemolishWalls` tool on building walls situated at the outside edge of foundations.
+Automatically placed when using `DemolishWalls` tool on walls situated on the outer edge of building foundations.
 
 ##[Scripting](Object Scripting Guide)
 
@@ -33,6 +33,5 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 ##See Also
 
 * [`DemolishWalls` (Material)](DemolishWalls \(Material\))
-* [`PerimeterWall` (Material)](PerimeterWall \(Material\))
 * [`ConcreteFloor` (Material)](ConcreteFloor \(Material\))
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
