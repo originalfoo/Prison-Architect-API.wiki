@@ -2,7 +2,7 @@
 
 [![Foundations](./ui/toolbar/Foundations.png)](Materials)
 
-The `BurntWall` material is is a special kind of wall that automatically replaces other types of wall when they have had prolonged exposure to `Fire`. 
+The `BurntWall` material is is a special kind of wall that automatically overlaid on walls that have suffered prolonged exposure to `Fire`. 
 
 ##[materials.txt](materials.txt)
 
@@ -26,7 +26,9 @@ The `BurntWall` material is is a special kind of wall that automatically replace
 
 `BurntWall` is not flammable.
 
-The material is overlayed on top of existing walls to blacken them.
+The material is overlaid on top of existing walls to blacken them.
+
+The `ObjectRequired` causes deliveries of `Brick` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
 
 ##[Scripting](Object Scripting Guide)
 
@@ -35,4 +37,5 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 ##See Also
 
 * [`BurntFloor` (Material)](BurntFloor \(Material\))
+* [`Brick` (Consumable)](Brick \(Consumable\))
 * `Fire` (Object)
