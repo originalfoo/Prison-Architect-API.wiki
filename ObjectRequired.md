@@ -30,5 +30,7 @@ If no consumable resource is specified the construction will start immediately w
 
 ##See Also
 
+* [`ConstructionTime`](ConstructionTime)
+* [`Price`](Price)
 * [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
 * [Consumables](Consumables)
