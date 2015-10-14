@@ -1,6 +1,6 @@
 ##Overview
 
-The `Building` material defines the brick building foundations.
+The `Building` material defines the foundations for `BrickWall` buildings.
 
 ##[materials.txt](materials.txt)
 
