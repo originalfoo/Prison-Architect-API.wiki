@@ -37,7 +37,7 @@ To get a material on the "Materials" menu, it needs to define at least the follo
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Price`](Price) `<number>`
 
-To move the material to the "Foundations" nenu, it needs the following additional setting:
+To move the material to the "Foundations" nenu, it seems to need the following additional setting (or maybe just have `Wall` in the `<materialId>`?):
 
 * [`BlockMovement`](BlockMovement) `true`
 
