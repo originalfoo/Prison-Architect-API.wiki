@@ -9,7 +9,7 @@ The `ConcreteFloor` material is an indoor floor covering with slightly faster th
 `BEGIN Material`
 
 * [`Name`](Name) `ConcreteFloor`
-* [`MoveCost`](ConstructionTime) `1.20000`
+* [`MoveCost`](MoveCost) `1.20000`
 * [`SoftEdged`](SoftEdged) `1`
 * [`IndoorOutdoor`](IndoorOutdoor) `2`
 * [`ObjectRequired`](ObjectRequired) `Concrete`
