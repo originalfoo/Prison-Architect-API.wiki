@@ -26,6 +26,8 @@ The `BurntWall` material is is a special kind of wall that automatically replace
 
 `BurntWall` is not flammable.
 
+The material is overlayed on top of existing walls to blacken them.
+
 ##[Scripting](Object Scripting Guide)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\))
