@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/PerimeterWall.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/PerimeterWall.png)
 
 The `PerimeterWall` material is a super-strong wall structure for outdoor use that makes it hard for prisoners to escape. 
 
@@ -23,15 +23,15 @@ The `PerimeterWall` material is a super-strong wall structure for outdoor use th
 
 `END`
 
+##[`data/`](data)[`scripts/`](scripts)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
+
 ##Notes
 
 The `PerimeterWall` is much stronger than it's `BrickWall` and `ConcreteWall` counterparts. In addition, it greatly inhibits tunnelling due to it's very low `MoveCost` value.
 
 When building `PerimeterWall`, the game will often automatically place `ConcreteFloor` material on tiles adjacent to the wall. Which is strange, considering that `ConcreteFloor` is an indoor-only floor covering.
-
-##[`data/`](data)[`scripts/`](scripts)
-
-See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 
 ##See Also
 
