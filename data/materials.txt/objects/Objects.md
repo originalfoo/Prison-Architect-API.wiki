@@ -51,7 +51,7 @@ Note that some may be incompatible with each other or give strange results. For 
 
 ##[`data/`](data)[`scripts/`](scripts)
 
-All objects can be scripted. To learn more, see [`data/`](data)[`scripts/`](scripts).
+All objects can be scripted. To learn more, see [`scripts/`](scripts).
 
 ##Notes
 
