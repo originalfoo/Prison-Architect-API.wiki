@@ -32,5 +32,5 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 ##See Also
 
-* [`BurntFloor`](BurntFloor \(Material\))
-* `Fire`
+* [`BurntFloor` (Material)](BurntFloor \(Material\))
+* `Fire` (Object)
