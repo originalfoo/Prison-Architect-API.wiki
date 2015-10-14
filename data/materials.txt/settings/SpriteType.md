@@ -12,12 +12,12 @@ This **mandatory setting** is used in `materials.txt` and must be within a [`BEG
 
 Where `<mode>` defines how the sprite is constructed (more detail in examples later):
 
-* `SingleSprite` - a single sprite is used for every tile of the material
-* `RandomList` - a list of sprites are defined, and one is chosen at random for each tile
-* `RandomArea` - two sprite blocks define a region from within which a random sprite will be chosen for each tile
-* `AlignedArea` - similar to `RandomArea` but chooses sprites in directional sequence aligned to map origin
-* `Linked` - similar to `connected` but you define every sprite in the list as a separate sprite block
-* `Connected` - used for walls, a range of sprites covering all combinations of adjacent wall are arranged in a pre-defined sequence; a single sprite block defines the top-left corner
+* **`SingleSprite`** - a single sprite is used for every tile of the material
+* **`RandomList`** - a list of sprites are defined, and one is chosen at random for each tile
+* **`RandomArea`** - two sprite blocks define a region from within which a random sprite will be chosen for each tile
+* **`AlignedArea`** - similar to `RandomArea` but chooses sprites in directional sequence aligned to map origin
+* **`Linked`** - similar to `Connected` but you define every sprite in the list as a separate sprite block
+* **`Connected`** - used for walls, a range of sprites covering all combinations of adjacent wall are arranged in a pre-defined sequence; a single sprite block defines the top-left corner
 
 ##Examples
 
