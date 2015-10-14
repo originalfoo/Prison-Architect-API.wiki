@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Creating a Mod](Creating a Mod)
-* [`data/`](data) [materials.txt](materials.txt)
+* [`data/`](data) [`materials.txt`](materials.txt)
   * [Objects](Objects)
     * **[Entities](Entities)**
 
