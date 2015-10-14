@@ -2,9 +2,9 @@
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-##Notes
-
 ##[`data/`](data)[`scripts/`](scripts)
+
+##Notes
 
 ##See Also
 
