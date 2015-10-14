@@ -1,6 +1,6 @@
 ##Overview
 
-The `BuildingConcrete` material defines the concrete building foundations.
+The `BuildingConcrete` material defines the foundations for `ConcreteWall` buildings.
 
 ##[materials.txt](materials.txt)
 
