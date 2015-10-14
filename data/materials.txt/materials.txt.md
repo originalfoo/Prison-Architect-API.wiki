@@ -6,7 +6,7 @@ Materials.txt is one of the most commonly modded files in PA. It defines almost 
 
 ##Definition Blocks & Categories
 
-There are several types of definition block in this file as listed below. In addition, through various additional settings within the definition block, several distinct categories of definition become apparent, each with their own pattern of settings and features.
+There are several types of definition block in this file as listed below. In addition, through various [`Properties`](Properties) settings within the definition blocks, several distinct sub-categories of definition are avaiable, each with their own pattern of settings and features.
 
 * [`BEGIN Callout ...`](Callouts)
 * [`BEGIN Equipment ...`](Equipments)
