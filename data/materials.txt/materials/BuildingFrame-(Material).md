@@ -15,8 +15,8 @@ The `BuildingFrame` material is used as an automatic intermediary step between p
 * [`BlockVisibility`](BlockVisibility) `true`
 * [`ObjectRequired`](ObjectRequired) `Steel`
 * [`IndoorOutdoor`](IndoorOutdoor) `1`
-* [`SpriteType`](SpriteType) Connected  
-* [`NumSprites`](NumSprites) 1
+* [`SpriteType`](SpriteType) `Connected`
+* [`NumSprites`](NumSprites) `1`
 * `BEGIN` [`Sprite0`](SpriteN) `x 0` `y 12` `END`
 
 `END`
