@@ -39,7 +39,7 @@ To get a material on the "Materials" menu, it needs to define at least the follo
 
 There doesn't seem to be any way to move materials in to the "Foundations" menu, it seems that menu is completely hard-coded in the game.
 
-> Any material with `Wall` in its `<materialId>` seems to get added to [`Group Wall`](Group) (or that might be caused by the `BlockMovement` setting? need to check).
+Any material with the `BlockMovement` `true` setting (or maybe just having `Wall` appear in it's `<materialId>`?) is added to [`Group`](Group) [`Wall`](Group) and can subsequently be used to block object placement via an objects' [`BlockedBy`](BlockedBy) setting.
 
 The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
@@ -61,5 +61,6 @@ The "Commands" materials generally relate to user interactions on the "Foundatio
 ##See Also
 
 * [`Properties`](Properties) [`Material`](Material) aka [Consumables](Consumables)
+* [`Group`](Group) [`Wall`](Group)
 * [`Object.GetMaterial()`](Object.GetMaterial\(\))
 * [`.Walls`](obj.Walls)
