@@ -17,7 +17,7 @@ Where `<property>` can be one (per use of the `Properties` setting) of the follo
 * [`BuiltOnWall`](BuiltOnWall) 
 * [`CanPlaceOnRoad`](CanPlaceOnRoad) - [Objects only](Objects): Can be built on top of roads (eg. `RoadGate`)
 * [`CutsceneMarker`](CutsceneMarker) 
-* [`DoesNotTire`](DoesNotTire) - [Entities only](Entities): Never get tired, never need rest
+* [`DoesNotTire`](DoesNotTire) - [Entities only](Entities): Never get [tired](obj.Energy), never need [rest](obj.RestState)
 * [`DontAvoid`](DontAvoid) 
 * [`Door`](Door) - Objects only: The object is a door
 * [`Electrical`](Electrical) 
