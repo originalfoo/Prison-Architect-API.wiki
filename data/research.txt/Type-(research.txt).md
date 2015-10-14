@@ -12,7 +12,7 @@ The `Type` setting indicates what the player will get when they complete the res
 
 Where:
 
-* `Entity` means they'll get a new member of staff
+* `Entity` means they'll get a new member of staff (see notes)
 * `Ability` means they'll get new goodies such as rooms, objects or utilities
 
 ##Example
@@ -31,7 +31,9 @@ For an ability:
 
 ##Notes
 
-As far as I can tell, this setting is purely aesthetic (changes some UI stuff but nothing major).
+When using `Type Entity`, any entities that are unlocked will get a counter on their icon in the "Staff" menu, so it seems this setting will limit (or just count?) the number of the unlocked entities on the map.
+
+The `Type Ability` option does not add a counter to any unlocked entities (need to confirm).
 
 ##See Also
 
