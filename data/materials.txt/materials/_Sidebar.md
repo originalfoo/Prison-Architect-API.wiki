@@ -28,7 +28,6 @@
 
 * [`CeramicFloor`](CeramicFloor \(Material\))
 * [`ConcreteFloor`](ConcreteFloor \(Material\))
-* [`ConcreteTiles`](ConcreteTiles \(Material\))
 * [`FancyTiles`](FancyTiles \(Material\))
 * [`MarbleTiles`](MarbleTiles \(Material\))
 * [`MetalFloor`](MetalFloor \(Material\))
@@ -36,11 +35,12 @@
 * [`WhiteTiles`](WhiteTiles \(Material\))
 * [`WoodenFloor`](WoodenFloor \(Material\))
 
-**Outdoor Floor**
-
-> `ConcreteTiles` can also be used indoors
+**Indoor and Outdoor Floor**
 
 * [`ConcreteTiles`](ConcreteTiles \(Material\))
+
+**Outdoor Floor**
+
 * [`Gravel`](Gravel \(Material\))
 * [`PavingStone`](PavingStone \(Material\))
 * [`Stone`](Stone \(Material\))
