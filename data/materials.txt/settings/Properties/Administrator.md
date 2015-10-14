@@ -6,7 +6,7 @@ The `Administrator` setting is only applicable to [Entities](Entities) and indic
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The setting is used in `materials.txt` and must be within a [`BEGIN Object ...`](Object) definition block which also contains `Properties` `Entity`. It can be used only once per definition block.
 
 
 ```
