@@ -39,3 +39,4 @@ The `Type Ability` option does not add a counter to any unlocked entities (need 
 
 * [`Sprite`](Sprite \(research.txt\))
 * [`materials.txt`](materials.txt) - where entities and abilities are defined
+* [Entities](Entities)
