@@ -1,6 +1,6 @@
 ## Getting Started
 
-All [Objects](Objects) defined in `materials.txt` can be scripted, but first you have to tell PA that you want them scripted; to do this, add the following to your object definition in [`materials.txt`](materials.txt):
+All [Objects](Objects) defined in `materials.txt` can be scripted, but first you have to tell PA that you want them scripted; to do this, add the following to your `BEGIN Object ...` definition block in [`materials.txt`](materials.txt):
 
 ```
     Properties           Scripted
