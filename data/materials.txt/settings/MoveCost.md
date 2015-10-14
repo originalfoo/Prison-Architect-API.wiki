@@ -16,7 +16,7 @@ Where `<number>` is a multiplier of the entities base movement speed:
 * `1` = Normal
 * > `1` = Fast
 
-If not specified, it defaults to `1`.
+Defaults to `1`.
 
 ##Example
 
