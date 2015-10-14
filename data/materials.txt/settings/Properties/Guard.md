@@ -21,7 +21,7 @@ Where:
 
 ##Notes
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 ##See Also
 

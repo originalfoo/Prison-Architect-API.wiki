@@ -19,7 +19,7 @@ This tool is placed via right-clicking foundation- or material-related jobs on t
 
 When placed, it immediately removes the jobs on the same map tile. 
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 Doesn't seem to be scriptable in any way.
 

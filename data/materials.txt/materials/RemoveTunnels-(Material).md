@@ -26,7 +26,7 @@ The Tunnels themselves don't appear in any of the settings files and must theref
 
 On the subject of Tunnels, the `MoveCost` setting of materials seems to affect the speed at which they are created by prisoners, most notably used on [`PerimeterWall` material](PerimeterWall \(Material\)) which has an incredibly slow `MoveCost` `0.1`.
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 Doesn't seem to be scriptable in any way.
 

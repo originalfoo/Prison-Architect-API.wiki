@@ -28,7 +28,7 @@ It can only be used in definitions which also include the [`Properties Entity`](
 
 If the entity becomes unconscious or is killed, they will drop the equipment on the floor at which point it can be picked up by another entity (usually a `Prisoner` or `Workman`).
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 The property is exposed in scripts as [`.Equipment`](obj.Equipment).
 

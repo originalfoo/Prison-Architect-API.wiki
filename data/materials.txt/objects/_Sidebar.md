@@ -5,7 +5,7 @@
 
 **Guides:**
 
-* [Object Scripting](Object Scripting Guide)
+* [Object Scripting](scripts)
 
 **Categories:**
 

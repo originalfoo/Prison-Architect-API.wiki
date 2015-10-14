@@ -37,7 +37,7 @@ Where `<property>` can be one (per use of the `Properties` setting) of the follo
 * [`RequiresSector`](RequiresSector) - Rooms only: ...
 * [`RoomSpecific`](RoomSpecific) - [Objects only](Objects): Auto-hide on "Objects" menu until suitable room in view
 * [`Rubbish`](Rubbish) - [Objects only](Objects): The item will be taken to [`Garbage` (Room)](Garbage \(Room\))
-* [`Scriptable`](Scriptable) - [Objects only](Objects): The object is [scriptable](Object Scripting Guide))
+* [`Scriptable`](Scriptable) - [Objects only](Objects): The object is [scriptable](scripts))
 * [`Sellable`](Sellable) - [Objects only](Objects): Automatically export the object to Profit $$$
 * [`ShelfObject`](ShelfObject) 
 * [`SlowDelivery`](SlowDelivery) - The item must be delivered by truck (it won't magically appear in storage)
@@ -66,7 +66,7 @@ A `Guard` should (must?) be a member of `Staff` and all people must (should?) be
 
 Technically, any type of definition block in `materials.txt` that supports the `Properties` setting can use any of the values listed above. However, you're likely to get very odd results (maybe even game crashes) if you abuse it. That being said, please do experiment and let us know what you find!
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 The [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\)) method is able to search based on property value, for example you can search for all `Entity` objects, all `Staff` objects and so on.
 

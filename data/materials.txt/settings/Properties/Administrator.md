@@ -27,7 +27,7 @@ The setting is used in `materials.txt` and must be within a [`BEGIN Object ...`]
 
 They are able to perform research, if specified in [`research.txt`](research.txt): [`Admin`](Admin \(research.txt\)), but only if they have their own [`Office` (Room)](Office \(Room\)).
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 You can determine whether an `Administrator` is assigned an office via the [`.Office`](obj.Office) property. Unfortunately, that's about all you can do because the scripting API doesn't provide access to rooms yet :(
 

@@ -26,7 +26,7 @@ Can be used both indoor and outdoor.
 
 Automatically placed when using `DemolishWalls` tool on walls situated on the outer edge of building foundations.
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

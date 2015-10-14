@@ -43,7 +43,7 @@ In the case of [Entities](Entities), `BlockedBy` restricts their placement and m
 
 Items with [`RenderDepth`](RenderDepth) `3` are not usually blocked by `StaticObject` but are blocked by `UtilityStation` and `Wall`.
 
-##[Scripting](Object Scripting Guide)
+##[Scripting](scripts)
 
 When spawning items with [`Object.Spawn()`](Object.Spawn\(\)), or changing [`.Pos`](obj.Pos), the `BlockedBy` settings are completely ignored. However, when using [`.NavigateTo()`](obj.NavigateTo\(\)) or [`.PlayerOrderPos`](obj.PlayerOrderPos), the normal restrictions apply.
 
