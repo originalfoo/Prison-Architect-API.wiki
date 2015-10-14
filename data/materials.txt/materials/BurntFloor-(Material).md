@@ -20,6 +20,10 @@ The `BurntFloor` material is is a special kind of wall that automatically appear
 
 `END`
 
+##[`data/`](data)[`scripts/`](scripts)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\))
+
 ##Notes
 
 `BurntFloor` is not flammable.
@@ -27,10 +31,6 @@ The `BurntFloor` material is is a special kind of wall that automatically appear
 The material is overlaid on top of existing ground or floor tiles to blacken them.
 
 The `ObjectRequired` causes deliveries of `Concrete` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
-
-##[`data/`](data)[`scripts/`](scripts)
-
-See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 ##See Also
 
