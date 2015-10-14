@@ -2,7 +2,7 @@
 
 Materials.txt is one of the most commonly modded files in PA. It defines almost everything that you're likely to see on the map.
 
-> Note: You can [view the latest materials.txt here](https://github.com/aubergine10/PrisonArchitectAPI/blob/master/main/data/materials.txt).
+> Note: You can [view the `main.dat/data/materials.txt` here](https://github.com/aubergine10/PrisonArchitectAPI/blob/master/main/data/materials.txt).
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
