@@ -6,7 +6,7 @@ The `Sprite0..N ... *` block is only applicable to [Materials](Materials) and is
 
 ##Syntax
 
-This **mandatory setting** is used in `materials.txt` and must be within a [Material](Materials) definition block. The setting can be used multiple times per definition block, once for each sprite position required.
+This **mandatory setting** is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used multiple times per definition block, once for each sprite position required.
 
 ```
     BEGIN Sprite<N> x <x> y <y> END
@@ -40,7 +40,6 @@ So, you need to start by deciding what [`SpriteType`](SpriteType) to use...
 
 * [`NumSprites`](NumSprites)
 * [`SoftEdged`](SoftEdged)
-* [`Sprite0..N ... *`](SpriteN)
 * [`SpriteType`](SpriteType)
 * [`SpriteOverlayScale`](SpriteOverlayScale)
 * [`tileset.png`](tileset.png)
