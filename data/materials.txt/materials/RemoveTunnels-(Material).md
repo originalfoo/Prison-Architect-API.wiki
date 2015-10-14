@@ -24,10 +24,13 @@ When placed on exposed tunnel materials, the material acts as a job marker for [
 
 The Tunnels themselves don't appear in any of the settings files and must therefore be completely hard-coded in to the game. The sprites used for Tunnels can be found in the bottom-left corner of [`tileset.png`](tileset.png).
 
+On the subject of Tunnels, the `MoveCost` setting of materials seems to affect the speed at which they are created by prisoners, most notably used on [`PerimeterWall` material](PerimeterWall \(Material\)) which has an incredibly slow `MoveCost` `0.1`.
+
 ##[Scripting](Object Scripting Guide)
 
 Doesn't seem to be scriptable in any way.
 
 ##See Also
 
-* meh.
+* [`MoveCost`](MoveCost) - affects tunnelling speed
+* [`PerimeterWall` material](PerimeterWall \(Material\)) - difficult to tunnel under
