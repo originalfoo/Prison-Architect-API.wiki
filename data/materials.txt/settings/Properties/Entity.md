@@ -4,7 +4,7 @@ The `Entity` property defines an [Object](Objects) as being a person.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The setting is used in `materials.txt` and must be within a [`BEGIN Object ...`](Objects) definition block. It can be used only once per definition block.
 
 
 ```
@@ -34,8 +34,7 @@ Entities can be spawned in the following ways:
 
 * Arrive by `PrisonBus` (`Prisoner` entities only)
 * Automatically arrive depending on rooms, reform programmes, etc:
-  * `Visitors`
-  * `ParoleLawyer`, `Teacher`, etc.
+  * `Visitors`, `ParoleLawyer`, `Teacher`, ...
 * Direct placement by player via the "Staff" menu
 * [Callouts](Callouts)
 * Spawned via [`Object.Spawn()`](Object.Spawn\(\))
