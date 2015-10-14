@@ -22,7 +22,7 @@ The following list includes all possible settings applicable to Materials. Bulle
 * [`SoftEdged`](SoftEdged) `<mode>`
 * **[`Sprite0..N ... *`](SpriteN)** - at least one block
   * **`x <x> y <y>`**
-* **[`SpriteType`](SpriteType) `<mode>`**
+* [`SpriteType`](SpriteType) `<mode>`
 * [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
 
 **`END`**
