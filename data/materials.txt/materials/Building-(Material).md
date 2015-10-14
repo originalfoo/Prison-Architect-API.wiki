@@ -31,7 +31,7 @@ Not currently scriptable.
 ##See Also
 
 * [`BuildingConcrete`](BuildingConcrete \(Material\))
-* [`BuildingFoundation`](BuildingConcrete \(Material\))
-* [`Concrete`](BuildingConcrete \(Material\))
-* [`BrickWall`](BuildingConcrete \(Material\))
+* [`BuildingFoundation`](BuildingFoundation \(Material\))
+* [`Concrete`](Concrete \(Material\))
+* [`BrickWall`](BrickWall \(Material\))
 * `Light`
