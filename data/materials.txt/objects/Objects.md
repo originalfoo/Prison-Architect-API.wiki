@@ -4,9 +4,7 @@ Objects form the vast majority of definitions in `materials.txt` so we've furthe
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-The following list includes all possible settings applicable to Objects. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
-
-Note that some may be incompatible with each other or give strange results. For more specific lists of settings, see the various object categories listed in the sidebar.
+The following list includes all known settings applicable to Objects. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
 
 **`BEGIN Object`**
 
@@ -48,6 +46,8 @@ Note that some may be incompatible with each other or give strange results. For 
 * [`Workgroup`](Workgroup) `<id>`
 
 **`END`**
+
+Note that some of the settings above apply only to specific category of object - for more specific lists see the categories in the sidebar.
 
 ##[`data/`](data)[`scripts/`](scripts)
 
