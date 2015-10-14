@@ -35,7 +35,7 @@
 * [`WhiteTiles`](WhiteTiles \(Material\))
 * [`WoodenFloor`](WoodenFloor \(Material\))
 
-**Indoor and Outdoor Floor**
+**Indoor & Outdoor Floor**
 
 * [`ConcreteTiles`](ConcreteTiles \(Material\))
 
