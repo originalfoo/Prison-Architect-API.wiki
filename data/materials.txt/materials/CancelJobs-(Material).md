@@ -19,7 +19,7 @@ This tool is placed via right-clicking foundation- or material-related jobs on t
 
 When placed, it immediately removes the jobs on the same map tile. 
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 Doesn't seem to be scriptable in any way.
 

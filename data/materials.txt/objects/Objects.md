@@ -69,6 +69,6 @@ Note that some may be incompatible with each other or give strange results. For 
 
 `END`
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
-All objects can be scripted. To learn more, see the [scripts](scripts).
+All objects can be scripted. To learn more, see the [`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua).

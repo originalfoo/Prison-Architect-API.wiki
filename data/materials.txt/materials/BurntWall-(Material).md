@@ -30,7 +30,7 @@ The material is overlaid on top of existing walls to blacken them.
 
 The `ObjectRequired` causes deliveries of `Brick` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 

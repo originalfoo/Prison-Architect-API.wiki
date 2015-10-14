@@ -32,6 +32,6 @@ All scripting is done in a language called [Lua](http://www.lua.org/), which is 
 
 Currently you can script objects (most things that appear on the map), grants and campaign scenarios:
 
-* [scripts](scripts)
+* [`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 * Grants Scripting Guide
 * Scenario Scripting Guide

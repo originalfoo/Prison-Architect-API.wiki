@@ -23,7 +23,7 @@ The `CeramicFloor` material is an indoor floor covering with normal movement spe
 
 Often used in canteens, kitchens, shower rooms, and areas relating to prison labour.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

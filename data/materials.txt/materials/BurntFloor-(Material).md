@@ -28,7 +28,7 @@ The material is overlaid on top of existing ground or floor tiles to blacken the
 
 The `ObjectRequired` causes deliveries of `Concrete` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 

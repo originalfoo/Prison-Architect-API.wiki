@@ -35,7 +35,7 @@ Sprite design is essential when using `AttachToWall true` - if there is a gap ar
 
 When attaching to a wall, the game will automatically update the positions of `Markers` for slots.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 The scripting API doesn't expose the setting to scripts, however if you know an object uses `AttachToWall true` you can compensate as follows:
 

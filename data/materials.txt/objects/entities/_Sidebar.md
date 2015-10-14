@@ -6,7 +6,7 @@
 
 **Guides:**
 
-* [scripts](scripts)
+* [`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 **Prisoners:**
 

@@ -29,7 +29,7 @@ Entities, while requiring a non-negative `ConstructionTime` to appear on the "St
 
 The `ConstructionTime` also seems to set the amount of time it takes to dismantle or dump something, it's 'DestructionTime'...
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 The setting is not exposed to the scripting environment, and further more the [`Object.Spawn()`](Object.Spawn\(\)) method completely skips the construction process.
 

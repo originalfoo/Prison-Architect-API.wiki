@@ -36,7 +36,7 @@ And for detailed information on the sub-settings see:
 * [`Marker`](Marker) - positions of 'slots' on the object
 * [`RotateType`](RotateType) - defines how object rotation affects the sprite
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 You can get and set the currently active `Sprite` index for an object using the [`.SubType`](obj.SubType) property.
 

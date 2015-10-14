@@ -21,7 +21,7 @@ The `WhiteTiles` material is an indoor floor covering with normal movement speed
 
 Often used in infirmary, showers, toilets.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

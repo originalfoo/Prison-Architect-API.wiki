@@ -29,7 +29,7 @@ The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 
 They can perform a wide range of tasks including working, fighting, satisfying needs, escaping, etc.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 Prisoner entities expose the following [Properties](Object Properties):
 

@@ -47,7 +47,7 @@ The fire damage materials are automatically placed by the game in areas that hav
 
 The `Water` material, which is used for *lakes*, seems to be hard-coded to prevent tunnelling.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 Access to materials is extremely limited in the scripting API.
 

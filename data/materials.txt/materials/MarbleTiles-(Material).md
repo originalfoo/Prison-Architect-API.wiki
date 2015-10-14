@@ -21,7 +21,7 @@ The `MarbleTiles` material is an indoor floor covering with normal movement spee
 
 Often used in toilets, showers and visitor rooms.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

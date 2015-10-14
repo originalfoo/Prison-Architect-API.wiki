@@ -26,7 +26,7 @@ Can be used both indoor and outdoor.
 
 Automatically placed when using `DemolishWalls` tool on walls situated on the outer edge of building foundations.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

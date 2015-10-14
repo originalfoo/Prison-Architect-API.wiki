@@ -23,7 +23,7 @@ When an object is dumped, it is converted to a `Garbage` object and then taken t
 
 The `Properties BlockMovement` setting can sometimes block workmen from dismantling/dumping an object.
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 ##See Also
 

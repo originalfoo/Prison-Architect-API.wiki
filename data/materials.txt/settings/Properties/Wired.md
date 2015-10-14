@@ -24,7 +24,7 @@ Some categories of [Object](Objects), such as [Entities](Entities) and [Vehicles
 
 If you are creating a custom `Wired` object, it will be useless without some scripting...
 
-##[scripts](scripts)
+##[`data/`](data)[`scripts/`](scripts)[`<objectId>.lua`](lua)
 
 The scripting API does not currently support properties relating to wired connections other than [`.Triggered`](obj.Triggered) which allows you to determine the triggered state of incoming connections or send a trigger to outgoing connections. The fact that both are done via the same property is somewhat depressing.
 
