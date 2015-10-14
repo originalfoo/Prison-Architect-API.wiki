@@ -1,11 +1,33 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/CeramicFloor.png)
+
+The `CeramicFloor` material is an indoor floor covering. 
+
 ##[materials.txt](materials.txt)
+
+`BEGIN Material`
+
+* [`Name`](Name) `Fence`
+* [`ConstructionTime`](ConstructionTime) `1.00000`
+* [`IndoorOutdoor`](IndoorOutdoor) `2`
+* [`ObjectRequired`](ObjectRequired) `Brick`
+* [`SpriteType`](SpriteType) `RandomArea`
+* [`NumSprites`](NumSprites) `2`
+* `BEGIN` [`Sprite0`](SpriteN) `x 5` `y 6` `END`
+* `BEGIN` [`Sprite1`](SpriteN) `x 5` `y 2` `END`
+
+`END`
 
 ##Notes
 
+Normal movement speed. Often used in canteens, shower rooms, and areas relating to prison labour.
+
 ##[Scripting](Object Scripting Guide)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 ##See Also
 
-* 
+* [`BrickWall` (Material)](BrickWall \(Material\))
+* [`Brick` (Consumable)](Brick \(Consumable\))
