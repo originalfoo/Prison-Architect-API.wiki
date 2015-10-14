@@ -1,6 +1,6 @@
 ##Overview
 
-![Materials](./ui/toolbar/Materials.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials)
 
 The `RemoveTunnels` material appears on the "Materials" menu and is used by the player as a tool to remove tunnels.
 
