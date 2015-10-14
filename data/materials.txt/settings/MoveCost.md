@@ -2,6 +2,8 @@
 
 This `MoveCost` setting is only applicable to [Materials](Materials) and determines what effects the material has on the walking speed of [Entities](Entities).
 
+![MoveCost](./data/materials.txt/settings/MoveCost.png)
+
 ##Syntax
 
 This optional setting is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used only once per definition block.
