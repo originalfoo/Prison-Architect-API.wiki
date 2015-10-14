@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials)
+
 The `SpriteType` setting is only applicable to [Materials](Materials) and is a vital part of the process used to define the sprites for the material.
 
 ##Syntax
