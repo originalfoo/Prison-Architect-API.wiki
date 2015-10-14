@@ -2,7 +2,7 @@
 * [Creating a Mod](Creating a Mod)
 * [`data/`](data) [`materials.txt`](materials.txt)
 * [Objects](Objects)
-* **[`data/scrupts/<objectId>.lua`](scripts)**
+* **[`data/`](data) [`scripts/`](scripts) [`<objId>.lua`](lua)**
 
 **[Guides](Guides):**
 
