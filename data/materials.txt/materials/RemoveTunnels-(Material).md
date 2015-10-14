@@ -4,6 +4,16 @@ The `RemoveTunnels` material appears on the "Materials" menu and is used by the 
 
 ##[materials.txt](materials.txt)
 
+`BEGIN Material`
+
+* [`Name`](Name) `RemoveTunnels`
+* [`ConstructionTime`](ConstructionTime) `5.00000`
+* [`SoftEdged`](SoftEdged) `-1`
+* [`Price`](Price) `-20`
+* `BEGIN` [`Sprite0`](SpriteN) `x 13` `y 3` `END`
+
+`END`
+
 ##Notes
 
 This tool can only be used once tunnels have been exposed (ideally by a [`Dog`](Dog \(Entity\)) or searching toilets in cells while the tunnel is still being made, otherwise by a tunnel exit).
