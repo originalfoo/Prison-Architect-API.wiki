@@ -1,7 +1,6 @@
 * [Home](Home)
 * [Creating a Mod](Creating a Mod)
-* [`data/`](data)
-* **[`research.txt`](research.txt)**
+* [`data/`](data) **[`research.txt`](research.txt)**
 
 **All Settings:**
 
