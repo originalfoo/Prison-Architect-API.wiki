@@ -4,7 +4,7 @@
 
 The `Fence` material is a lightweight wall structure for outdoor use. 
 
-##[materials.txt](materials.txt)
+##[`data/`](data)[materials.txt](materials.txt)
 
 `BEGIN Material`
 

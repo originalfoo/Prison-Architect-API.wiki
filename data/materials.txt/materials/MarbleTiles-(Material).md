@@ -4,7 +4,7 @@
 
 The `MarbleTiles` material is an indoor floor covering with normal movement speed. 
 
-##[materials.txt](materials.txt)
+##[`data/`](data)[materials.txt](materials.txt)
 
 `BEGIN Material`
 

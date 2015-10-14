@@ -4,7 +4,7 @@
 
 The `RemoveTunnels` material appears on the "Materials" menu and is used by the player as a tool to remove tunnels.
 
-##[materials.txt](materials.txt)
+##[`data/`](data)[materials.txt](materials.txt)
 
 `BEGIN Material`
 

@@ -4,7 +4,7 @@
 
 The `ConcreteTiles` material is an all-purpose floor covering with faster than normal movement speed.
 
-##[materials.txt](materials.txt)
+##[`data/`](data)[materials.txt](materials.txt)
 
 `BEGIN Material`
 

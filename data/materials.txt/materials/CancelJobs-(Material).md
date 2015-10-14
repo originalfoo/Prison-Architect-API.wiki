@@ -2,7 +2,7 @@
 
 The `CancelJobs` material is used by the player as a tool to remove walls.
 
-##[materials.txt](materials.txt)
+##[`data/`](data)[materials.txt](materials.txt)
 
 `BEGIN Material`
 

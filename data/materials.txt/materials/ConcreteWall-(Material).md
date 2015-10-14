@@ -4,7 +4,7 @@
 
 The `ConcreteWall` material is the default wall material for `BuildingConcrete` foundations. 
 
-##[materials.txt](materials.txt)
+##[`data/`](data)[materials.txt](materials.txt)
 
 `BEGIN Material`
 
