@@ -8,12 +8,16 @@ Represents the player's character in escape mode games.
 
 The Avatar entity is defined in [`materials.txt`](materials.txt).
 
+`BEGIN Object`
+
 * [`Name`](Name) `Avatar`
 * [`Toughness`](Toughness) `100.000`
 * [`RenderDepth`](RenderDepth) `2`
 * [`ViewRange`](ViewRange) `12`
 * [`Sprite`](Sprite) `Sonny` 
 * [`Properties`](Properties) `Entity`
+
+`END`
 
 ##Notes
 
