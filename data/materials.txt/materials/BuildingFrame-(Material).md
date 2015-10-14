@@ -21,6 +21,10 @@ The `BuildingFrame` material is used as an automatic intermediary step between p
 
 `END`
 
+##[`data/`](data)[`scripts/`](scripts)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\))
+
 ##Notes
 
 Sequence is: Place foundations > Build frame > Finish construction (floor, walls and lights)
@@ -28,10 +32,6 @@ Sequence is: Place foundations > Build frame > Finish construction (floor, walls
 The `BuildingFrame` is constructed from the edges of the building due to the `BlockMovement` setting on the foundations. Neat trick.
 
 If there isn't a [door](Doors) or other gap in the walls, the building construction won't complete; in this scenario the `BuildingFrame` will remain indefinitely until a door is placed.
-
-##[`data/`](data)[`scripts/`](scripts)
-
-See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 ##See Also
 
