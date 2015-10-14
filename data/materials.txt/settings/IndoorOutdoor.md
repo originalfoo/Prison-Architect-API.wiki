@@ -2,6 +2,8 @@
 
 This `IndoorOutdoor` setting is only applicable to [Materials](Materials) and determines whether the material can be placed indoors, outdoors or both.
 
+![IndoorOutdoor](./data/materials.txt/settings/IndoorOutdoor.png)
+
 ##Syntax
 
 This optional setting is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used only once per definition block.
