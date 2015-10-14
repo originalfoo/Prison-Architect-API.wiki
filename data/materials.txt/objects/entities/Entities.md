@@ -20,7 +20,7 @@ All entities are defined in [`materials.txt`](materials.txt).
 
 A list of applicable settings (and common values, where applicable) is shown below in alphabetical order. **Bold** settings are mandatory, all other settings are optional.
 
-`BEGIN Object`
+**`BEGIN Object`**
 
 * **[`Name`](Name) `<entityId>`**
 * [`BlockedBy`](BlockedBy) [`Wall`](Group#wall)
@@ -42,7 +42,7 @@ A list of applicable settings (and common values, where applicable) is shown bel
 * [`Toughness`](Toughness)
 * [`ViewRange`](ViewRange)
 
-`END`
+**`END`**
 
 ##Example Mods
 
