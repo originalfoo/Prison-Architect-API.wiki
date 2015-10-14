@@ -8,6 +8,8 @@ Represents a prisoner, and has a vast array of properties.
 
 The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 
+`BEGIN Object`
+
 * [`Name`](Name) `Prisoner`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `0.500000`
 * [`Toughness`](Toughness) `20.0000`
@@ -18,6 +20,8 @@ The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 * [`Sprite`](Sprite) `Prisoner`
 * [`Properties`](Properties) `Entity`
 * [`Properties`](Properties) `DoesNotTire`
+
+`END`
 
 ##Notes
 
