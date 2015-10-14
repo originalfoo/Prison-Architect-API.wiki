@@ -2,7 +2,7 @@
 
 [![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/CeramicFloor.png)
 
-The `CeramicFloor` material is an indoor floor covering. 
+The `CeramicFloor` material is an indoor floor covering with normal movement speed. 
 
 ##[materials.txt](materials.txt)
 
@@ -21,7 +21,7 @@ The `CeramicFloor` material is an indoor floor covering.
 
 ##Notes
 
-Normal movement speed. Often used in canteens, shower rooms, and areas relating to prison labour.
+Often used in canteens, kitchens, shower rooms, and areas relating to prison labour.
 
 ##[Scripting](Object Scripting Guide)
 
@@ -29,5 +29,5 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 ##See Also
 
-* [`BrickWall` (Material)](BrickWall \(Material\))
+* [`WhiteTiles` (Material)](WhiteTiles \(Material\))
 * [`Brick` (Consumable)](Brick \(Consumable\))
