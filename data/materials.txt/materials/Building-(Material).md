@@ -20,7 +20,7 @@ The `Building` material defines the brick building foundations.
 
 The `BuildingFoundation` material is accessed from the "Building (Brick)" option on the "Foundations" menu.
 
-A layer of `BuildingFrame` material will be constructed first, then the floor will be replaced with `Concrete` and the `BrickWall` will be added around the building (except where the building intersects with some existing building in which case some wall segments might be removed).
+A layer of `BuildingFrame` material will be constructed first, then the floor will be replaced with `ConcreteFloor` and the `BrickWall` will be added around the building (except where the building intersects with some existing building in which case some wall segments might be removed).
 
 If enabled in the "Foundations" menu, `Light` objects will be placed at intervals throughout the building once fully constructed.
 
@@ -32,6 +32,6 @@ Not currently scriptable.
 
 * [`BuildingConcrete`](BuildingConcrete \(Material\))
 * [`BuildingFrame`](BuildingFrame \(Material\))
-* [`Concrete`](Concrete \(Material\))
+* [`ConcreteFloor`](ConcreteFloor \(Material\))
 * [`BrickWall`](BrickWall \(Material\))
 * `Light`
