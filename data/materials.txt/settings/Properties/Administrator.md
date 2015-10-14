@@ -37,7 +37,13 @@ You might be able to work out if they are researching by looking at their [`.Too
 
 * [`Properties`](Properties) [`Entity`](Entity)
 * [`Properties`](Properties) [`Staff`](Staff)
-* [Entities](Entities)
+* [Entities](Entities):
+  * [`Accountant`](Accountant \(Entity\))
+  * [`Chief`](Chief \(Entity\))
+  * [`Foreman`](Foreman \(Entity\))
+  * [`Lawyer`](Lawyer \(Entity\))
+  * [`Psychologist`](Psychologist \(Entity\))
+  * [`Warden`](Warden \(Entity\))
 * [`Office` (Room)](Office \(Room\))
 * Clipboard
 * [`research.txt`](research.txt): [`Admin`](Admin \(research.txt\))
