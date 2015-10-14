@@ -4,7 +4,7 @@ This `IndoorOutdoor` setting is only applicable to [Materials](Materials) and de
 
 ##Syntax
 
-This optional setting is used in `materials.txt` and must be within a [Material](Materials) definition block. The setting can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used only once per definition block.
 
 ```
     IndoorOutdoor <mode>
