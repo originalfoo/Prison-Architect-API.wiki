@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/MarbleTiles.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/MarbleTiles.png)
 
 The `MarbleTiles` material is an indoor floor covering with normal movement speed. 
 
@@ -17,13 +17,13 @@ The `MarbleTiles` material is an indoor floor covering with normal movement spee
 
 `END`
 
-##Notes
-
-Often used in toilets, showers and visitor rooms.
-
 ##[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+Often used in toilets, showers and visitor rooms.
 
 ##See Also
 
