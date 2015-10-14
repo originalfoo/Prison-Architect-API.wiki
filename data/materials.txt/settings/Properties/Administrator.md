@@ -1,5 +1,7 @@
 > Were you looking for [`research.txt`](research.txt): [`Admin`](Admin \(research.txt\))?
 
+[![Entities](./ui/toolbar/Staff.png)](Entities)
+
 ##Overview
 
 The `Administrator` setting is only applicable to [Entities](Entities) and indicates that they require an [`Office` (Room)](Office \(Room\)) to work from, and are capable of performing [research](research.txt).
