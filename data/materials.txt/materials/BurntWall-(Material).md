@@ -15,8 +15,8 @@ The `BurntWall` material is is a special kind of wall that automatically overlai
 * [`MoveCost`](MoveCost) `0.400000`
 * [`SoftEdged`](SoftEdged) `-1`
 * [`ObjectRequired`](ObjectRequired) `Brick`
-* [`SpriteType`](SpriteType) RandomArea  
-* [`NumSprites`](NumSprites) 2
+* [`SpriteType`](SpriteType) `RandomArea`
+* [`NumSprites`](NumSprites) `2`
 * `BEGIN` [`Sprite0`](SpriteN) `x 15` `y 6` `END`
 * `BEGIN` [`Sprite1`](SpriteN) `x 5` `y 2` `END`
 
