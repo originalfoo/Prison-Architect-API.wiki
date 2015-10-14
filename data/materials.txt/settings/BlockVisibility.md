@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials)
+
 The `BlockVisibility` setting is only applicable to [Materials](Materials) and determines whether the material blocks visibility of entities.
 
 ##Syntax
