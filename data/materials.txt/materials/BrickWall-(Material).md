@@ -1,11 +1,40 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/BrickWall.png)
+
+The `BrickWall` material is the default wall material for `Building` foundations. 
+
 ##[materials.txt](materials.txt)
+
+`BEGIN Material`
+
+* [`Name`](Name) `BrickWall`
+* [`ConstructionTime`](ConstructionTime) `5.00000`
+* [`BlockMovement`](BlockMovement) `true`
+* [`BlockVisibility`](BlockVisibility) `true`
+* [`MoveCost`](MoveCost) `0.400000`
+* [`SoftEdged`](SoftEdged) `-1`
+* [`ObjectRequired`](ObjectRequired) `Brick`
+* [`SpriteType`](SpriteType) `Connected`
+* [`NumSprites`](NumSprites) `1`
+* `BEGIN` [`Sprite0`](SpriteN) `x 8` `y 8` `END`
+
+`END`
 
 ##Notes
 
+The difference between `BrickWall` and `ConcreteWall` is purely aesthetic.
+
+A `BrickWall` is automatically constructed around completed `Building` foundations, except where they intersect with other foundations (in which case walls will be omitted or even removed).
+
 ##[Scripting](Object Scripting Guide)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 ##See Also
 
-* 
+* [`Building` (Material)](Building \(Material\))
+* [`ConcreteWall` (Material)](ConcreteWall \(Material\))
+* [`PerimeterWall` (Material)](PerimeterWall \(Material\))
+* [`BurntWall` (Material)](BurntWall \(Material\))
+* [`Brick` (Consumable)](Brick \(Consumable\))
