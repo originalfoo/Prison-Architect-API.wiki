@@ -18,6 +18,10 @@ The `BuildingConcrete` material defines the foundations for `ConcreteWall` build
 
 `END`
 
+##[`data/`](data)[`scripts/`](scripts)
+
+Not currently scriptable.
+
 ##Notes
 
 The `BuildingConcrete` material is accessed from the "Building (Concrete)" option on the "Foundations" menu. It uses the same sprite as the `Building` material, the toolbar sprite must therefore be hard-coded.
@@ -25,10 +29,6 @@ The `BuildingConcrete` material is accessed from the "Building (Concrete)" optio
 A layer of `BuildingFrame` material will be constructed first, then the floor will be replaced with `ConcreteFloor` and the `ConcreteWall` will be added around the building (except where the building intersects with some existing building in which case some wall segments might be removed).
 
 If enabled in the "Foundations" menu, `Light` objects will be placed at intervals throughout the building once fully constructed.
-
-##[`data/`](data)[`scripts/`](scripts)
-
-Not currently scriptable.
 
 ##See Also
 
