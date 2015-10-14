@@ -38,15 +38,15 @@ The `ConcreteWall` material is the default wall material for `BuildingConcrete` 
 
 `END`
 
+##[`data/`](data)[`scripts/`](scripts)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
+
 ##Notes
 
 The difference between `ConcreteWall` and `BrickWall` is purely aesthetic.
 
 A `ConcreteWall` is automatically constructed around completed `BuildingConcrete` foundations, except where they intersect with other foundations (in which case walls will be omitted or even removed).
-
-##[`data/`](data)[`scripts/`](scripts)
-
-See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 
 ##See Also
 
