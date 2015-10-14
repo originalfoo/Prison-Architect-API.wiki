@@ -1,4 +1,4 @@
-> To avoid confusion with terrain, floor and building materials (this page), we refer to [`Properties`](Properties) [`Material`](Material) objects as [Consumables](Consumables)
+> To avoid confusion with terrain, floor and building materials (this page), we refer to [`Properties`](Properties) [`Material`](Material) _objects_ as [Consumables](Consumables)
 
 ##Overview
 
