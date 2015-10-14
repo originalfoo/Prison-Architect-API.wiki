@@ -1,11 +1,11 @@
 * [Home](Home)
 * [Creating a Mod](Creating a Mod)
-* [`data/`](data) [materials.txt](materials.txt)
+* [`data/`](data) [`materials.txt`](materials.txt)
 * **[Objects](Objects)**
 
-**Guides:**
+**Scripting:**
 
-* [`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+* [`data/`](data)[`scripts/`](scripts)[`<objId>`](Objects)[`.lua`](lua)
 
 **Categories:**
 
