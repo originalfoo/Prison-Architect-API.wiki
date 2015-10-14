@@ -22,7 +22,7 @@ To move the object to the "Staff" menu you'll need to add the following setting:
 
 * [`Properties`](Properties) [`Entity`](Entity)
 
-##[`data/`](data)[materials.txt](materials.txt)
+##[`data/`](data)[`materials.txt`](materials.txt)
 
 The following list includes all possible settings applicable to Objects. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
 

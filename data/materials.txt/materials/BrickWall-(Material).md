@@ -4,7 +4,7 @@
 
 The `BrickWall` material is the default wall material for `Building` foundations. 
 
-##[`data/`](data)[materials.txt](materials.txt)
+##[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 

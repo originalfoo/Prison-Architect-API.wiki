@@ -2,7 +2,7 @@
 
 The `DemolishWalls` material appears on the "Foundations" menu and is used by the player as a tool to remove walls.
 
-##[`data/`](data)[materials.txt](materials.txt)
+##[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
