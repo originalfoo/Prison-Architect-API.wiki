@@ -22,7 +22,7 @@ The `ConcreteFloor` material is an indoor floor covering with slightly faster th
 
 ##Notes
 
-The default floor covering for all completed foundations.
+The default floor covering for all completed building foundations.
 
 Interestingly, despite being an indoor-only material, `ConcreteFloor` is automatically placed around any `PerimeterWall` that is built outdoors except for a few places where there are flower decals.
 
