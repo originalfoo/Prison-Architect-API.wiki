@@ -28,4 +28,4 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 ##See Also
 
 * [`CeramicFloor` (Material)](CeramicFloor \(Material\))
-* [`Brick` (Consumable)](Brick \(Consumable\))
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
