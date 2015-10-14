@@ -43,3 +43,4 @@ So, you need to start by deciding what [`SpriteType`](SpriteType) to use...
 * [`Sprite0..N ... *`](SpriteN)
 * [`SpriteType`](SpriteType)
 * [`SpriteOverlayScale`](SpriteOverlayScale)
+* [`tileset.png`](tileset.png)
