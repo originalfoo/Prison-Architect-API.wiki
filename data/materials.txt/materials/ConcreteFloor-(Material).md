@@ -24,6 +24,9 @@ The `ConcreteFloor` material is an indoor floor covering with slightly faster th
 
 The default floor covering for all completed foundations.
 
+Interestingly, despite being an indoor-only material, `ConcreteFloor` is automatically placed around any `PerimeterWall` that is built outdoors except for a few places where there are flower decals.
+
+
 ##[Scripting](Object Scripting Guide)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
@@ -33,5 +36,6 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 * [`Building` (Material)](Building \(Material\))
 * [`BuildingConcrete` (Material)](BuildingConcrete \(Material\))
 * [`BuildingFrame` (Material)](BuildingFrame \(Material\))
+* [`PerimeterWall` (Material)](PerimeterWall \(Material\))
 * [`ConcreteTiles` (Material)](ConcreteTiles \(Material\))
 * [`Brick` (Consumable)](Brick \(Consumable\))
