@@ -4,13 +4,15 @@ The `NumSprites` setting is only applicable to [Materials](Materials) and specif
 
 ##Syntax
 
-This **madnatory setting** is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used only once per definition block.
 
 ```
     NumSprites <number>
 ```
 
 Where `<number>` specifies how many [`Sprite0..N ... *`](SpriteN) blocks are included in the definition.
+
+Defaults to `1`.
 
 ##Example
 
