@@ -38,8 +38,6 @@ The following list includes all known settings applicable to Materials. Bullet p
 
 While very limited, these features have facilitated things like gardening/vegetable mods that only allow growing plants on soil (dirt, grass, etc) and other mods to make 'wandering' entities which are constrained by walls.
 
-The "Commands" materials generally relate to user interactions on the "Foundations" and "Materials" menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
-
 ##Notes
 
 To get a material on the "Materials" menu, it needs to define at least the following settings:
