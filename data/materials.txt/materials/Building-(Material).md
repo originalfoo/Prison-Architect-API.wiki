@@ -2,7 +2,7 @@
 
 The `Building` material is found on the "Foundations" menu and defines the foundations for `BrickWall` buildings.
 
-![Foundations](Foundations.png)
+![Foundations](./ui/toolbar/Foundations.png)
 
 ##[materials.txt](materials.txt)
 
