@@ -62,5 +62,6 @@ The "Commands" materials generally relate to user interactions on the "Foundatio
 
 * [`Properties`](Properties) [`Material`](Material) aka [Consumables](Consumables)
 * [`Group`](Group) [`Wall`](Group)
+* [`BlockedBy`](BlockedBy)
 * [`Object.GetMaterial()`](Object.GetMaterial\(\))
 * [`.Walls`](obj.Walls)
