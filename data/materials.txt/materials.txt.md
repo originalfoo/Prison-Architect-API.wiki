@@ -4,7 +4,7 @@ Materials.txt is one of the most commonly modded files in PA. It defines almost 
 
 > Note: You can [view the latest materials.txt here](https://github.com/aubergine10/PrisonArchitectAPI/blob/master/main/data/materials.txt).
 
-##Definition Blocks & Categories
+##[`data/`](data)[`materials.txt`](materials.txt) Blocks & Categories
 
 There are several types of definition block in this file as listed below. In addition, through various [`Properties`](Properties) settings within the definition blocks, several distinct sub-categories of definition are avaiable, each with their own pattern of settings and features.
 

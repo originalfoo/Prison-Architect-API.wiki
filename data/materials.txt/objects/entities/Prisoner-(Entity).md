@@ -4,7 +4,7 @@
 
 Represents a prisoner, and has a vast array of properties.
 
-##Definition
+##[`data/`](data)[`materials.txt`](materials.txt)
 
 The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 

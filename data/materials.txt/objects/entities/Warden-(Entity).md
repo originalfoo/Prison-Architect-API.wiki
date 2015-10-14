@@ -4,7 +4,7 @@
 
 The Warden entity is vital in sandbox games as it enables other key staff entities to be hired. Depending on the Warden chosen, a status effect will be applied to the whole prison (see Notes below).
 
-##Definition
+##[`data/`](data)[`materials.txt`](materials.txt)
 
 The entity is defined in [`materials.txt`](materials.txt):
 
