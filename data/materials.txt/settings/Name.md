@@ -26,7 +26,7 @@ If there is already a definition using the same `<id>`, **the existing definitio
 
 When the `<id>` value is displayed in the user interface, for example in a menu or tooltip, it will first be localised via [`base-language.txt`](base-language.txt). The locale key will be different based on the type of object being defined.
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 The `<id>` value is referred to in scripts as the "type".
 

@@ -37,7 +37,7 @@ Items in the `StaticObject` group almost always also have the [`Properties`](Pro
 
 Likewise, there is a [`Properties`](Properties) [`Utility`](Utility) and `Group` `UtilityStation` - it's not clear what the difference is.
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 While the `Group` property isn't exposed via the scripting API, it's possible to search for items within specific groups such as `StaticObject` and `UtilityStation` via the [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\)) method. It's not clear whether the method is using `Properties` or `Group` setting in this context.
 

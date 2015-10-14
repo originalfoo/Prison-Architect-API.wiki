@@ -30,7 +30,7 @@ When used on [Materials](Materials), the property automatically adds the materia
 
 When used on [Objects](Objects) can sometimes make it impossible for workers to dismantle or dump a [`StaticObject`](StaticObject).
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 The property isn't exposed to the scripting environment, however [`.NavigateTo()`](obj.NavigateTo\(\)) and [`.PlayerOrderPos`](obj.PlayerOrderPos) will respect the setting.
 

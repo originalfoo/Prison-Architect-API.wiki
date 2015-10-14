@@ -19,7 +19,7 @@ Where:
 
 ##Notes
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 ##See Also
 

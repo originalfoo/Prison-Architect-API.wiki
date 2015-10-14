@@ -66,7 +66,7 @@ A `Guard` should (must?) be a member of `Staff` and all people must (should?) be
 
 Technically, any type of definition block in `materials.txt` that supports the `Properties` setting can use any of the values listed above. However, you're likely to get very odd results (maybe even game crashes) if you abuse it. That being said, please do experiment and let us know what you find!
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 The [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\)) method is able to search based on property value, for example you can search for all `Entity` objects, all `Staff` objects and so on.
 

@@ -35,7 +35,7 @@ There are three scenarios which cause this entity to appear on the map:
 
 While the `Avatar` defaults to using the `Sonny` sprite, the user can change to any other sprite via the "Names in the game" screen (big list of prisoners).
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 `Avatar` entities expose the following [Properties](Object Properties):
 

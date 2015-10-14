@@ -30,7 +30,7 @@ Must be used in conjunction with [`AutoOrder'](AutoOrder) setting.
 
 The item being defined will automatically order the specified quantity of the specified item type once per day. It will also place an order as soon as it's first spawned on the map.
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 The scripting API doesn't expose either setting, however you can define a dummy object and then spawn it if you want to programmatically order items.
 

@@ -41,7 +41,7 @@ Entities can be spawned in the following ways:
 
 In order for an entity to appear on the "Staff" menu, you must also define a `Price` and ensure their `ConstructionTime` is `0` or above.
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 A fairly large number of additional scripting features become available when you use the `Entity` property. For a full list, see [Entities](Entities).
 

@@ -44,7 +44,7 @@ The difference between `ConcreteWall` and `BrickWall` is purely aesthetic.
 
 A `ConcreteWall` is automatically constructed around completed `BuildingConcrete` foundations, except where they intersect with other foundations (in which case walls will be omitted or even removed).
 
-##[`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+##[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 
