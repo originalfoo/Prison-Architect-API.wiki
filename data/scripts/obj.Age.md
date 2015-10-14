@@ -2,12 +2,12 @@
 
 ##Overview
 
-This property is found on Garbage and Tree objects, and also Prisoner entities, and defines their age.
+This property, which is found on Garbage, Tree and Prisoner objects, defines their age.
 
 ##Syntax
 
 ```lua
-local age = obj.Age -- number
+local age = obj.Age -- number or nil
 
 obj.Age = <number> -- not tested
 ```
@@ -18,6 +18,24 @@ Values:
 * `nil` - the object does not have an age property
 
 ##Example
+
+```
+-- if garbage is too old, let's destroy it
+
+local maxAge = 720 -- 60 prison mins * 12hrs (12 real-life minutes)
+
+local find = this.GetNearbyObjects
+
+for garbage in next, find( 'Garbage', 9001 ) do
+
+  if garbage.Age > maxAge then
+
+    garbage.Delete()
+
+  end
+
+end
+```
 
 ##Notes
 
