@@ -4,25 +4,25 @@ The `research.txt` file, as its name suggests, defines all the research tasks av
 
 > Note: You can [view the latest research.txt here](https://github.com/aubergine10/PrisonArchitectAPI/blob/master/main/data/research.txt).
 
-##[`data/`](data)[`materials.txt`](materials.txt) Block
+##[`data/`](data)[`research.txt`](research.txt)
 
-Each research task is defined within a `Research` definition block; an example is shown below (bullet points just for aesthetics, don't include those in your file). **Bold items are mandatory**.
+Each research task is defined within a `BEGIN Research ...` definition block; an example is shown below (bullet points just for aesthetics, don't include those in your file). **Bold items are mandatory**, everything else is optional.
 
-`BEGIN Research`
+**`BEGIN Research`**
 
-* [`Name`](Name \(research.txt\)) `<researchId>`
+* **[`Name`](Name \(research.txt\)) `<researchId>`**
 * [`Type`](Type \(research.txt\)) `Ability|Entity`
 * [`Requires`](Requires \(research.txt\)) `<researchId>`
-* [`Admin`](Admin \(research.txt\)) [`<entityId>`](Entities)
+* **[`Admin`](Admin \(research.txt\)) [`<entityId>`](Entities)**
 * [`Cost`](Cost \(research.txt\)) `<number>`
 * [`CostPerUse`](CostPerUse \(research.txt\)) `<number>`
 * [`Time`](Time \(research.txt\)) `<number>`
-* [`X`](Corkboard \(research.txt\)) `<pos>`
-* [`Y`](Corkboard \(research.txt\)) `<pos>`
-* [`NonWideX`](Corkboard \(research.txt\)) `<pos>`
-* [`NonWideY`](Corkboard \(research.txt\)) `<pos>`
+* **[`X`](Corkboard \(research.txt\)) `<pos>`**
+* **[`Y`](Corkboard \(research.txt\)) `<pos>`**
+* **[`NonWideX`](Corkboard \(research.txt\)) `<pos>`**
+* **[`NonWideY`](Corkboard \(research.txt\)) `<pos>`**
 
-`END`
+**`END`**
 
 ##Notes
 
