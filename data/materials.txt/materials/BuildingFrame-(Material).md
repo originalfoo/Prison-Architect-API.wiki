@@ -4,9 +4,26 @@ The `BuildingFrame` material is used as an automatic intermediary step between p
 
 ##[materials.txt](materials.txt)
 
+`BEGIN Material`
+
+* [`Name`](Name) `BuildingFrame`
+* [`ConstructionTime`](ConstructionTime) `1.00000`
+* [`MoveCost`](MoveCost) `0.800000`
+* [`SoftEdged`](SoftEdged) `-1`
+* [`BlockVisibility`](BlockVisibility) `true`
+* [`ObjectRequired`](ObjectRequired) `Steel`
+* [`IndoorOutdoor`](IndoorOutdoor) `1`
+* [`SpriteType`](SpriteType) Connected  
+* [`NumSprites`](NumSprites) 1
+* `BEGIN` [`Sprite0`](SpriteN) `x 0  y 12  END`
+
+`END`
+
 ##Notes
 
 Sequence is: Place foundations > Build frame > Finish construction (floor, walls and lights)
+
+The `BuildingFrame` is constructed from the edges of the building due to the `BlockMovement` setting on the foundations. Neat trick.
 
 If there isn't a [door](Doors) or other gap in the walls, the building construction won't complete; in this scenario the `BuildingFrame` will remain indefinitely until a door is placed.
 
