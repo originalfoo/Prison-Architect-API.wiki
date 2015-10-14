@@ -10,7 +10,7 @@
 * [`MoveCost`](MoveCost) `0.800000`
 * [`SoftEdged`](SoftEdged) `-1`
 * [`IndoorOutdoor`](IndoorOutdoor) `1`
-* [`BEGIN Sprite0  x 6  y 14  END`](SpriteN)
+* `BEGIN` [`Sprite0`](SpriteN) `x 6  y 14  END`
 
 `END`
 
