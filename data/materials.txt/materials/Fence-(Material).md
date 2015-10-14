@@ -8,7 +8,7 @@ The `Fence` material is a lightweight wall structure for outdoor use.
 
 `BEGIN Material`
 
-* [`Name`](Name) `PerimeterWall`
+* [`Name`](Name) `Fence`
 * [`ConstructionTime`](ConstructionTime) `10.00000`
 * [`BlockMovement`](BlockMovement) `true`
 * [`MoveCost`](MoveCost) `0.400000`
