@@ -2,7 +2,7 @@
 * [Creating a Mod](Creating a Mod)
 * [`data/`](data) [`materials.txt`](materials.txt)
   * [Objects](Objects)
-* **[`data/`](data)[`scripts/`](scripts)**
+* **[`data/`](data) [`scripts/`](scripts)**
 
 **[Guides](Guides):**
 
