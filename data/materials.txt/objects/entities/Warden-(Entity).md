@@ -26,7 +26,6 @@ The entity is defined in [`materials.txt`](materials.txt):
 * [`Equipment`](Equipment) `Clipboard`
 
 `END`
-```
 
 ##Notes
 
