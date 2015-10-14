@@ -4,7 +4,7 @@ The `SpriteType` setting is only applicable to [Materials](Materials) and is a v
 
 ##Syntax
 
-This **mandatory setting** is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used only once per definition block.
+This **mandatory setting** is used in `materials.txt` and must be within a [`BEGIN Material ...`](Materials) definition block. The setting can be used only once per definition block.
 
 ```
     SpriteType <mode>
