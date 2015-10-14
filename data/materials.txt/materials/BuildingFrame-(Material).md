@@ -6,6 +6,8 @@ The `BuildingFrame` material is used as an automatic intermediary step between p
 
 ##Notes
 
+Sequence is: Place foundations > Build frame > Finish construction (floor, walls and lights)
+
 If there isn't a [door](Doors) or other gap in the walls, the building construction won't complete; in this scenario the `BuildingFrame` will remain indefinitely until a door is placed.
 
 ##[Scripting](Object Scripting Guide)
@@ -14,6 +16,9 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 ##See Also
 
-* `Building`
-* `BuildingConcrete`
-* `ConcreteFloor`
+* [`Building`](Building \(Material\)) - foundations
+* [`BuildingConcrete`](BuildingConcrete \(Material\)) - foundations
+* [`ConcreteFloor`](ConcreteFloor \(Material\))
+* [`BrickWall`](BrickWall \(Material\))
+* [`ConcreteWall`](ConcreteWall \(Material\))
+* `Light`
