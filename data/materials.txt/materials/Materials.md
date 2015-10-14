@@ -29,11 +29,15 @@ The following list includes all possible settings applicable to Materials. Bulle
 
 ##Notes
 
-To get a material on the "Foundations" menu, it needs to define at least the following settings:
+To get a material on the "Materials" menu, it needs to define at least the following settings:
 
 * [`Name`](Name) `<materialId>`
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Price`](Price) `<number>`
+
+To move the material to the "Foundations" nenu, it needs the following additional setting:
+
+* [`BlockMovement`](BlockMovement) `true`
 
 The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
@@ -50,7 +54,7 @@ Access to materials is extremely limited in the scripting API.
 
 While very limited, these features have facilitated things like gardening/vegetable mods that only allow growing plants on soil (dirt, grass, etc) and other mods to make 'wandering' entities which are constrained by walls.
 
-The "Commands" materials generally relate to user interactions on the Foundations menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
+The "Commands" materials generally relate to user interactions on the "Foundations" and "Materials" menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
 
 ##See Also
 
