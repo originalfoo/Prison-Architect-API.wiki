@@ -116,7 +116,7 @@ Should the walls change later in the game, the affected area on the map will be 
 
 ##Notes
 
-For reference, here is what the `tileset.png` file looks like (resized to fit on the page):
+For reference, here is what the `tileset.png` file looks like (resized to fit on page; [click here for full-size image](https://raw.githubusercontent.com/aubergine10/Prison-Architect-API/master/main/data/tileset.png)):
 
 ![tileset.png](https://raw.githubusercontent.com/aubergine10/Prison-Architect-API/master/main/data/tileset.png)
 
