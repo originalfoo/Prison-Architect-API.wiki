@@ -8,7 +8,7 @@ Materials are used for terrain textures, floors, walls and building foundations.
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-The following list includes all possible settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
+The following list includes all known settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
 
 **`BEGIN Material`**
 
