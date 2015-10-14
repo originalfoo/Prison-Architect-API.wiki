@@ -8,7 +8,7 @@ The `CeramicFloor` material is an indoor floor covering with normal movement spe
 
 `BEGIN Material`
 
-* [`Name`](Name) `Fence`
+* [`Name`](Name) `CeramicFloor`
 * [`ConstructionTime`](ConstructionTime) `1.00000`
 * [`IndoorOutdoor`](IndoorOutdoor) `2`
 * [`ObjectRequired`](ObjectRequired) `Brick`
