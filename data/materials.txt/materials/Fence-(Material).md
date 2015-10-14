@@ -35,4 +35,3 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 * [`BurntWall` (Material)](BurntWall \(Material\))
 * [`ConcreteWall` (Material)](ConcreteWall \(Material\))
 * [`PerimeterWall` (Material)](PerimeterWall \(Material\))
-* [`Brick` (Consumable)](Brick \(Consumable\))
