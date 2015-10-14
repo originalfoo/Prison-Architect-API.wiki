@@ -25,7 +25,7 @@ Values:
 * (unconfirmed) `'RestStateOK'` – they don't currently need rest
 * `nil` - either not an entity, or the entity `DoesNotTire`
 
-When setting the value of the property you need to use an integer. Currently not tested to see which integer relates to the various states.
+PA Bug 9969: When setting the value of the property you need to use an integer. Currently not tested to see which integer relates to the various states.
 
 ##Examples
 
