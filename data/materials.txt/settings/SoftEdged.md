@@ -1,6 +1,6 @@
 ##Overview
 
-[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Foundations)
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials)
 
 The `SoftEdged` setting is only applicable to [Materials](Materials) and specifies whether sprites are rendered with soft, normal or sharp edges.
 
