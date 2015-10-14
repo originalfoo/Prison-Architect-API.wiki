@@ -13,8 +13,8 @@ The `BurntFloor` material is is a special kind of wall that automatically appear
 * [`MoveCost`](MoveCost) `0.500000`
 * [`SoftEdged`](SoftEdged) `1`
 * [`ObjectRequired`](ObjectRequired) `Concrete`
-* [`SpriteType`](SpriteType) RandomArea  
-* [`NumSprites`](NumSprites) 2
+* [`SpriteType`](SpriteType) `RandomArea`  
+* [`NumSprites`](NumSprites) `2`
 * `BEGIN` [`Sprite0`](SpriteN) `x 20` `y 4` `END`
 * `BEGIN` [`Sprite1`](SpriteN) `x 5` `y 2` `END`
 
