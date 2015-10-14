@@ -8,7 +8,7 @@ The following list includes all possible settings applicable to Objects. Bullet 
 
 Note that some may be incompatible with each other or give strange results. For more specific lists of settings, see the various object categories listed in the sidebar.
 
-`BEGIN Object`
+**`BEGIN Object`**
 
 * **[`Name`](Name) `<objectId>`**
 * [`AttachToWall`](AttachToWall)
@@ -47,7 +47,7 @@ Note that some may be incompatible with each other or give strange results. For 
   * [`Worker *`](Worker) [`<entityId>`](Entities)
 * [`Workgroup`](Workgroup) `<id>`
 
-`END`
+**`END`**
 
 ##[`data/`](data)[`scripts/`](scripts)
 
