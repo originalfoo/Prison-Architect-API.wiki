@@ -5,7 +5,7 @@
 
 **Scripting:**
 
-* [`data/`](data)[`scripts/`](scripts)[`<objId>`](Objects)[`.lua`](lua)
+* [`data/`](data)[`scripts/`](scripts)
 
 **Categories:**
 
