@@ -22,6 +22,10 @@ The `BurntWall` material is is a special kind of wall that is automatically over
 
 `END`
 
+##[`data/`](data)[`scripts/`](scripts)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
+
 ##Notes
 
 `BurntWall` is not flammable.
@@ -29,10 +33,6 @@ The `BurntWall` material is is a special kind of wall that is automatically over
 The material is overlaid on top of existing walls to blacken them.
 
 The `ObjectRequired` causes deliveries of `Brick` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
-
-##[`data/`](data)[`scripts/`](scripts)
-
-See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 ##See Also
 
