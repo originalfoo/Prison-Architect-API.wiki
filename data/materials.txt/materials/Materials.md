@@ -31,7 +31,7 @@ The following list includes all known settings applicable to Materials. Bullet p
 
 ##[`data/`](data)[`scripts/`](scripts)
 
-Access to materials is extremely limited in the scripting API.
+**Materials themselves can't currently be scripted**; however [Objects](Objects) can and they have some limited features for detecting (but not altering or spawning) materials.
 
 * [`Object.GetMaterial()`](Object.GetMaterial\(\)) returns the `<materialId>` for a given `x,y` co-ordinate on the map.
 * [`.Walls`](obj.Walls) gives some idea of whether there are walls adjacent to a specific map tile (although it doesn't handle walls on opposite sides very well)
