@@ -92,11 +92,9 @@ Taken from `FancyTiles` material, the sprite blocks define an area in `tileset.p
 
 **`Linked`**
 
-You'll have to understand how `Connected` works before you can understand how `Linked` works.
+This mode requires you to list 18 sprites (`Sprite0` to `Sprite17`, resulting in `NumSprites 18`). 
 
-This mode requires you to list 18 sprites (`Sprite0` to `Sprite17`, resulting in `NumSprites 18`). If you took the sprite area from `Connected` and then defined each tile individually from left to right, top to bottom, you'd get the stuff needed for `Linked` type.
-
-For an example, see `ConcreteWall` in [`materials.txt`](https://github.com/aubergine10/Prison-Architect-API/blob/master/main/data/materials.txt).
+For an example, see [`ConcreteWall` (Material)](ConcreteWall \(Material\)).
 
 Should the walls change later in the game, the affected area on the map will be automatically updated to ensure the correct sprites are being use for the new wall layout.
 
