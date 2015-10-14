@@ -2,7 +2,7 @@
 
 ##Overview
 
-![Foundations](./ui/toolbar/Foundations.png)] ![Materials](./ui/toolbar/Materials.png)]
+![Foundations](./ui/toolbar/Foundations.png) ![Materials](./ui/toolbar/Materials.png)
 
 Materials are used for terrain textures, floors, walls and building foundations. There are a few special ones for fire damage (which are themselves non-flammable) and several non-placeable ones that are mostly used in campaign scenarios.
 
