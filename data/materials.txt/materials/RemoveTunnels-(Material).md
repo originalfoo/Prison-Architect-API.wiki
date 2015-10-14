@@ -18,7 +18,7 @@ The `RemoveTunnels` material appears on the "Materials" menu and is used by the 
 
 This tool can only be used once tunnels have been exposed (ideally by a [`Dog`](Dog \(Entity\)) or searching toilets in cells while the tunnel is still being made, otherwise by a tunnel exit).
 
-When placed on the map, the material acts as a job marker for [`Workman` entities](Workman \(Entity\)). Once the job is complete, any tunnel material on the same tile will be removed.
+When placed on exposed tunnel materials, the material acts as a job marker for [`Workman` entities](Workman \(Entity\)). Once the job is complete, any tunnel material on the same tile will be removed.
 
 The Tunnels themselves don't appear in any of the settings files and must therefore be completely hard-coded in to the game. The sprites used for Tunnels can be found in the bottom-left corner of [`tileset.png`](tileset.png).
 
