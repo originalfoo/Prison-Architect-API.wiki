@@ -4,9 +4,9 @@
   * [Objects](Objects)
     * **[Entities](Entities)**
 
-**Guides:**
+**Scripting:**
 
-* [`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua)
+* [`data/`](data)[`scripts/`](scripts)
 
 **Prisoners:**
 
