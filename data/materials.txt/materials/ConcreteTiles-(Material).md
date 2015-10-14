@@ -1,10 +1,8 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/ConcreteFloor.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/ConcreteTiles.png)
 
-The `ConcreteTiles` material is an all-purpose floor covering with slightly faster than normal movement speed.
-
-It can be used indoors and outdoors.
+The `ConcreteTiles` material is an all-purpose floor covering with faster than normal movement speed.
 
 ##[materials.txt](materials.txt)
 
