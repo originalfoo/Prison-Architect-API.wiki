@@ -16,7 +16,7 @@ The standard `RenderDepth` for all entities is `2` - anything below that appears
 
 [`Administrator`](Administrator) staff, who crave [`Equipment`](Equipment) `Clipboard`, each require an [`Office` (Room)](Office \(Room\)) before they become active or can carry out any assigned research tasks defined in [`research.txt`](research.txt) (see [`Admin`](Admin \(research.txt\)) setting).
 
-## [materials.txt](materials.txt)
+## [`data/`](data)[`materials.txt`](materials.txt)
 
 All entities are defined in [`materials.txt`](materials.txt).
 
