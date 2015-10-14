@@ -29,6 +29,17 @@ The following list includes all possible settings applicable to Materials. Bulle
 
 **`END`**
 
+##[`data/`](data)[`scripts/`](scripts)
+
+Access to materials is extremely limited in the scripting API.
+
+* [`Object.GetMaterial()`](Object.GetMaterial\(\)) returns the `<materialId>` for a given `x,y` co-ordinate on the map.
+* [`.Walls`](obj.Walls) gives some idea of whether there are walls adjacent to a specific map tile (although it doesn't handle walls on opposite sides very well)
+
+While very limited, these features have facilitated things like gardening/vegetable mods that only allow growing plants on soil (dirt, grass, etc) and other mods to make 'wandering' entities which are constrained by walls.
+
+The "Commands" materials generally relate to user interactions on the "Foundations" and "Materials" menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
+
 ##Notes
 
 To get a material on the "Materials" menu, it needs to define at least the following settings:
@@ -46,17 +57,6 @@ The non-placeable materials listed in the sidebar are mostly used in the campaig
 The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the fire.
 
 The `Water` material, which is used for *lakes*, seems to be hard-coded to prevent tunnelling.
-
-##[`data/`](data)[`scripts/`](scripts)
-
-Access to materials is extremely limited in the scripting API.
-
-* [`Object.GetMaterial()`](Object.GetMaterial\(\)) returns the `<materialId>` for a given `x,y` co-ordinate on the map.
-* [`.Walls`](obj.Walls) gives some idea of whether there are walls adjacent to a specific map tile (although it doesn't handle walls on opposite sides very well)
-
-While very limited, these features have facilitated things like gardening/vegetable mods that only allow growing plants on soil (dirt, grass, etc) and other mods to make 'wandering' entities which are constrained by walls.
-
-The "Commands" materials generally relate to user interactions on the "Foundations" and "Materials" menu. It's not clear if scripts can use them in any way (as they are defined as materials, not objects).
 
 ##See Also
 
