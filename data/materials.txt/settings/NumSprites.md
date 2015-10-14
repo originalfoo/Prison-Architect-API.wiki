@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials)
+
 The `NumSprites` setting is only applicable to [Materials](Materials) and specifies how many [`Sprite0..N ... *`](SpriteN) blocks have been defined for the material.
 
 ##Syntax
