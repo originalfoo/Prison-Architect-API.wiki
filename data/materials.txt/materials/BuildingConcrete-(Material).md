@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials)
+
 The `BuildingConcrete` material defines the foundations for `ConcreteWall` buildings.
 
 ##[materials.txt](materials.txt)
