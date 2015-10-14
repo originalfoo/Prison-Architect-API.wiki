@@ -35,5 +35,5 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 ##See Also
 
 * [`BurntFloor` (Material)](BurntFloor \(Material\))
-* [`Concrete` (Material)](Concrete \(Material\))
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
 * `Fire` (Object)
