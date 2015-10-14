@@ -37,9 +37,9 @@ To get a material on the "Materials" menu, it needs to define at least the follo
 * [`ConstructionTime`](ConstructionTime) `<number>`
 * [`Price`](Price) `<number>`
 
-To move the material to the "Foundations" nenu, it seems to need the following additional setting (or maybe just have `Wall` in the `<materialId>`?):
+There doesn't seem to be any way to move materials in to the "Foundations" menu, it seems that menu is completely hard-coded in the game.
 
-* [`BlockMovement`](BlockMovement) `true`
+> Any material with `Wall` in its `<materialId>` seems to get added to [`Group Wall`](Group) (or that might be caused by the `BlockMovement` setting? need to check).
 
 The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
