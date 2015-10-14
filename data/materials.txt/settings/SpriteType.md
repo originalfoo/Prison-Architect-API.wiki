@@ -4,7 +4,7 @@ The `SpriteType` setting is only applicable to [Materials](Materials) and is a v
 
 ##Syntax
 
-This **mandatory setting** is used in `materials.txt` and must be within a [`BEGIN Material ...`](Materials) definition block. The setting can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Material ...`](Materials) definition block. The setting can be used only once per definition block.
 
 ```
     SpriteType <mode>
@@ -18,6 +18,8 @@ Where `<mode>` defines how the sprite is constructed (more detail in examples la
 * **`AlignedArea`** - similar to `RandomArea` but chooses sprites in directional sequence aligned to map origin
 * **`Linked`** - similar to `Connected` but you define every sprite in the sequence as a separate sprite block
 * **`Connected`** - used for walls, a sequence of sprites covering all combinations of adjacent wall are arranged in a pre-defined layout; a single sprite block then defines the top-left corner
+
+Defaults to `SingleSprite`.
 
 ##Examples
 
