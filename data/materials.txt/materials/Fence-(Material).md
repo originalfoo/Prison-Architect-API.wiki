@@ -21,13 +21,13 @@ The `Fence` material is a lightweight wall structure for outdoor use.
 
 `END`
 
-##Notes
-
-The `Fence` is the only wall in the base game that doesn't block visibility. It can only be used outside.
-
 ##[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
+
+##Notes
+
+The `Fence` is the only wall in the base game that doesn't block visibility. It can only be used outside.
 
 ##See Also
 
