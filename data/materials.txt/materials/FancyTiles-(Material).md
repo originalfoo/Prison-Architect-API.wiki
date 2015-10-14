@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/FancyTiles.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/FancyTiles.png)
 
 The `FancyTiles` material is an indoor floor covering with normal movement speed. 
 
@@ -20,13 +20,13 @@ The `FancyTiles` material is an indoor floor covering with normal movement speed
 
 `END`
 
-##Notes
-
-Often used in chapel and visitor room.
-
 ##[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+Often used in chapel and visitation room.
 
 ##See Also
 
