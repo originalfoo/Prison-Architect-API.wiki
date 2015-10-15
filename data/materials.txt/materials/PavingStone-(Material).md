@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/PavingStone.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![PavingStone](./ui/menus/materials/PavingStone.png)
 
 The `PavingStone` material is an outdoor surface with fast movement speed. 
 
