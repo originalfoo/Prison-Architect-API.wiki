@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/RoadMarkings.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/RoadCrossing.png)
 
 The `RoadCrossing` material is a road texture used to depict pedestrian crossings. 
 
