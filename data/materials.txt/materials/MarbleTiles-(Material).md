@@ -27,9 +27,6 @@ Often used in toilets, showers and visitor rooms.
 
 ##See Also
 
-* [`Building` (Material)](Building \(Material\))
-* [`BuildingConcrete` (Material)](BuildingConcrete \(Material\))
-* [`BuildingFrame` (Material)](BuildingFrame \(Material\))
-* [`PerimeterWall` (Material)](PerimeterWall \(Material\))
-* [`ConcreteTiles` (Material)](ConcreteTiles \(Material\))
-* [`Brick` (Consumable)](Brick \(Consumable\))
+* [`FancyTiles` (Material)](FancyTiles \(Material\))
+* [`MosaicFloor` (Material)](MosaicFloor \(Material\))
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
