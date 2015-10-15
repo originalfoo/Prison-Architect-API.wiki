@@ -1,0 +1,1 @@
+seen on prisoners; assume it's a boolean true when they haven't got cell but need to chk
