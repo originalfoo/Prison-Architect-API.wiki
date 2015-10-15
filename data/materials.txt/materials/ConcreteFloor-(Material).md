@@ -37,4 +37,4 @@ Interestingly, despite being an indoor-only material, `ConcreteFloor` is automat
 * [`BuildingFrame` (Material)](BuildingFrame \(Material\))
 * [`PerimeterWall` (Material)](PerimeterWall \(Material\))
 * [`ConcreteTiles` (Material)](ConcreteTiles \(Material\))
-* [`Brick` (Consumable)](Brick \(Consumable\))
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
