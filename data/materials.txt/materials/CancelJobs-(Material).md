@@ -25,4 +25,7 @@ When placed, it immediately removes the jobs on the same map tile.
 
 ##See Also
 
-* meh.
+* [`ClearIndoorArea`](ClearIndoorArea \(Material\))
+* [`Demolish`](Demolish \(Material\))
+* [`DemolishWalls`](DemolishWalls \(Material\))
+* [`RemoveTunnels`](RemoveTunnels \(Material\))
