@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/WoodenFloor.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![WoodenFloor](./ui/menus/materials/WoodenFloor.png)
 
 The `WoodenFloor` material is a hugely popular indoor floor covering with normal movement speed. 
 
