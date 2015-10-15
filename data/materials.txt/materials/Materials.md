@@ -51,7 +51,7 @@ Any material with the `BlockMovement` `true` setting (or maybe just having `Wall
 
 The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
-The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the fire.
+The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the [`Fire` (Special Effect)](Fire \(Special Effect\)).
 
 ##See Also
 
