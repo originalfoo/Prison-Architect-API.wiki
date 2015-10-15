@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Materials](./ui/menus/materials/RoadCrossing.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![RoadCrossingLeft](./ui/menus/materials/RoadCrossing.png)
 
 The `RoadCrossingLeft` material is a road texture used to depict the left-end of pedestrian crossings. 
 
