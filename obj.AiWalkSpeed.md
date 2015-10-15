@@ -1,0 +1,1 @@
+seen on entities - returns a number, not sure if default walk speed or current walk speed taking in to account movecostfactor, etc.
