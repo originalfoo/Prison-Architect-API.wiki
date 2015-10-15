@@ -30,6 +30,8 @@ Used by the auto-generated lakes option when starting a new prison.
 
 Slow movement speed makes it very difficult to tunnel under.
 
+Does not appear on the menu so player cannot place it in-game (which is probably a good thing as once replaced it seems impossible to remove).
+
 ##See Also
 
 * meh.
