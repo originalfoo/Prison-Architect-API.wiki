@@ -34,4 +34,5 @@ It's sometimes used in `Security` rooms and around `WaterPumpStation` installati
 ##See Also
 
 * [`ConcreteTiles` (Material)](ConcreteTiles \(Material\))
+* [`MosaicFloor` (Material)](MosaicFloor \(Material\)) - same speed
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
