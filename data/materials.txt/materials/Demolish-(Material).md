@@ -19,7 +19,7 @@ Doesn't seem to be scriptable in any way.
 
 ##Notes
 
-The command is accessed from the "Foundations" menu and then the player then drags across the area they want to demolish. Several [`Workman` (Entity)](Workmen \(Entity\)) will then come and dump pretty much everything in that area. It's like reverse-ecocide.
+The command is accessed from the "Foundations" menu and then the player drags across the area they want to demolish. Several [`Workman` (Entity)](Workmen \(Entity\)) will then come and dump pretty much everything in that area. It's like reverse-ecocide.
 
 This process causes a great deal of [`Garbage` (Garbage)](Garbage \(Garbage\)) that can keep workers busy for quite some time if there isn't a nearby [`Garbage` (Room)](Garbage \(Room\)) site.
 
