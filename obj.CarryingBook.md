@@ -1,1 +1,1 @@
-seen on prisoner; assume boolean
+seen on prisoner; assume boolean but it could be id.i,id.u of a book object?
