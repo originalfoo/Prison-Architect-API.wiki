@@ -38,3 +38,9 @@ A unique (and hard-coded) feature of this material is that [Objects](Objects) ca
 
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
 * [`Properties`](Properties) [`CanPlaceOnRoad`](CanPlaceOnRoad)
+* [`RoadCrossing !`](RoadCrossing \(Material\))
+* [`RoadCrossingLeft !`](RoadCrossingLeft \(Material\))
+* [`RoadCrossingRight !`](RoadCrossingRight \(Material\))
+* [`RoadMarkings !`](RoadMarkings \(Material\))
+* [`RoadMarkingsLeft !`](RoadMarkingsLeft \(Material\))
+* [`RoadMarkingsRight !`](RoadMarkingsRight \(Material\))
