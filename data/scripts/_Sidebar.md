@@ -43,7 +43,7 @@
 * [`.AiWalkSpeed`](AiWalkSpeed)
 * [`.AnimateRotation`](obj.AnimateRotation)
 * [`.AnimateVelocity`](obj.AnimateVelocity)
-* [`.AssignedRoom`](AssignedRoom)
+* [`.AssignedRoom`](obj.AssignedRoom)
 * [`.Attacker`](obj.Attacker)
 * [`.AttackTimer`](AttackTimer)
 * [`.AvailableMoney`](AvailableMoney)

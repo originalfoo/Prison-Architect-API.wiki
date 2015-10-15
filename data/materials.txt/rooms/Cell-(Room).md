@@ -22,7 +22,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 See:
 
-* [`.AssignedRoom`](AssignedRoom)
+* [`.AssignedRoom`](obj.AssignedRoom)
 * [`.BookInCell`](BookInCell)
 * [`.Cell`](Cell)
 * [`.CellId`](obj.CellId)
