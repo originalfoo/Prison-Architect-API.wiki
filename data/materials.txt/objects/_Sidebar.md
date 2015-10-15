@@ -5,7 +5,9 @@
 
 **Scripting:**
 
-* [`data/`](data)[`scripts/`](scripts)
+* [`data/`](data)[`scripts/`](scripts)  
+
+* [Special Effects](Special Effects) `:)`
 
 **Categories:**
 
@@ -19,7 +21,7 @@
   * `Properties` `Entity`
 * [Trash](Trash)
   * `Properties` `Rubbish`
-* [Static Objects]()
+* [Statics](Statics)
   * `Properties` `StaticObject`
 * [Utilities](Utilities)
   * `Properties` `Utility`
