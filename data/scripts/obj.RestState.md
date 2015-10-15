@@ -8,7 +8,7 @@ Defines whether an [Entity](Entities) is rested, needs rest, or is resting.
 
 > This property is not present on entities which have `Properties DoesNotTire` in their `materials.txt` definition.
 >
-> `Prisoner` rest requirements are handled by their `Needs.Sleep` which gradually increases throughout the day, and can be decreased by suitable needs providers (namely, a `Bed`).
+> `Prisoner` rest requirements are handled by their `Needs.Sleep` which gradually increases throughout the day, and can be decreased by suitable needs providers (namely, a `Bed`). That being said, they still have a `.RestState` property - needs more investigation!
 
 ##Syntax
 
