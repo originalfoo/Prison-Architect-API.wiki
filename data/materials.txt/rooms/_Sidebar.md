@@ -1,4 +1,4 @@
-^ Open "Pages" for Search box  
+^ Open "Pages" to Search  
 ***
 
 * [Home](Home)
