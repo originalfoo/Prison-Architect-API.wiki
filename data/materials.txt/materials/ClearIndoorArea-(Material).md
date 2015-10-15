@@ -12,6 +12,8 @@ The following modding options are available...
 
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
+The settings of this material can be changed. For reference, here are the default settings it uses:
+
 `BEGIN Material`
 
 * [`Name`](Name) `ClearIndoorArea`
