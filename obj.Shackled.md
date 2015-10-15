@@ -1,0 +1,1 @@
+seen on all entities; setting has no effect but getting returns boolean - probably only applicable to prisoners
