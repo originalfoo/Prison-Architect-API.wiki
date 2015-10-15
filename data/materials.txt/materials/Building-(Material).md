@@ -26,7 +26,7 @@ The settings of this material can be changed. For reference, here are the defaul
 
 ###[`data/`](data)[`scripts/`](scripts)
 
-Not currently scriptable.
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 ##Notes
 
