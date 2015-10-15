@@ -1,11 +1,34 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Stone.png)
+
+The `Stone` material is an outdoor surface with normal movement speed. 
+
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-##Notes
+`BEGIN Material`
+
+* [`Name`](Name) `Stone`
+* [`ConstructionTime`](ConstructionTime) `1.00000`
+* [`IndoorOutdoor`](IndoorOutdoor) `1`
+* [`ObjectRequired`](ObjectRequired) `Concrete`
+* [`SpriteType`](SpriteType) `AlignedArea`
+* [`NumSprites`](NumSprites) `2`
+* `BEGIN` [`Sprite0`](SpriteN) `x 25` `y 4` `END`
+* `BEGIN` [`Sprite1`](SpriteN) `x 5` `y 2` `END`
+
+`END`
 
 ##[`data/`](data)[`scripts/`](scripts)
 
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+Make your prison reception entrance look awesome with this material. Easily the nicest looking ground in the game.
+
 ##See Also
 
-* 
+* [`MosaicFloor` (Material)](MosaicFloor \(Material\)) - the only surface that looks even remotely as nice IMHO
+* [`Gravel` (Material)](Gravel \(Material\))
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
