@@ -31,12 +31,12 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 
 The `PerimeterWall` is much stronger than it's `BrickWall` and `ConcreteWall` counterparts. In addition, it greatly inhibits tunnelling due to it's very low `MoveCost` value.
 
-When building `PerimeterWall`, the game will often automatically place `ConcreteFloor` material on tiles adjacent to the wall. Which is strange, considering that `ConcreteFloor` is an indoor-only floor covering.
+When building `PerimeterWall`, the game will often automatically place `PavingStone` material on tiles adjacent to the wall.
 
 ##See Also
 
-* [`ConcreteFloor` (Material)](ConcreteFloor \(Material\))
 * [`BrickWall` (Material)](BrickWall \(Material\))
-* [`ConcreteWall` (Material)](ConcreteWall \(Material\))
 * [`BurntWall` (Material)](BurntWall \(Material\))
+* [`ConcreteWall` (Material)](ConcreteWall \(Material\))
+* [`PavingStone` (Material)](PavingStone \(Material\))
 * [`Brick` (Consumable)](Brick \(Consumable\))
