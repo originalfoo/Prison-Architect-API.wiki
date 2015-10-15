@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Mud.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Mud](./ui/menus/materials/Mud.png)
 
 The `Mud` material is an outdoor terrain with slow movement speed. 
 
