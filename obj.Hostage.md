@@ -1,0 +1,1 @@
+seen on entities, setting doesn't seem to do anything, returns false when queried - might be specific to hostage scenario in campaign? or possibly only works on specific entity types (eg. ceo)
