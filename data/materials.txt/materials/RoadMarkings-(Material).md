@@ -1,11 +1,42 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/RoadMarkings.png)
+
+The `RoadMarkings` material is a road texture used to depict the dashed line down the middle of a road. 
+
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-##Notes
+`BEGIN Material`
+
+* [`Name`](Name) `RoadMarkings`
+* [`ConstructionTime`](ConstructionTime) `-1` - removes it from the menus
+* [`IndoorOutdoor`](IndoorOutdoor) `1`
+* [`ObjectRequired`](ObjectRequired) `Concrete`
+* [`SpriteType`](SpriteType) `RandomArea`
+* [`NumSprites`](NumSprites) `2`
+* `BEGIN` [`Sprite0`](SpriteN) `x 19` `y 6` `END`
+* `BEGIN` [`Sprite0`](SpriteN) `x 1` `y 2` `END`
+
+`END`
 
 ##[`data/`](data)[`scripts/`](scripts)
 
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+This material is not present on the menus and thus cannot be placed in-game.
+
+Two other materials are used to depict road markings: `RoadMarkingsLeft` and `RoadMarkingsRight`
+
+It's not clear whether these materials are painted on top of existing `Road`, or used instead of `Road`.
+
 ##See Also
 
-* 
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
+* [`Road` (Material)](Road \(Material\))
+* [`RoadCrossing` (Material)](RoadCrossing \(Material\))
+* [`RoadCrossingLeft` (Material)](RoadCrossingLeft \(Material\))
+* [`RoadCrossingRight` (Material)](RoadCrossingRight \(Material\))
+* [`RoadMarkingsLeft` (Material)](RoadMarkingsLeft \(Material\))
+* [`RoadMarkingsRight` (Material)](RoadMarkingsRight \(Material\))
