@@ -29,7 +29,7 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 Perhaps the strangest floor in the game, it's notable for its higher than usual movement speed.
 
-It's sometimes used in `Security` rooms and around `WaterPumpStation` installations, wherever easy access to under-floor pipes and cables are required.
+It's sometimes used in `Security` rooms and around `WaterPumpStation` installations, wherever easy access to under-floor pipes and cables are required. Looks great in the `Armoury`.
 
 ##See Also
 
