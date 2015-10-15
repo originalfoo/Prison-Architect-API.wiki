@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Fence.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Fence](./ui/menus/materials/Fence.png)
 
 The `Fence` material is a lightweight wall structure for outdoor use. 
 
