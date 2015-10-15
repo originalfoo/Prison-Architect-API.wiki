@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Sand.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Sand](./ui/menus/materials/Sand.png)
 
 The `Sand` material is an outdoor terrain with very slow movement speed. 
 
