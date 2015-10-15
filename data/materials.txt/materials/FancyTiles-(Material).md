@@ -30,6 +30,6 @@ Often used in chapel and visitation room.
 
 ##See Also
 
-* [`MarbleTiles`](MarbleTiles \(Material\))
-* [`MosaicFloor`](MosaicFloor \(Material\))
+* [`MarbleTiles` (Material)](MarbleTiles \(Material\))
+* [`MosaicFloor` (Material)](MosaicFloor \(Material\))
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
