@@ -13,15 +13,15 @@ The `CancelJobs` material is used by the player as a tool to remove walls.
 
 `END`
 
-##Notes
-
-This tool is placed via right-clicking foundation- or material-related jobs on the map.
-
-When placed, it immediately removes the jobs on the same map tile. 
-
 ##[`data/`](data)[`scripts/`](scripts)
 
 Doesn't seem to be scriptable in any way.
+
+##Notes
+
+This tool is placed via right-clicking foundation- or material-related jobs on the map while the relevant menu is open (and in some cases even if the menu is closed).
+
+When placed, it immediately removes the jobs on the same map tile. 
 
 ##See Also
 
