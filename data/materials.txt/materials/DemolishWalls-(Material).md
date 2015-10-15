@@ -23,9 +23,11 @@ This tool can only be used on tiles that have wall materials (most likely determ
 
 When placed , the material acts as a job marker for [`Workman` entities](Workman \(Entity\)). Once the job is complete, any wall material on the same tile will be removed.
 
-When exterior walls on buildings are demolished, they sometimes leave behind [`ConcreteTile`] flooring.
+When exterior walls on buildings are demolished, they sometimes leave behind `ConcreteTile` flooring.
 
 ##See Also
 
 * [`BrickWall`](BrickWall \(Material\))
+* [`ConcreteTile`](ConcreteTile \(Material\))
 * [`ConcreteWall`](ConcreteWall \(Material\))
+* [`PerimeterWall`](PerimeterWall \(Material\))
