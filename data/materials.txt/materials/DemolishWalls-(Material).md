@@ -1,5 +1,7 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials)
+
 The `DemolishWalls` material is a command on the "Materials" menu that lets the player select walls which will then be demolished.
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
