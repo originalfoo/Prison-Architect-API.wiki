@@ -21,7 +21,7 @@ A list of available
 * [`Indoor`](Indoor) - room must be indoors
 * [`Outdoor`](Outdoor) - room must be outdoors
 * [`Object *`](Object) [`Id <objectId>`](Objects) - room must contain specified object
-* [`AdjacentObject *`](AdjacentObject) [`Id <objectId>`](Objects) - specified object must be next to rooom
+* [`AdjacentObject *`](AdjacentObject) [`Id <objectId>`](Objects) - specified object must be next to room
 
 ##Example
 
@@ -37,7 +37,13 @@ Taken from the [`Shop` (Room)](Shop \(Room\)):
 
 ##Notes
 
+`Secure` and `Enclosed` are never used together in the base game.
+
+`Indoor` and `Outdoor` requirements are incompatible with each other, or at least I think they are... I've never tried placing a room that's half indoors, half outdoors.
+
 ###[`data/`](data)[`scripts/`](scripts)
+
+Requirements are not currently exposed via the object scripting API :(
 
 ##See Also
 
