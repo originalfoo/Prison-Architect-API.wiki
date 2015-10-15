@@ -34,6 +34,8 @@ A unique (and hard-coded) feature of this material is that [Objects](Objects) ca
 * [`PipeSmall` (Consumable)](PipeSmall \(Consumable\))
 * [`RoadGate` (Door)](RoadGate \(Door\))
 
+Each map starts with a main road down the right hand side to allow [Vehicles](Vehicles) to deliver [Objects](Objects), remove [`Garbage`](Garbage) and [sell exports](Sellable). [Callouts](Callouts) also use the road. Another source of traffic is entities such as `Visitor` who travel to and from the prison on foot.
+
 ##See Also
 
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
