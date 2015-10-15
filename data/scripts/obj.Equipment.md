@@ -27,6 +27,7 @@ In the game it seems that entities (such as Workman, Guard, etc) can be equipped
 The standard equipment available in the game includes:
 
 `0.` `'None'` - not carrying any equipment  
+
 1. `'Fists'`
 2. `'Baton'` (the one the guards use)
 3. `'Club'` (the improvised weapon)
