@@ -32,5 +32,7 @@ On the subject of Tunnels, the `MoveCost` setting of materials seems to affect t
 
 ##See Also
 
+* [`CancelJobs` (Material)](CancelJobs \(Material\))
 * [`MoveCost`](MoveCost) - affects tunnelling speed
 * [`PerimeterWall` (Material)](PerimeterWall \(Material\)) - difficult to tunnel under
+* [`Water` (Material)](Water \(Material\)) - difficult to tunnel under
