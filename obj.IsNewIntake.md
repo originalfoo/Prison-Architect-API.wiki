@@ -1,0 +1,1 @@
+seen on prisoner, assume it's set when they arrive at prison and cleared when they get to holding cell or maybe when guard escorts to reception?
