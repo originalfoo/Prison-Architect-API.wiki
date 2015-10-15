@@ -4,20 +4,36 @@ The `Requirement` setting applies mandatory requirement to [Rooms](Rooms) - the 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a `BEGIN Room ...` definition block. It can be used multiple times per definition block, once for each requirement (each requirement can only be used once, and some of them are not compatible with each other).
+The setting is used in `materials.txt` and must be within a `BEGIN Room ...` definition block. It can be used multiple times per definition block, once for each requirement.
 
 
 ```
     BEGIN Requirement <requirement> END
 ```
 
-Each `<requirement>` is a bit like a block in that it can have multiple settings, however it does not have a `BEGIN ... END` wrapper.
+Each `<requirement>` is a bit like a block in that it can have multiple settings, however they do not have their own `BEGIN ... END` wrappers (see "Examples" later on this page and it will make more sense).
 
-A list of possible requirements is shown below, click for more details and syntax:
+A list of available 
 
-
+* [`MinimumSize`](MinimumSize) `x <tiles>` `y <tiles>` - room must be at least this size
+* [`Enclosed`](Enclosed) - room must be enclosed (walls/doors all around it)
+* [`Secure`](Secure) - room must be secure (no escape routes)
+* [`Indoor`](Indoor) - room must be indoors
+* [`Outdoor`](Outdoor) - room must be outdoors
+* [`Object *`](Object) [`Id <objectId>`](Objects) - room must contain specified object
+* [`AdjacentObject *`](AdjacentObject) [`Id <objectId>`](Objects) - specified object must be next to rooom
 
 ##Example
+
+Taken from the [`Shop` (Room)](Shop \(Room\)):
+
+```
+    BEGIN Requirement Type MinimumSize x 4 y 4 END
+    BEGIN Requirement Type Indoor END
+    BEGIN Requirement Type Object Id Table END
+    BEGIN Requirement Type Object Id ShopShelf END
+    BEGIN Requirement Type AdjacentObject Id ShopFront END
+```
 
 ##Notes
 
@@ -25,4 +41,6 @@ A list of possible requirements is shown below, click for more details and synta
 
 ##See Also
 
-* 
+* [`LikelyObject ... *`](LikelyObject)
+* [`Research`](Research)
+* [Rooms](Rooms)
