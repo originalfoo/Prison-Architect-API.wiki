@@ -25,7 +25,7 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 ##Notes
 
-Often used in canteens, kitchens, shower rooms, and areas relating to prison labour.
+Often used in canteens, kitchens, and areas relating to prison labour. Anywhere that gets a lot of wear and tear and needs regular cleaning.
 
 ##See Also
 
