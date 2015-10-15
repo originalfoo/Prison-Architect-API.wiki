@@ -23,7 +23,7 @@ Doesn't seem to be scriptable in any way.
 
 The command is accessed from the ? menu and then the player drags across the area they want to clear. Several [`Workman` (Entity)](Workmen \(Entity\)) will then come and dump the contents of that area.
 
-This process causes a great deal of [`Garbage` (Garbage)](Garbage \(Garbage\)) that can keep workers busy for quite some time if there isn't a nearby [`Garbage` (Room)](Garbage \(Room\)) site.
+This process causes a great deal of [`Garbage` (Garbage)](Garbage \(Garbage\)) that can keep workers busy for quite some time if there isn't a nearby [`Garbage` (Room)](Garbage \(Room\)) site or [`Bin` (Garbage)](Bin \(Garbage\)).
 
 ##See Also
 
