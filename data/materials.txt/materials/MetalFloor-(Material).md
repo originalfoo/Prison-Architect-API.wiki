@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/MetalFloor.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![MetalFloor](./ui/menus/materials/MetalFloor.png)
 
 The `MetalFloor` material is an indoor floor covering with fast movement speed. 
 
