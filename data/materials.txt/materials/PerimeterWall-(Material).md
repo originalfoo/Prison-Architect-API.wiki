@@ -35,6 +35,7 @@ When building `PerimeterWall`, the game will often automatically place `PavingSt
 
 ##See Also
 
+* [`Group`](Group) [`Wall`](Group)
 * [`BrickWall` (Material)](BrickWall \(Material\))
 * [`BurntWall` (Material)](BurntWall \(Material\))
 * [`ConcreteWall` (Material)](ConcreteWall \(Material\))
