@@ -28,7 +28,7 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 Can be used both indoor and outdoor.
 
-Automatically placed when using `DemolishWalls` tool on walls situated on the outer edge of building foundations.
+This material is sometimes left behind after using the `DemolishWalls` tool on exterior building walls.
 
 ##See Also
 
