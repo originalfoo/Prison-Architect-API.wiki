@@ -53,8 +53,6 @@ The non-placeable materials listed in the sidebar are mostly used in the campaig
 
 The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the fire.
 
-The `Water` material, which is used for *lakes*, seems to be hard-coded to prevent tunnelling.
-
 ##See Also
 
 * [`Properties`](Properties) [`Material`](Material) aka [Consumables](Consumables)
