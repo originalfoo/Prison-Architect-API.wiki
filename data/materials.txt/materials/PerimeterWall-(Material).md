@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/PerimeterWall.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![PerimeterWall](./ui/menus/materials/PerimeterWall.png)
 
 The `PerimeterWall` material is a super-strong wall structure for outdoor use that makes it hard for prisoners to escape. 
 
