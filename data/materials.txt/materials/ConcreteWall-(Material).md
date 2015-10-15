@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/ConcreteWall.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![ConcreteWall](./ui/menus/materials/ConcreteWall.png)
 
 The `ConcreteWall` material is the default wall material for `BuildingConcrete` foundations. 
 
