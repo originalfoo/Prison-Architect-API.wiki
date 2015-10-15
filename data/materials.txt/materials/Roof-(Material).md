@@ -34,6 +34,10 @@ Removed from menus so can't be placed in-game.
 
 The design is that of a concrete roof (very plain) but there are also several adornment tiles for depicting air conditioning, stairwell, vents, etc.
 
+Due to the way it's tileset is defined, the `Roof` material itself could be made to act like walls (if given `BlockMovement` property) and the adornments could also be made blocking (with `Properties` `BlockMovement`) - this could make for an interesting structure for use in prisons or campaigns.
+
+To fill the `Roof` "walls" the most suitable material seems to be `ConcreteTiles`.
+
 ##See Also
 
-* [`` (Material)]( \(Material\))
+* [`ConcreteTiles` (Material)](ConcreteTiles \(Material\))
