@@ -1,0 +1,1 @@
+seen on prisoner, returns game.time (number) of their last misconduct
