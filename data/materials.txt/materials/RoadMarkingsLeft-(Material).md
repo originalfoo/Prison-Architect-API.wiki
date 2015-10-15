@@ -29,7 +29,7 @@ This material is not present on the menus and thus cannot be placed in-game.
 
 Two other materials are used to depict road markings: `RoadMarkings` and `RoadMarkingsRight`
 
-Use `RoadCrossingLeft` instead if there is a pedestrian crossing in that location.
+Use `RoadCrossingLeft` instead if there is a `RoadCrossing` in that location.
 
 It's not clear whether these materials are painted on top of existing `Road`, or used instead of `Road`.
 
