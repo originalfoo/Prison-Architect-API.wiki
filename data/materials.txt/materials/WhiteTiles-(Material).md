@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/WhiteTiles.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![WhiteTiles](./ui/menus/materials/WhiteTiles.png)
 
 The `WhiteTiles` material is an indoor floor covering with normal movement speed. 
 
