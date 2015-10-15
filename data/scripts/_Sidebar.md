@@ -1,3 +1,5 @@
+> ^ Open "Pages" panel to search
+
 * [Home](Home)
 * [Creating a Mod](Creating a Mod)
 * [`data/`](data) [`materials.txt`](materials.txt)
