@@ -6,19 +6,17 @@
 * [`data/`](data) [`materials.txt`](materials.txt)
   * **[Rooms](Rooms)**
 
-`!` = Not placable by player
-
 **Prisoners:**
 
 * [`Intake`](Intake \(Room\))
 * [`HoldingCell`](HoldingCell \(Room\))
-* [`Shower`](Shower \(Room\))  
+* [`Shower`](Shower \(Room\))
 
 * [`Cell`](Cell \(Room\))
 * [`SuperiorCell`](SuperiorCell \(Room\))
-* [`Solitary`](Solitary \(Room\))  
+* [`Solitary`](Solitary \(Room\))
 
-* [`Visitation`](Visitation \(Room\))  
+* [`Visitation`](Visitation \(Room\))
 
 * [`ParoleRoom`](ParoleRoom \(Room\))
 * [`Execution`](Execution \(Room\))
