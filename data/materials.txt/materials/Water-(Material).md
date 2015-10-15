@@ -4,6 +4,10 @@
 
 The `Water` (as in lake) material is an outdoor terrain with extremely slow movement speed and is movement blocking.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

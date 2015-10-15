@@ -4,6 +4,10 @@
 
 The `Building` material is found on the "Foundations" menu and defines the foundations for `BrickWall` buildings.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

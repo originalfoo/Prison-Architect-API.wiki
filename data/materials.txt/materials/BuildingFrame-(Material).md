@@ -4,6 +4,10 @@
 
 The `BuildingFrame` material is used as an automatic intermediary step between placing building foundations (`Building` and `BuildingConcrete`) and the fully constructed building (`ConcreteFloor`, `BrickWall` or `ConcreteWall`, and `Light` placement if enabled).
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

@@ -4,6 +4,10 @@
 
 The `DemolishWalls` material is a command on the "Materials" menu that lets the player select walls which will then be demolished.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

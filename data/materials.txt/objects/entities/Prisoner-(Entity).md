@@ -4,6 +4,10 @@
 
 Represents a prisoner, and has a vast array of properties.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 The `Prisoner` entity is defined in [`materials.txt`](materials.txt):

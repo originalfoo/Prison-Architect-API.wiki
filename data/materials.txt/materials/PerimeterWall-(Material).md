@@ -4,6 +4,10 @@
 
 The `PerimeterWall` material is a super-strong wall structure for outdoor use that makes it hard for prisoners to escape. 
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

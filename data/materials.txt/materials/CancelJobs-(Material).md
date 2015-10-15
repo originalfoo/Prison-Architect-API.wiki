@@ -2,6 +2,10 @@
 
 The `CancelJobs` material is used by the player as a tool to remove walls.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

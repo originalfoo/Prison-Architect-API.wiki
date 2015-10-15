@@ -6,6 +6,10 @@ The `ClearIndoorArea` material is a command that removes all [Equipment](Equipme
 
 > need to double check that overview is technically correct
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

@@ -4,6 +4,10 @@
 
 The `Gravel` material is an outdoor surface with slow movement speed. 
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

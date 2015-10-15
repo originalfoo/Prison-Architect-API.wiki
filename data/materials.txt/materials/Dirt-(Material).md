@@ -4,6 +4,10 @@
 
 The `Dirt` material is an outdoor terrain with slow movement speed. 
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

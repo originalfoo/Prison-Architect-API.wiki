@@ -4,6 +4,10 @@
 
 Represents the player's character in escape mode games.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 The Avatar entity is defined in [`materials.txt`](materials.txt).

@@ -2,6 +2,10 @@
 
 These entities are members of security staff who keep `Prisoner` entities under control with lethal force.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 The `ArmedGuard` entity is defined in [`materials.txt`](materials.txt).

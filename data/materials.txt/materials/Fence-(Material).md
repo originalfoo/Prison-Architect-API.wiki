@@ -4,6 +4,10 @@
 
 The `Fence` material is a lightweight wall structure for outdoor use. 
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

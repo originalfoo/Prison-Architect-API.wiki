@@ -4,6 +4,10 @@
 
 The `BurntFloor` material is is a special kind of wall that automatically appears on areas of ground or floor that have suffered prolonged exposure to `Fire`. 
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`

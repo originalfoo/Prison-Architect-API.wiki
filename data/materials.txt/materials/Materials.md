@@ -6,6 +6,10 @@
 
 Materials are used for terrain textures, floors, walls and building foundations. There are a few special ones for fire damage (which are themselves non-flammable) and several non-placeable ones that are mostly used in campaign scenarios.
 
+##Modding
+
+The following modding options are available...
+
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
 The following list includes all known settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
