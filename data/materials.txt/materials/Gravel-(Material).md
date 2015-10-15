@@ -30,7 +30,7 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 Due to its slow speed, it's a useful terrain to surround your prison with in order to slow down escaping prisoners.
 
-Looks fairly decent next to `Road` material and sometimes around `Grass`.
+Looks fairly decent next to `Road` material and sometimes around `Grass`. In fact, you could put it between a `Stone` path and the `Grass` to stop people walking on the grass. Genius!
 
 ##See Also
 
