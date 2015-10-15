@@ -27,7 +27,7 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 Surprisingly, this material is used for roads. Amazing, I know.
 
-A unique (and hard-coded) feature of this material is that [Objects](Objects) can't be placed on it unless they are given the `Properties` `CanPlaceOnRoad` setting. In the base game only a few objects have that setting:
+A unique (and hard-coded) feature of this material is that [Objects](Objects) can't be placed on it unless they are given the [`Properties`](Properties) [`CanPlaceOnRoad`](CanPlaceOnRoad) setting. In the base game only a few objects have that setting:
 
 * [`ElectricalCable` (Consumable)](ElectricalCable \(Consumable\))
 * [`PipeLarge` (Consumable)](PipeLarge \(Consumable\))
@@ -39,7 +39,6 @@ Each map starts with a main road down the right hand side to allow [Vehicles](Ve
 ##See Also
 
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
-* [`Properties`](Properties) [`CanPlaceOnRoad`](CanPlaceOnRoad)
 * [`RoadCrossing` (Material)](RoadCrossing \(Material\))
 * [`RoadCrossingLeft` (Material)](RoadCrossingLeft \(Material\))
 * [`RoadCrossingRight` (Material)](RoadCrossingRight \(Material\))
