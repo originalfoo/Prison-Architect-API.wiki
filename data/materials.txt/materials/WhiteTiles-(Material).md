@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/WhiteTiles.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/WhiteTiles.png)
 
 The `WhiteTiles` material is an indoor floor covering with normal movement speed. 
 
@@ -17,13 +17,13 @@ The `WhiteTiles` material is an indoor floor covering with normal movement speed
 
 `END`
 
-##Notes
-
-Often used in infirmary, showers, toilets.
-
 ##[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+Often used in infirmary, showers, toilets. Anywhere that needs mopping up regularly.
 
 ##See Also
 
