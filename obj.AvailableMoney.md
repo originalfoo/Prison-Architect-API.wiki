@@ -1,0 +1,1 @@
+seen on prisoner, assume numeric value of their personal money account
