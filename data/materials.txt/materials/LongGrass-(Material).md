@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/LongGrass.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![LongGrass](./ui/menus/materials/LongGrass.png)
 
 The `LongGrass` material is an outdoor terrain with slow movement speed. 
 
