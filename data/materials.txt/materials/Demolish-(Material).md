@@ -1,6 +1,6 @@
 ##Overview
 
-[![Foundations](./ui/toolbar/Foundations.png)](Materials) ![Bulldozer](./ui/menus/Bulldozer.png)
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) ![Demolish](./ui/menus/Bulldozer.png)
 
 The `Demolish` material is a command on the "Foundations" menu that demolishes everything within a specified area, leaving just terrain and some pipes/cables behind.
 
