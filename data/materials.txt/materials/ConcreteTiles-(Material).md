@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/toolbar/menus/materials/ConcreteTiles.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/ConcreteTiles.png)
 
 The `ConcreteTiles` material is an all-purpose floor covering with faster than normal movement speed.
 
@@ -20,15 +20,15 @@ The `ConcreteTiles` material is an all-purpose floor covering with faster than n
 
 `END`
 
+##[`data/`](data)[`scripts/`](scripts)
+
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
 ##Notes
 
 Can be used both indoor and outdoor.
 
 Automatically placed when using `DemolishWalls` tool on walls situated on the outer edge of building foundations.
-
-##[`data/`](data)[`scripts/`](scripts)
-
-See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 ##See Also
 
