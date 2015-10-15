@@ -1,11 +1,37 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/MetalFloor.png)
+
+The `MetalFloor` material is an indoor floor covering with fast movement speed. 
+
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-##Notes
+`BEGIN Material`
+
+* [`Name`](Name) `MetalFloor`
+* [`ConstructionTime`](ConstructionTime) `1.00000`
+* [`MoveCost`](MoveCost) `1.30000`
+* [`SoftEdged`](SoftEdged) `-1`
+* [`IndoorOutdoor`](IndoorOutdoor) `2`
+* [`ObjectRequired`](ObjectRequired) `Concrete`
+* [`SpriteType`](SpriteType) `RandomArea`
+* [`NumSprites`](NumSprites) `2`
+* `BEGIN` [`Sprite0`](SpriteN) `x 15` `y 8` `END`
+* `BEGIN` [`Sprite1`](SpriteN) `x 5` `y 2` `END`
+
+`END`
 
 ##[`data/`](data)[`scripts/`](scripts)
 
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+Perhaps the strangest floor in the game, it's notable for its higher than usual movement speed.
+
+It's sometimes used in `Security` rooms and around `WaterPumpStation` installations, wherever easy access to under-floor pipes and cables are required.
+
 ##See Also
 
-* 
+* [`ConcreteTiles` (Material)](ConcreteTiles \(Material\))
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
