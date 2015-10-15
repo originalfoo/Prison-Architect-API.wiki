@@ -1,4 +1,4 @@
-^ Open "Pages" panel to get the quick Search box  
+^ Open "Pages" panel for Search box  
 ***
 
 * [Home](Home)
