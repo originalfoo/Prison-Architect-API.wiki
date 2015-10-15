@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Gravel.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Gravel](./ui/menus/materials/Gravel.png)
 
 The `Gravel` material is an outdoor surface with slow movement speed. 
 
