@@ -1,4 +1,4 @@
-> ^ Open "Pages" panel to search
+> ^ Open "Pages" panel to access the search box
 
 * [Home](Home)
 * [Creating a Mod](Creating a Mod)
