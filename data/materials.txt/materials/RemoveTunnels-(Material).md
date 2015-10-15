@@ -33,4 +33,4 @@ On the subject of Tunnels, the `MoveCost` setting of materials seems to affect t
 ##See Also
 
 * [`MoveCost`](MoveCost) - affects tunnelling speed
-* [`PerimeterWall` material](PerimeterWall \(Material\)) - difficult to tunnel under
+* [`PerimeterWall` (Material)](PerimeterWall \(Material\)) - difficult to tunnel under
