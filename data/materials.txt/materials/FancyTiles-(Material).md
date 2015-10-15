@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/FancyTiles.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![FancyTiles](./ui/menus/materials/FancyTiles.png)
 
 The `FancyTiles` material is an indoor floor covering with normal movement speed. 
 
