@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/MosaicFloor.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![MosaicFloor](./ui/menus/materials/MosaicFloor.png)
 
 The `MosaicFloor` material is an indoor floor covering with fast movement speed. 
 
