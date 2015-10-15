@@ -43,8 +43,7 @@ While very limited, these features have facilitated things like gardening/vegeta
 To get a material on the "Materials" menu, it needs to define at least the following settings:
 
 * [`Name`](Name) `<materialId>`
-* [`ConstructionTime`](ConstructionTime) `<number>`
-* [`Price`](Price) `<number>`
+* [`ConstructionTime`](ConstructionTime) `<number>` - must be `0` or above (`-1` hides from menu)
 
 There doesn't seem to be any way to move materials in to the "Foundations" menu, it seems that menu is completely hard-coded in the game.
 
