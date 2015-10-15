@@ -8,7 +8,7 @@ The setting is used in `materials.txt` and must be within a `BEGIN Room ...` def
 
 
 ```
-    BEGIN Requirement <requirement> END
+    BEGIN Requirement Type <requirement> END
 ```
 
 Each `<requirement>` is a bit like a block in that it can have multiple settings, however they do not have their own `BEGIN ... END` wrappers (see "Examples" later on this page and it will make more sense).
