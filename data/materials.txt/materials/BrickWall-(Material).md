@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/BrickWall.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![BrickWall](./ui/menus/materials/BrickWall.png)
 
 The `BrickWall` material is the default wall material for `Building` foundations. 
 
