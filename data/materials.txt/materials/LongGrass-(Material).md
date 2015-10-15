@@ -34,4 +34,4 @@ Doesn't appear on menu so not placeable in-game by player.
 
 ##See Also
 
-* [`Grass` (Material)](Sand \(Material\))
+* [`Grass` (Material)](LongGrass \(Material\))
