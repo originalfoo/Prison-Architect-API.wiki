@@ -6,7 +6,7 @@
 
 Materials are used for terrain textures, floors, walls and building foundations. There are a few special ones for fire damage (which are themselves non-flammable) and several non-placeable ones that are mostly used in campaign scenarios.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 The following list includes all known settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
 
@@ -29,7 +29,7 @@ The following list includes all known settings applicable to Materials. Bullet p
 
 **`END`**
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 **Materials themselves can't currently be scripted**; however [Objects](Objects) can and they have some limited features for detecting (but not altering or spawning) materials.
 

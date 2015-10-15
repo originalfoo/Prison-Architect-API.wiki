@@ -2,7 +2,7 @@
 
 Objects form the vast majority of definitions in `materials.txt` so we've further broken them down in to categories which can be seen in the sidebar. Each category has some distinct patterns in terms of settings used, etc.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 The following list includes all known settings applicable to Objects. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
 
@@ -49,7 +49,7 @@ The following list includes all known settings applicable to Objects. Bullet poi
 
 Note that some of the settings above apply only to specific category of object - for more specific lists see the categories in the sidebar.
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 All objects can be scripted. To learn more, see [`scripts/`](scripts).
 

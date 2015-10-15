@@ -4,7 +4,7 @@
 
 The `Grass` material is an outdoor terrain with slow movement speed. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -22,7 +22,7 @@ The `Grass` material is an outdoor terrain with slow movement speed.
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

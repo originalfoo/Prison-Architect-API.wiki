@@ -4,7 +4,7 @@ The `research.txt` file, as its name suggests, defines all the research tasks av
 
 > Note: You can [view the latest research.txt here](https://github.com/aubergine10/PrisonArchitectAPI/blob/master/main/data/research.txt).
 
-##[`data/`](data)[`research.txt`](research.txt)
+###[`data/`](data)[`research.txt`](research.txt)
 
 Each research task is defined within a `BEGIN Research ...` definition block; an example is shown below (bullet points just for aesthetics, don't include those in your file). **Bold items are mandatory**, everything else is optional.
 

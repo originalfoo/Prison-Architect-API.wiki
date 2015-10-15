@@ -4,7 +4,7 @@
 
 The `Water` (as in lake) material is an outdoor terrain with extremely slow movement speed and is movement blocking.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -20,7 +20,7 @@ The `Water` (as in lake) material is an outdoor terrain with extremely slow move
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

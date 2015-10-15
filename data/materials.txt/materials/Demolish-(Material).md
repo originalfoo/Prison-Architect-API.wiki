@@ -4,7 +4,7 @@
 
 The `Demolish` material is a command on the "Foundations" menu that demolishes everything within a specified area, leaving just terrain and some pipes/cables behind.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -15,7 +15,7 @@ The `Demolish` material is a command on the "Foundations" menu that demolishes e
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 Doesn't seem to be scriptable in any way.
 

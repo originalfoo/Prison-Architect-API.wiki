@@ -4,7 +4,7 @@
 
 The `BrickWall` material is the default wall material for `Building` foundations. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -21,7 +21,7 @@ The `BrickWall` material is the default wall material for `Building` foundations
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 

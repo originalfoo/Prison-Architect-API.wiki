@@ -4,7 +4,7 @@
 
 The Warden entity is vital in sandbox games as it enables other key staff entities to be hired. Depending on the Warden chosen, a status effect will be applied to the whole prison (see Notes below).
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 The entity is defined in [`materials.txt`](materials.txt):
 
@@ -38,7 +38,7 @@ Since PA 1.0 release it's possible to 'choose your warden'. Each of the availabl
 * **Saphara Acknova:** Your prison gets a cut from all contraband sales, and any prisoner found with contraband will be fined for additional profits
 * **The Pacifist:** Calms your prisoners, reducing anger levels in the prison
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 Note: Scripts should be able to determine which warden type is active via the SubType property. It's not yet known which SubType relates to which warden, and it's not yet known whether changing SubType will change the prison-wide status effect.
 

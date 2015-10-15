@@ -6,7 +6,7 @@ The `ClearIndoorArea` material is a command that removes all [Equipment](Equipme
 
 > need to double check that overview is technically correct
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -17,7 +17,7 @@ The `ClearIndoorArea` material is a command that removes all [Equipment](Equipme
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 Doesn't seem to be scriptable in any way.
 

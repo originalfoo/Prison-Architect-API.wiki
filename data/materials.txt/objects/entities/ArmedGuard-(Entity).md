@@ -2,7 +2,7 @@
 
 These entities are members of security staff who keep `Prisoner` entities under control with lethal force.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 The `ArmedGuard` entity is defined in [`materials.txt`](materials.txt).
 
@@ -30,7 +30,7 @@ Unlike most other prison staff, armed guards don't get tired.
 
 Armed guards can be assigned to patrols and deployed to rooms.
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 `ArmedGuard` entities expose the following [Properties](Object Properties):
 

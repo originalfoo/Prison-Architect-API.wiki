@@ -21,7 +21,7 @@ A default of `MaxStackSize 0` will be used if the setting is not defined.
 
 > Some definitions from the base game have a value of `-1`. Not sure if this has any special significance other than being equivalent to 0?
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 ##See Also
 

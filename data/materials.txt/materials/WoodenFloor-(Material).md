@@ -4,7 +4,7 @@
 
 The `WoodenFloor` material is a hugely popular indoor floor covering with normal movement speed. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -19,7 +19,7 @@ The `WoodenFloor` material is a hugely popular indoor floor covering with normal
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 

@@ -4,7 +4,7 @@
 
 The `Building` material is found on the "Foundations" menu and defines the foundations for `BrickWall` buildings.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -18,7 +18,7 @@ The `Building` material is found on the "Foundations" menu and defines the found
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 Not currently scriptable.
 

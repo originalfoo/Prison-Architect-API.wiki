@@ -19,7 +19,7 @@ The setting is used in `materials.txt` and must be within an `Object` definition
 
 Obviously, make sure your definition doesn't have `BlockedBy Wall` in it.
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 ##See Also
 

@@ -4,7 +4,7 @@
 
 The `DemolishWalls` material is a command on the "Materials" menu that lets the player select walls which will then be demolished.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -15,7 +15,7 @@ The `DemolishWalls` material is a command on the "Materials" menu that lets the 
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 Doesn't seem to be scriptable.
 

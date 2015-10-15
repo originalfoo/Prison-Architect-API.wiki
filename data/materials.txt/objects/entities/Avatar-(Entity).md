@@ -4,7 +4,7 @@
 
 Represents the player's character in escape mode games.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 The Avatar entity is defined in [`materials.txt`](materials.txt).
 
@@ -35,7 +35,7 @@ There are three scenarios which cause this entity to appear on the map:
 
 While the `Avatar` defaults to using the `Sonny` sprite, the user can change to any other sprite via the "Names in the game" screen (big list of prisoners).
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 `Avatar` entities expose the following [Properties](Object Properties):
 

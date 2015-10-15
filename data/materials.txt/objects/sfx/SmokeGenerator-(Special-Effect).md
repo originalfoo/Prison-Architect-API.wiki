@@ -2,11 +2,11 @@
 
 Yes, you can now generate smoke with the aptly named `SmokeGenerator` object.
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 It's not defined anywhere, it's some sort of internal object.
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 ```lua
 -- create smoke generator

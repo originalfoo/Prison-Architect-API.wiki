@@ -4,7 +4,7 @@
 
 The `PerimeterWall` material is a super-strong wall structure for outdoor use that makes it hard for prisoners to escape. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -23,7 +23,7 @@ The `PerimeterWall` material is a super-strong wall structure for outdoor use th
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 

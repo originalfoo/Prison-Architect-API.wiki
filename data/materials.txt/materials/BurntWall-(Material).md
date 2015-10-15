@@ -4,7 +4,7 @@
 
 The `BurntWall` material is is a special kind of wall that is automatically overlaid on walls that have suffered prolonged exposure to `Fire`. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -22,7 +22,7 @@ The `BurntWall` material is is a special kind of wall that is automatically over
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 

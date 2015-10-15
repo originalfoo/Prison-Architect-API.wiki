@@ -4,7 +4,7 @@
 
 The `Fence` material is a lightweight wall structure for outdoor use. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -21,7 +21,7 @@ The `Fence` material is a lightweight wall structure for outdoor use.
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
 

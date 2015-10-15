@@ -4,7 +4,7 @@
 
 The `BurntFloor` material is is a special kind of wall that automatically appears on areas of ground or floor that have suffered prolonged exposure to `Fire`. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -20,7 +20,7 @@ The `BurntFloor` material is is a special kind of wall that automatically appear
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 

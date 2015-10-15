@@ -4,7 +4,7 @@
 
 The `Sand` material is an outdoor terrain with very slow movement speed. 
 
-##[`data/`](data)[`materials.txt`](materials.txt)
+###[`data/`](data)[`materials.txt`](materials.txt)
 
 `BEGIN Material`
 
@@ -21,7 +21,7 @@ The `Sand` material is an outdoor terrain with very slow movement speed.
 
 `END`
 
-##[`data/`](data)[`scripts/`](scripts)
+###[`data/`](data)[`scripts/`](scripts)
 
 See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
