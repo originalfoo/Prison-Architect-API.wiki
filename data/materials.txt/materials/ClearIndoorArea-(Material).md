@@ -1,6 +1,6 @@
 ##Overview
 
-The `ClearIndoorArea` material is a command that removes all [Objects](Objects), [Equipment](Equipment) and [Materials](Materials) from an area within a building, leaving behind just the floor and walls.
+The `ClearIndoorArea` material is a command that removes all [Equipment](Equipment), [Materials](Materials) and most [Objects](Objects) from an area within a building, leaving behind just the floor and walls.
 
 > need to double check that overview is technically correct
 
