@@ -61,7 +61,7 @@ end
 local nt = this.NavigateTo
 
 function this.NavigateTo( x, y, showRoute )
-  if showRoute then
+  if showRoute and this.Type ~= 'Prisoner' then
     this.PlayerOrderPos.x, this.PlayerOrderPos.y = x, y
     return this.Dest.x == x and this.Dest.y == y -- true if success
   else
@@ -71,6 +71,8 @@ end
 ```
 
 ##Notes
+
+This property does not appear to be available on `Prisoner` entities.
 
 Respects [`BlockedBy`](BlockedBy), [`DontAvoid`](DontAvoid) and [`MoveSpeedFactor`](MoveSpeedFactor) settings in `materials.txt`.
 
