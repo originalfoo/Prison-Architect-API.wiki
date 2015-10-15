@@ -33,6 +33,7 @@ A `BrickWall` is automatically constructed around completed `Building` foundatio
 
 ##See Also
 
+* [`Group`](Group) [`Wall`](Group)
 * [`Building` (Material)](Building \(Material\))
 * [`ConcreteWall` (Material)](ConcreteWall \(Material\))
 * [`PerimeterWall` (Material)](PerimeterWall \(Material\))
