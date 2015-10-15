@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Grass.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Grass](./ui/menus/materials/Grass.png)
 
 The `Grass` material is an outdoor terrain with slow movement speed. 
 
