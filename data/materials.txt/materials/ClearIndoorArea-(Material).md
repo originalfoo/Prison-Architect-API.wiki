@@ -1,6 +1,6 @@
 ##Overview
 
-The `ClearIndoorArea` material is a tool that removes all Objects, Equipment and Materials from an area within a building, leaving behind just the floor and walls.
+The `ClearIndoorArea` material is a command that removes all Objects, Equipment and Materials from an area within a building, leaving behind just the floor and walls.
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
@@ -19,8 +19,10 @@ Doesn't seem to be scriptable in any way.
 
 ##Notes
 
-This tool is accessed from the ? menu and then the player drags across the area they want to clear. [`Workmen`](Workmen \(Entity\)) will then come and dump the contents of that area.
+The command is accessed from the ? menu and then the player drags across the area they want to clear. [`Workmen`](Workmen \(Entity\)) will then come and dump the contents of that area.
 
 ##See Also
 
-* `DemolishWalls`
+* [`Demolish` (Material)](Demolish \(Material\))
+* [`DemolishWalls` (Material)](DemolishWalls \(Material\))
+* [`RemoveTunnels` (Material)](RemoveTunnels \(Material\))
