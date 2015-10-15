@@ -32,8 +32,8 @@ If enabled in the "Foundations" menu, `Light` objects will be placed at interval
 
 ##See Also
 
-* [`BuildingConcrete`](BuildingConcrete \(Material\))
-* [`BuildingFrame`](BuildingFrame \(Material\))
-* [`ConcreteFloor`](ConcreteFloor \(Material\))
-* [`BrickWall`](BrickWall \(Material\))
-* `Light`
+* [`BuildingConcrete` (Material)](BuildingConcrete \(Material\))
+* [`BuildingFrame` (Material)](BuildingFrame \(Material\))
+* [`ConcreteFloor` (Material)](ConcreteFloor \(Material\))
+* [`BrickWall` (Material)](BrickWall \(Material\))
+* `Light` (Object)
