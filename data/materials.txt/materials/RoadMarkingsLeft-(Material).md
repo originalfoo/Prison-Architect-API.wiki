@@ -1,11 +1,44 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/RoadMarkings.png)
+
+The `RoadMarkingsLeft` material is a road texture used to depict the thin line along the left edge of a road. 
+
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-##Notes
+`BEGIN Material`
+
+* [`Name`](Name) `RoadMarkingsLeft`
+* [`ConstructionTime`](ConstructionTime) `-1` - removes it from the menus
+* [`IndoorOutdoor`](IndoorOutdoor) `1`
+* [`ObjectRequired`](ObjectRequired) `Concrete`
+* [`SpriteType`](SpriteType) `RandomArea`
+* [`NumSprites`](NumSprites) `2`
+* `BEGIN` [`Sprite0`](SpriteN) `x 17` `y 6` `END`
+* `BEGIN` [`Sprite0`](SpriteN) `x 1` `y 2` `END`
+
+`END`
 
 ##[`data/`](data)[`scripts/`](scripts)
 
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+This material is not present on the menus and thus cannot be placed in-game.
+
+Two other materials are used to depict road markings: `RoadMarkings` and `RoadMarkingsRight`
+
+Use `RoadCrossingLeft` instead if there is a pedestrian crossing in that location.
+
+It's not clear whether these materials are painted on top of existing `Road`, or used instead of `Road`.
+
 ##See Also
 
-* 
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
+* [`Road` (Material)](Road \(Material\))
+* [`RoadCrossing` (Material)](RoadCrossing \(Material\))
+* [`RoadCrossingLeft` (Material)](RoadCrossingLeft \(Material\))
+* [`RoadCrossingRight` (Material)](RoadCrossingRight \(Material\))
+* [`RoadMarkings` (Material)](RoadMarkings \(Material\))
+* [`RoadMarkingsRight` (Material)](RoadMarkingsRight \(Material\))
