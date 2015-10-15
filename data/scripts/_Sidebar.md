@@ -124,6 +124,7 @@
 * [`.StatusEffects`](obj.StatusEffects)
 * [`.SubType`](obj.SubType)
 * [`.TargetObject`](obj.TargetObject)
+* [`.TazerTrained`](obj.TargetObject)
 * [`.TimeOfLastMisconduct`](TimeOfLastMisconduct)
 * [`.Timer`](obj.Timer)
 * [`.Tooltip`](obj.Tooltip)
