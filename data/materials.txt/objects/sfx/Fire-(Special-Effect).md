@@ -4,7 +4,16 @@
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-It's not defined anywhere, it's some sort of internal object.
+`BEGIN Object`
+
+* [`Name`](Name) `Fire`
+* [`MoveSpeedFactor`](MoveSpeedFactor) `0.250000`
+* [`Toughness`](Toughness) `10.0000`
+* [`MaxStackSize`](MaxStackSize) `-1`
+* [`RenderDepth`](RenderDepth) `3`
+* [`Sprite`](Sprite) `Fire`
+
+`END`
 
 ##[`data/`](data)[`scripts/`](scripts)
 
@@ -21,6 +30,7 @@ flames.Delete() -- remove fire
 This is the same fire as used in base game, so it works exactly the same way:
 
 * the fire will spread (affected by [`MadeOf`](MadeOf) property of surrounding objects)
+* people will avoid it, workers won't be able to do jobs near it ('_too dangerous_')
 * walls and floors will become [`BurntWall`](BurntWall \(Material\)) and [`BurntFloor`](BurntFloor \(Material\)) after prolonged exposure to fire
 * the fire will eventually burn itself out, creating [`SmokeGenerator`](SmokeGenerator \(Special Effect\)) objects as it does so
 * the fire can be extinguished with water - eg. from fireman hose, sprinklers, etc.
