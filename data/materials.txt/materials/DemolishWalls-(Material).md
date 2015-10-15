@@ -1,6 +1,6 @@
 ##Overview
 
-The `DemolishWalls` material appears on the "Foundations" menu and is used by the player as a tool to remove walls.
+The `DemolishWalls` material is a command on the "Materials" menu that lets the player select walls which will then be demolished.
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
@@ -19,15 +19,28 @@ Doesn't seem to be scriptable.
 
 ##Notes
 
-This tool can only be used on tiles that have wall materials (most likely determined by the `BlockMovement` setting on those materials).
+This tool can only be used on tiles that have wall materials (most likely determined by the `BlockMovement` setting on those materials or presence of `Wall` in their `<materialId>`).
 
-When placed , the material acts as a job marker for [`Workman` entities](Workman \(Entity\)). Once the job is complete, any wall material on the same tile will be removed.
+The command is accessed from the "Foundations" menu and then the player drag-selects walls they wish to demolish. Several [`Workman` (Entity)](Workmen \(Entity\)) will then come and dump the walls.
 
-When exterior walls on buildings are demolished, they sometimes leave behind `ConcreteTile` flooring.
+This process causes a great deal of [`Garbage` (Garbage)](Garbage \(Garbage\)) that can keep workers busy for quite some time if there isn't a nearby [`Garbage` (Room)](Garbage \(Room\)) site.
+
+The material that remains after demolishing a wall depends on where the wall is:
+
+* Indoor walls leave behind `ConcreteFloor`
+* Exterior-facing walls often leave behind `ConcreteTile`
+* Outdoor walls often leave behind the terrain material that was there before the wall was built
+* The `PavingStone` around `PerimeterWall` is not deleted, and thus leaves behind an ugly slug-trail either side of the wall
 
 ##See Also
 
+* [`ClearIndoorArea` (Material)](ClearIndoorArea \(Material\))
+* [`DemolishWalls` (Material)](DemolishWalls \(Material\))
+* [`RemoveTunnels` (Material)](RemoveTunnels \(Material\))
 * [`BrickWall`](BrickWall \(Material\))
 * [`ConcreteTile`](ConcreteTile \(Material\))
 * [`ConcreteWall`](ConcreteWall \(Material\))
 * [`PerimeterWall`](PerimeterWall \(Material\))
+* [`ConcreteFloor`](ConcreteFloor \(Material\))
+* [`ConcreteTile`](ConcreteTile \(Material\))
+* [`PavingStone`](PavingStone \(Material\))
