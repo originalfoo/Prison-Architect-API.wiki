@@ -1,5 +1,5 @@
 **^ Open "Pages" panel to**  
-**get the quick Search box**  
+**get the quick Search box**
 ***
 
 * [Home](Home)
