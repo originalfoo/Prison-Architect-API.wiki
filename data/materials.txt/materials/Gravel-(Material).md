@@ -28,9 +28,12 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 
 ##Notes
 
-.
+Due to its slow speed, it's a useful terrain to surround your prison with in order to slow down escaping prisoners.
+
+Looks fairly decent next to `Road` material and sometimes around `Grass`.
 
 ##See Also
 
-* [`FancyTiles` (Material)](FancyTiles \(Material\))
+* [`Grass` (Material)](Grass \(Material\))
+* [`Road` (Material)](Road \(Material\))
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
