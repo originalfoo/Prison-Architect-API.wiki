@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/RoadCrossing.png)
+![Foundations](./ui/menus/materials/RoadCrossing.png)
 
 The `RoadCrossingRight` material is a road texture used to depict the right-end of pedestrian crossings. 
 
