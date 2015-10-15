@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/CeramicFloor.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![CeramicFloor](./ui/menus/materials/CeramicFloor.png)
 
 The `CeramicFloor` material is an indoor floor covering with normal movement speed. 
 
