@@ -14,10 +14,10 @@
 
 **[Globals](Object Globals):**
 
-* [`Game`](Game)
-* [`me`](me)
-* [`Object`](Object)
-* [`this`](this)
+* [`Game`](Game \(Global\))
+* [`me`](me \(Global\))
+* [`Object`](Object \(Global\))
+* [`this`](this \(Global\))
 
 **[Events](Object Events):**
 

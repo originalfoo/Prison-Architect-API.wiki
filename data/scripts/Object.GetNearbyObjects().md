@@ -28,6 +28,6 @@ Returns:
 
 ##Notes
 
-The only reasonable use of this function is to search from the location of a named object.
+The only reasonable use of this function is to search from the location of a _named_ object.
 
 In all other cases you might as well just use [`obj.GetNearbyObjects()`](obj.GetNearbyObjects\(\)) as it gets the same results with easier to read code.
