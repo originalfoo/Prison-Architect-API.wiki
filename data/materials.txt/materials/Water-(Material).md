@@ -1,11 +1,35 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Water.png)
+
+The `Water` (as in lake) material is an outdoor terrain with extremely slow movement speed and is movement blocking.
+
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-##Notes
+`BEGIN Material`
+
+* [`Name`](Name) `Water`
+* [`ConstructionTime`](ConstructionTime) `-1.00000` - removes it from the menu
+* [`SpriteType`](SpriteType) `RandomArea`
+* [`BlockMovement`](BlockMovement) `true`
+* [`MoveCost`](MoveCost) `0.10000`
+* [`SoftEdged`](SoftEdged) `1`
+* [`NumSprites`](NumSprites) `2`
+* `BEGIN` [`Sprite0`](SpriteN) `x 0` `y 26` `END`
+* `BEGIN` [`Sprite1`](SpriteN) `x 6` `y 1` `END`
+
+`END`
 
 ##[`data/`](data)[`scripts/`](scripts)
 
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+Used by the auto-generated lakes option when starting a new prison.
+
+Slow movement speed makes it very difficult to tunnel under.
+
 ##See Also
 
-* 
+* meh.
