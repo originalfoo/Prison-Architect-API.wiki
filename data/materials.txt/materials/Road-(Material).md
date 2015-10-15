@@ -1,11 +1,40 @@
 ##Overview
 
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Road.png)
+
+The `Road` material is an outdoor floor covering with normal movement speed. 
+
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
-##Notes
+`BEGIN Material`
+
+* [`Name`](Name) `Road`
+* [`ConstructionTime`](ConstructionTime) `10.0000`
+* [`IndoorOutdoor`](IndoorOutdoor) `1`
+* [`ObjectRequired`](ObjectRequired) `Concrete`
+* [`SpriteType`](SpriteType) `RandomArea`
+* [`NumSprites`](NumSprites) `2`
+* `BEGIN` [`Sprite0`](SpriteN) `x 15` `y 6` `END`
+* `BEGIN` [`Sprite1`](SpriteN) `x 2` `y 2` `END`
+
+`END`
 
 ##[`data/`](data)[`scripts/`](scripts)
 
+See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
+
+##Notes
+
+Surprisingly, this material is used for roads. Amazing, I know.
+
+A unique (and hard-coded) feature of this material is that [Objects](Objects) can't be placed on it unless they are given the `Properties` `CanPlaceOnRoad` setting. In the base game only a few objects have that setting:
+
+* [`ElectricalCable` (Consumable)](ElectricalCable \(Consumable\))
+* [`PipeLarge` (Consumable)](PipeLarge \(Consumable\))
+* [`PipeSmall` (Consumable)](PipeSmall \(Consumable\))
+* [`RoadGate` (Door)](RoadGate \(Door\))
+
 ##See Also
 
-* 
+* [`Concrete` (Consumable)](Concrete \(Consumable\))
+* [`Properties`](Properties) [`CanPlaceOnRoad`](CanPlaceOnRoad)
