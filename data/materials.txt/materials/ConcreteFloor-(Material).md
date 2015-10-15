@@ -2,7 +2,7 @@
 
 [![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/ConcreteFloor.png)
 
-The `ConcreteFloor` material is an indoor floor covering with slightly faster than normal movement speed. 
+The `ConcreteFloor` material is an indoor floor covering with faster than normal movement speed. 
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
@@ -27,8 +27,6 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 ##Notes
 
 The default floor covering for all completed building foundations.
-
-Interestingly, despite being an indoor-only material, `ConcreteFloor` is automatically placed around any `PerimeterWall` that is built outdoors except for a few places where there are flower decals.
 
 ##See Also
 
