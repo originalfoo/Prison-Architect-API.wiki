@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Dirt.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Dirt](./ui/menus/materials/Dirt.png)
 
 The `Dirt` material is an outdoor terrain with slow movement speed. 
 
