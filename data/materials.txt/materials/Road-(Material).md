@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Materials](./ui/menus/materials/Road.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Road](./ui/menus/materials/Road.png)
 
 The `Road` material is an outdoor floor covering with normal movement speed. 
 
