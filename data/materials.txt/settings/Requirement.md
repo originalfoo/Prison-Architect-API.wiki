@@ -1,10 +1,10 @@
 ##Overview
 
-The `Requirement` setting applies mandatory requirement to [Rooms](Rooms) - the room will not become active until the specified requirements have been met.
+The `Requirement` setting applies one or more mandatory requirements to [Rooms](Rooms) - the room will not become active until the specified requirements have been met.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a `BEGIN Room ...` definition block. It can be used multiple times per definition block, once for each requirement.
+The setting is used in `materials.txt` and must be within a `BEGIN Room ...` definition block. It can be used multiple times per definition block, once for each `<requirement>`.
 
 
 ```
