@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/RoadMarkings.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![RoadMarkingsRight](./ui/menus/materials/RoadMarkings.png)
 
 The `RoadMarkingsRight` material is a road texture used to depict the thin line along the right edge of a road. 
 
