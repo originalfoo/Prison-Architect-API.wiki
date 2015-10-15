@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Stone.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Stone](./ui/menus/materials/Stone.png)
 
 The `Stone` material is an outdoor surface with normal movement speed. 
 
