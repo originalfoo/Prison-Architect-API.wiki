@@ -1,6 +1,6 @@
 ##Overview
 
-[![Materials](./ui/toolbar/Materials.png)](Materials)
+[![Materials](./ui/toolbar/Materials.png)](Materials) ![Bulldozer](./ui/menus/Bulldozer.png)
 
 The `DemolishWalls` material is a command on the "Materials" menu that lets the player select walls which will then be demolished.
 
