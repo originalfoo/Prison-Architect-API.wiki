@@ -2,7 +2,7 @@
 
 [![Materials](./ui/toolbar/Materials.png)](Materials) ![Foundations](./ui/menus/materials/Gravel.png)
 
-The `Gravel` material is an outdoor terrain with slow movement speed. 
+The `Gravel` material is an outdoor surface with slow movement speed. 
 
 ##[`data/`](data)[`materials.txt`](materials.txt)
 
