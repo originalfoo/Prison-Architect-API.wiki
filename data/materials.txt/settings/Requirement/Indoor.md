@@ -1,26 +1,30 @@
 ##Overview
 
-The `` setting
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms)
+
+The `Indoor` requirement prevents a [Room](Rooms) from being placed outdoors.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The setting is used in `materials.txt` and must be within a `BEGIN Room ...` definition block. It can be used only once per definition block.
 
 
 ```
-    ...
+    BEGIN Requirement Type Indoor END
 ```
-
-Where:
-
-* 
 
 ##Example
 
+See Syntax above.
+
 ##Notes
+
+The user will not be able to place the room outdoors.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
+Room requirements are not currently exposed by the scripting API :(
+
 ##See Also
 
-* 
+* [`Requirement`](Requirement) [`Outdoor`](Outdoor)
