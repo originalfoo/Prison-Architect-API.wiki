@@ -1,23 +1,26 @@
 ##Overview
 
-There isn't a function or method to find the closest object, however you can use the `range` values returned by `.GetNearbyObjects` to work it out.
+There isn't a function or method to find the closest object, however you can use the `range` values returned by [`.GetNearbyObjects`](obj.GetNearbyObjects) to work it out.
 
 ##Example
 
 Let's create a `GetNearest( type, range )` function to do the leg work...
 
 ```lua
-local find = this.GetNearbyObjects -- shortcut
+-- shortcuts
+local find = this.GetNearbyObjects
 
-local function GetNearest( type, range ) -- will return nearest object, or nil
+-- return nearest object, or nil
+local function GetNearest( type, range )
 
-  local nearest = { range: math.huge } - remember current nearest
+  local nearest = { range: math.huge } - current nearest
 
   local results = find( type, range ) - do the search
 
+  -- now find the nearest result
   for object, range in next, results do
 
-    if range > nearest.range then
+    if range < nearest.range then -- this one is nearer
        nearest.range = range
        nearest.object = object
     end
@@ -28,7 +31,7 @@ local function GetNearest( type, range ) -- will return nearest object, or nil
 end
 ```
 
-And here's how to use it (in this example, find the nearest `Prisoner` entity within a 20 tile radius and kill them):
+And here's how to use it (in this example, find the nearest `Prisoner` entity within a 20 tile radius and kill them; if we don't find one, make a new one and kill that instead):
 
 ```lua
 local prisoner, range = GetNearest( 'Prisoner', 20 )
