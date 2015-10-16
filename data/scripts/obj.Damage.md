@@ -31,7 +31,7 @@ end
 
 Damage is primarily caused by `Prisoner` entities during attacks, fights and riots. Another major (and sometimes devastating) cause of `.Damage` is the [`Fire` special effect](Fire \(Special Effect\)).
 
-**For entities:**
+###[Entities](Entities)
 
 * Dead: >= 1
 * Unconscious: >= 0.7
@@ -45,7 +45,13 @@ When defending, [`.BodyArmour`](obj.BodyArmour) will reduce the amount of damage
 
 If an entity becomes unconscious or dead, they will drop any [`.Equipment`](obj.Equipment) they have, which can then be picked up by nearby `Prisoner` entities (or `Workman` entities when clearing up the aftermath).
 
-**For all other types of object:**
+###[Materials](Materials)
+
+Materials can only be damaged by the `Fire` special effect, and after prolonged exposure will be replaced by [`BurntWall` material](BurntWall \(Material\)) or [`BurntFloor`](BurntFloor \(Material\)) as applicable.
+
+It is not currently possible to get the `.Damage` of materials.
+
+###All other [Objects](Objects)
 
 * Destroyed: >= 1 (object remains on map and must be dumped)
 * Broken: >= 0.7 (object should stop working)
