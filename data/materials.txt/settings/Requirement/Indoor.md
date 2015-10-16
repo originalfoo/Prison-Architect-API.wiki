@@ -21,7 +21,9 @@ See Syntax above.
 
 ##Notes
 
-The user will not be able to place the room outdoors.
+If this setting is added, the room can only be placed indoors.
+
+If neither the `Indoor` or `Outdoor` requirements are added, the room can be placed anywhere.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
