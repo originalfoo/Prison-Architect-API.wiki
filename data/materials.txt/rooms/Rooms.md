@@ -2,42 +2,45 @@
 
 ![Rooms](./ui/toolbar/Rooms.png)
 
+Rooms are used to designate areas of your prison for a specific purpose.
+
 ##Modding
 
 The following modding options are available...
 
-###[`data/`](data)[`ui.png`](ui.png)
+###Menu Icons
 
-Room icons are found in the [`ui.png`](ui.png) file.
+It is currently not possible to use a `sprites.png` file for room icons.
 
-###[`data/`](data)[`interface.spritebank`](interface.spritebank)
+To add or update room icons, use [`data/`](data)[`ui.png`](ui.png)
 
-Named [`Sprite`] definitions are found in the [`interface.spritebank`](interface.spritebank); they are generally named `Room<roomId>` where `<roomId>` is the [`Name`](Name) of the room as defined in `materials.txt`.
+If adding icons:
 
-It is currently not possible to use a `sprites.png` file for room icons :(
+1. Put [`Sprite`](Sprite) `Room<roomId>` in the room definition (see next section)
+  * `<roomId>` is the [`Name`] of your room specified in its definition
+2. Define a sprite called `Room<roomId>` in [`data/`](data)[`interface.spritebank`](interface.spritebank)
 
-###[`data/`](data)[`materials.txt`](materials.txt)
+###`Room` Definitions
 
-All rooms in your prison are defined in `BEGIN Room...` definition blocks within `materials.txt`.
+Add or replace rooms using `BEGIN Room...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
 
-A list of applicable settings (and common values, where applicable) is shown below in alphabetical order. **Bold settings are mandatory**, all other settings are optional.
+A list of known settings (and common values, where applicable) is shown below. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
 
 **`BEGIN Room`**
 
 * **[`Name`](Name) `<roomId>`**
+* todo
 
 **`END`**
 
-###[`data/`](data)[`scripts/`](scripts)
+###Scripting
 
-The object scripting API currently does not allow scripting of rooms. :(
+You can get room-related information from [Objects](Objects) (and sub-categories of object) via [`data/`](data)[`scripts/`](scripts). For more information, see the detailed room pages listed in the sidebar.
 
-However, objects that interact with rooms can be scripted. More information is provided in the detailed room overviews listed in the sidebar.
+todo: grants script
 
-##Notes
-
-...
+todo: campaign script
 
 ##See Also
 
-* [`` (Room)]( \(Room\))
+todo
