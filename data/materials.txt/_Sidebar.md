@@ -17,7 +17,7 @@
 * [`BlockVisibility`](BlockVisibility) `true|fals`
 * [`Capturable`](Capturable) `true|false`
 * [`ConstructionTime`](ConstructionTime) `<time>`
-* [`Contraband ... *`](Contraband) `<equipId>`
+* [`Contraband ... *`](Contraband) `<eqipId>`
 * [`Entity`](Entity) [`<entityId>`](Entities)
 * [`Equipment`](Equipment) `<equipmentId>`
 * [`Group`](Group) [`<groupId>`](group)
@@ -54,7 +54,7 @@
   * [`Marker ... *`](Marker)
 * [`Sprite0..N ... *`](SpriteN)
   * `x <x> y <y>`
-* [`SpriteOverlayScale`](SpriteOverlayScale) `<number>`
+* [`SpriteOverlayScale`](SpriteOverlayScale) `<num>`
 * [`SpriteScale`](SpriteScale) `<number>`
 * [`SpriteType`](SpriteType) `<mode>`
 * [`SpriteVariants`](SpriteVariants) `<number>`
