@@ -27,3 +27,9 @@ There are several types of definition block that can be used in `materials.txt`,
 * [`BEGIN Room ...`](Rooms)
 
 Each definition has a [`Name`](Name) setting. If your definition has the same `Name` as something in the base game's `materials.txt`, your definition will overwrite the original. This allows you to change the things defined in the game from within your mod.
+
+###Settings
+
+Within each definition block you'll add one or more settings. The `Name` setting mentioned above is mandatory and must always be included, but most of the others are optional.
+
+A full list of all known settings is listed in the sidebar. Which ones you can or should use depends on the type of definition block you're using (see the links in section above for more information).
