@@ -19,7 +19,7 @@ Where `<objectId>` specifies an [Object](Objects) that the room requires.
 
 ##Example
 
-Taken from the Library room:
+Taken from the [`Library` room](Library \(Room\)):
 
 ```
     BEGIN Requirement Type Object Id LibraryBookshelf END
@@ -38,4 +38,5 @@ Room requirements are not currently exposed by the scripting API :(
 
 ##See Also
 
-* [`Requirement`](Requirement) [`AdjacentObject`](AdjacentObject)
+* [`Requirement`](Requirement) [`AdjacentObject *`](AdjacentObject)
+* [`LikelyObject ... *`]
