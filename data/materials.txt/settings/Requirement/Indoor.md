@@ -1,4 +1,4 @@
-> Were you looking for [Materials](Materials) setting [IndoorOutdoor](IndoorOutdoor)?
+> Were you looking for [_Materials_](Materials) setting [`IndoorOutdoor`](IndoorOutdoor)?
 
 ##Overview
 
