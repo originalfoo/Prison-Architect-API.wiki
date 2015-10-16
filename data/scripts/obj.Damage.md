@@ -29,7 +29,7 @@ end
 
 ##Notes
 
-During attacks, the weapon (equipment) and traits will determine the amount of damage inflicted. When defending, `obj.BodyArmour` will reduce the amount of damage taken and `Toughness` will increase the amount of damage that can be sustained.
+Damage is primarily caused by `Prisoner` entities during attacks, fights and riots. Another major (and sometimes devastating) cause of `.Damage` is the [`Fire` special effect](Fire \(Special Effect\)).
 
 **For entities:**
 
@@ -39,7 +39,11 @@ During attacks, the weapon (equipment) and traits will determine the amount of d
 * Injured: > 0
 * Healthy: <= 0
 
-If an entity is carrying something, they will drop it should they become unconscious or die. It can then be picked up by other nearby prisoners (or workers when clearing up the aftermath).
+During attacks, the [weapon](Weapon) and traits will determine the amount of damage inflicted.
+
+When defending, [`.BodyArmour`](obj.BodyArmour) will reduce the amount of damage taken. The [`Toughness` setting](Toughness) defines the amount of damage that can be sustained.
+
+If an entity becomes unconscious or dead, they will drop any [`.Equipment`](obj.Equipment) they have, which can then be picked up by nearby `Prisoner` entities (or `Workman` entities when clearing up the aftermath).
 
 **For all other types of object:**
 
