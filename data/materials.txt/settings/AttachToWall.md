@@ -2,6 +2,8 @@
 
 ##Overview
 
+[![Objects](./ui/toolbar/Objects.png)](Objects) [![Utilities](./ui/toolbar/Utilities.png)](Utilities)
+
 The `AttachToWall` setting is only applicable for Objects (and their derivatives) and defines whether the object, when placed, should be moved closer to adjacent walls or not.
 
 ##Syntax
