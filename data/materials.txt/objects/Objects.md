@@ -74,8 +74,8 @@ A list of known settings is shown below. Which ones you can or should use depend
 * [`RenderPostOffset`](RenderPostOffset) `<number>`
 * [`RenderPreOffset`](RenderPreOffset) `<number>`
 * [`Research`](Research) [`<researchId>`](Name \(research.txt\))
-* [`Sprite`](Sprite) `<spriteId>`
-* [`Sprite ... *`](Sprite \(sprites.png\))
+* [`Sprite`](Sprite) `<spriteId>` - using [`objects.png`](objects.png)
+* [`Sprite ... *`](Sprite \(sprites.png\)) - using [`sprites.png`](sprites.png)
   * `x <offset> y <offset>`
   * `w <offset> h <offset>`
   * [`RotateType`](RotateType) `<mode>`
