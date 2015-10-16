@@ -24,7 +24,7 @@ If you one of your definitions has the same [`Name`](Name) as something in the g
 
 ###Definition Blocks
 
-There are several types of definition block in this file as listed below. In addition, various [`Properties`](Properties) within them will create sub-types that have specific features (for example, an `Object` definition can be turned in to an `Entity` by adding the `Properties` `Entity` setting to it).
+There are several types of definition block that can be used in `materials.txt`:
 
 * [`BEGIN Callout ...`](Callouts)
 * [`BEGIN Equipment ...`](Equipments)
