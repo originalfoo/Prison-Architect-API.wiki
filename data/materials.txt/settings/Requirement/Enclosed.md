@@ -17,10 +17,12 @@ See Syntax above.
 
 ##Notes
 
-The [`Secure`]
+A red warning indicator will appear over any un-enclosed rooms that have this requirement.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
+Room requirements are not currently exposed by the scripting API :(
+
 ##See Also
 
-* 
+* [`Requirement`](Requirement) [`Secure`](Secure)
