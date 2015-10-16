@@ -40,11 +40,11 @@ Fire is created in the following ways:
 
 This is the same fire as used in base game, so it works exactly the same way:
 
-* the fire will spread (affected by [`MadeOf`](MadeOf) setting of surrounding objects)
-  * `Fire` causes [`.Damage`](obj.Damage) to nearby [Objects](Objects) (rate influenced by `MadeOf`?), [Equipment](Equipment) and [Materials](Materials)
-* people will avoid the fire, workers won't be able to do jobs near it ('_too dangerous_')
-* walls and floors will become [`BurntWall`](BurntWall \(Material\)) and [`BurntFloor`](BurntFloor \(Material\)) after prolonged exposure to fire
-* the fire will eventually burn itself out, creating [`SmokeGenerator`](SmokeGenerator \(Special Effect\)) objects as it does so
+* `Fire` will spread (affected by [`MadeOf`](MadeOf) setting of surrounding objects)
+  * `Fire` causes [`.Damage`](obj.Damage) to nearby [Objects](Objects) (rate influenced by `MadeOf`?), [Entities](Entities), [Equipment](Equipment) and [Materials](Materials)
+* [Entities](Entities) will avoid the fire, workers won't be able to do jobs near it ('_too dangerous_')
+* [Walls and floors](Materials) will become [`BurntWall`](BurntWall \(Material\)) and [`BurntFloor`](BurntFloor \(Material\)) after prolonged exposure to fire
+* If not extinguished, `Fire` will eventually burn itself out and spawn [`SmokeGenerator`](SmokeGenerator \(Special Effect\)) objects
 * the fire can be extinguished with water from `Hose`, `Sprinkler`, etc.
 
 ##See Also
