@@ -1,8 +1,8 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![](./ui/menus/rooms/.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Workshop](./ui/menus/rooms/Workshop.png)
 
-The `` room ... 
+The `Workshop` room ... 
 
 ##Modding
 
@@ -14,7 +14,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 `BEGIN Room`
 
-* [`Name`](Name) ``
+* [`Name`](Name) `Workshop`
 
 `END`
 
