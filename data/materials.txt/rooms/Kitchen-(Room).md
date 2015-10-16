@@ -1,8 +1,8 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![](./ui/menus/rooms/.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Kitchen](./ui/menus/rooms/Kitchen.png)
 
-The `` room ... 
+The `Kitchen` room ... 
 
 ##Modding
 
