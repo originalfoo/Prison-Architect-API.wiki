@@ -18,10 +18,10 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 * [`Research`]() `Health`
 * `BEGIN` [`Requirement`]() `Type` [`Indoor`]() `END`
 * `BEGIN` [`Requirement`]() `Type` [`Object`]() `Id` [`MedicalBed`]() `END`
-* `BEGIN` [`Contraband`]() `Id [`Needle`]() `END`
-* `BEGIN` [`Contraband`]() `Id [`Poison`]() `END`
-* `BEGIN` [`Contraband`]() `Id [`Medicine`]() `END`
-* `BEGIN` [`Contraband`]() `Id [`Scissors`]() `END`
+* `BEGIN` [`Contraband`]() `Id` [`Needle`]() `END`
+* `BEGIN` [`Contraband`]() `Id` [`Poison`]() `END`
+* `BEGIN` [`Contraband`]() `Id` [`Medicine`]() `END`
+* `BEGIN` [`Contraband`]() `Id` [`Scissors`]() `END`
 
 `END`
 
