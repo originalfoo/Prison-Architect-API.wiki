@@ -1,14 +1,59 @@
+> Were you looking for...?
+> * ...things on the "Objects" menu? _See [Statics](Statics) and [Doors](Doors)._
+> * ...things on the "Utilities" menu? _See [Utilities](Utilities) and [Wireables](Wireables)._
+> * ...things on the "Staff" menu? _See [Entities](Entities)._
+> * ...room requirements? _See [`Object`](Object), [`AdjacentObject`](AdjacentObject) and [`LikelyObject`](LikelyObject)._
+> * ...scripting global `Object`? _See [Object (Global)](Object \(Global\))._
+>
+> _Confusing, huh? Just you wait..._
+
 ## Overview
 
-Objects form the vast majority of definitions in `materials.txt` so we've further broken them down in to categories which can be seen in the sidebar. Each category has some distinct patterns in terms of settings used, etc.
+[![Objects](./ui/toolbar/Objects.png)](Statics)
+
+From an _end-user perspective_, Objects are things that appear on the "Objects" menu. However, from a _modding perspective_ Objects define a vast range of additional things that appear on the map.
+
+To try and avoid confusion, the wiki splits Objects in to several categories as shown in the sidebar (along with the [`Properties`](Properties) used to put stuff in that category, where applicable).
 
 ##Modding
 
-The following modding options are available...
+Objects are highly moddable...
 
-###[`data/`](data)[`materials.txt`](materials.txt)
+###Menus
 
-The following list includes all known settings applicable to Objects. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
+Objects appear in different menus (or no menus) depending on the settings used in their definition blocks within `materials.txt`. For detailed information, choose your menu from the list below:
+
+* [Staff menu](Entities)
+* [Objects menu](Statics)
+* [Utilities menu](Utilities)
+
+Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
+
+###Menu Icons
+
+Regardless of which of the three menus an object appears in, its menu icon can be defined in one of the following two ways:
+
+* [`ToolbarSprite`](ToolbarSprite)
+* Or the first defined object sprite...
+
+###Sprites
+
+The `Sprite` of an object defines what it looks like on the map. There are two approaches to defining sprites (keep reading before choosing one):
+
+* [`Sprite` (using objects.png)](Sprite)
+* [`Sprite` (using sprites.png)](Sprite)
+
+If you're using a sprite that's already part of the base game, use the first approach (objects.png). All you'll need to do is refer to the existing sprite by its name.
+
+If you want to use a custom sprite, use the second approach (sprites.png). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
+
+You can define multiple sprites for an object, and use either the [`SpriteVariants` setting](SpriteVariants) to choose one at random, or [`.SubType` scripting](obj.SubType) to have precise control over which sprite is used.
+
+###`Object` Definitions
+
+Add or replace objects (regardless of category) using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
+
+A list of known settings is shown below. Which ones you can or should use depends on the category (see links in sidebar for more detailed information). Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, everything else is optional.
 
 **`BEGIN Object`**
 
@@ -51,11 +96,13 @@ The following list includes all known settings applicable to Objects. Bullet poi
 
 **`END`**
 
-Note that some of the settings above apply only to specific category of object - for more specific lists see the categories in the sidebar.
+###Scripting
 
-###[`data/`](data)[`scripts/`](scripts)
+All objects, regardless of category, can be scripted. To learn more, see [`data/`](data)[`scripts/`](scripts).
 
-All objects can be scripted. To learn more, see [`scripts/`](scripts).
+todo: grants.lua
+
+todo: campaign scripting
 
 ##Notes
 
