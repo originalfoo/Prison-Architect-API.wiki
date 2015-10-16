@@ -1,6 +1,6 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) [![Entiteis](./ui/toolbar/Staff.png)](Entities) [![Objects](./ui/toolbar/Objects.png)](Objects)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) [![Entiteis](./ui/toolbar/Staff.png)](Entities) [![Objects](./ui/toolbar/Objects.png)](Objects) [![Ultilities](./ui/toolbar/Utilities.png)](Utilities)
 
 The `Research` setting defines which research is required to enable whatever is being defined.
 
