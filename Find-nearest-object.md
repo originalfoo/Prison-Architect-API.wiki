@@ -13,7 +13,7 @@ local find = this.GetNearbyObjects
 -- return nearest object, or nil
 local function GetNearest( type, range )
 
-  local nearest = { range: math.huge } -- current nearest
+  local nearest = { range = math.huge } -- current nearest
 
   local results = find( type, range ) -- do the search
 
@@ -40,7 +40,7 @@ if prisoner then -- we found nearest prisoner
   prisoner.Damage = 100 -- kill prisoner
 
 else -- we didn't find any prisoners...
-  -- ...so let's spawn one and kill that instead :P
+  -- ...so let's spawn a new one and kill that instead :P
   prisoner = Object.Spawn( 'Prisoner', this.Pos.x, this.Pos.y )
   prisoner.Damage = 100
 
