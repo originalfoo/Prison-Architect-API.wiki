@@ -10,7 +10,7 @@ The following modding options are available...
 
 ###[`data/`](data)[`materials.txt`](materials.txt)
 
-To add your own things, you'll need to create a `materials.txt` file in your mod.
+If you want to add or update things that appear on the map, you'll need to create a `materials.txt` file within your mod.
 
 For example, if your mod is in a folder called `MyFirstMod`, then `materials.txt` would be located here:
 
