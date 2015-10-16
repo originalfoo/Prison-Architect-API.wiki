@@ -1,6 +1,6 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Intake](./ui/menus/rooms/Reception.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Intake](./ui/menus/rooms/Intake.png)
 
 The `Intake` room ... 
 
@@ -14,7 +14,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 `BEGIN Room`
 
-* [`Name`](Name) ``
+* [`Name`](Name) `Intake`
 
 `END`
 
