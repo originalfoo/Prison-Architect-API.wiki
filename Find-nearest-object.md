@@ -13,9 +13,9 @@ local find = this.GetNearbyObjects
 -- return nearest object, or nil
 local function GetNearest( type, range )
 
-  local nearest = { range: math.huge } - current nearest
+  local nearest = { range: math.huge } -- current nearest
 
-  local results = find( type, range ) - do the search
+  local results = find( type, range ) -- do the search
 
   -- now find the nearest result
   for object, range in next, results do
