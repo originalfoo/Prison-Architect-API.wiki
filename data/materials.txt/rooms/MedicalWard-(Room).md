@@ -15,13 +15,13 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 `BEGIN Room`
 
 * [`Name`](Name) `MedicalWard`
-* [`Research`]() `Health`
-* `BEGIN` [`Requirement`]() `Type` [`Indoor`]() `END`
-* `BEGIN` [`Requirement`]() `Type` [`Object`]() `Id` [`MedicalBed`]() `END`
-* `BEGIN` [`Contraband`]() `Id` [`Needle`]() `END`
-* `BEGIN` [`Contraband`]() `Id` [`Poison`]() `END`
-* `BEGIN` [`Contraband`]() `Id` [`Medicine`]() `END`
-* `BEGIN` [`Contraband`]() `Id` [`Scissors`]() `END`
+* [`Research`](Research) `Health`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Indoor`](Indoor) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`MedicalBed`](MedicalBed \(Object\)) `END`
+* `BEGIN` [`Contraband`](Contraband) `Id` [`Needle`](Needle \(Equipment\)) `END`
+* `BEGIN` [`Contraband`](Contraband) `Id` [`Poison`](Poison \(Equipment\)) `END`
+* `BEGIN` [`Contraband`](Contraband) `Id` [`Medicine`](Medicine \(Equipment\)) `END`
+* `BEGIN` [`Contraband`](Contraband) `Id` [`Scissors`](Scissors \(Equipment\)) `END`
 
 `END`
 
