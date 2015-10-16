@@ -51,9 +51,9 @@ Values:
 
 ##Example 1
 
-```lua
--- when fake guard placed, spawn real one, order nearby guards to location
+Place a fake guard, then order all nearby guards to its position, then replace fake guard with real guard (derived from original example by Dubpub).
 
+```lua
 function Create()
 
   -- get our position
@@ -74,25 +74,27 @@ function Create()
 end
 ```
 
-[Watch a video of the results](https://www.youtube.com/watch?v=GaYJ7t3Kduw). Thanks to DubPub for the example (edited for this guide) and video!
+[Watch a video of the results](https://www.youtube.com/watch?v=GaYJ7t3Kduw) (thanks DubPub!)
 
 ##Example 2
 
+Function that orders an entity to specific location, showing their route if possible.
+
 ```lua
--- let's enhance this.NavigateTo()
-
-local nt = this.NavigateTo
-
 -- lookup table defining which entity types it works on
 local canShowRoute = { Guard = true, ArmedGuard = true }
 
-function this.NavigateTo( x, y, showRoute )
-  if showRoute and canShowRoute[ this.Type ] then
-    this.PlayerOrderPos.x, this.PlayerOrderPos.y = x, y
-    return this.Dest.x == x and this.Dest.y == y -- true if success
+function PathTo( entity, x, y )
+
+  if canShowRoute[ entity.Type ] then
+    entity.PlayerOrderPos.x, entity.PlayerOrderPos.y = x, y
+    return entity.Dest.x == x and entity.Dest.y == y -- true if success
+
   else
-    return nt( x, y )
+    return entity.NavigateTo( x, y )
+
   end
+
 end
 ```
 
