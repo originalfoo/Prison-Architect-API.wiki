@@ -6,33 +6,49 @@
 * [`data/`](data) [`materials.txt`](materials.txt)
   * **[Rooms](Rooms)**
 
-**Prisoners:**
+**Prisoner Intake:**
 
 * [`Intake`](Intake \(Room\)) (Reception)
-* [`HoldingCell`](HoldingCell \(Room\)) 
-* [`Shower`](Shower \(Room\)) 
+* [`HoldingCell`](HoldingCell \(Room\))
+* [`Shower`](Shower \(Room\))
+
+**Prisoner Cells:**
 
 * [`Cell`](Cell \(Room\))
-* [`SuperiorCell`](SuperiorCell \(Room\)) 
-* [`Solitary`](Solitary \(Room\)) 
+* [`SuperiorCell`](SuperiorCell \(Room\))
+* [`Solitary`](Solitary \(Room\))
 
-* [`Visitation`](Visitation \(Room\))
+**Prisoner Exists:**
 
 * [`ParoleRoom`](ParoleRoom \(Room\))
 * [`Execution`](Execution \(Room\))
+* See also: `Morgue`
+
+**Healthcare:**
+
+* [`MedicalWard`](MedicalWard \(Room\)) (Infirmary)
+* [`Morgue`](Morgue \(Room\))
 
 **Food:**
 
 * [`Canteen`](Canteen \(Room\))
 * [`Kitchen`](Kitchen \(Room\))
 
-**meh:**
+**Cleaning:**
 
-* [`CommonRoom`](CommonRoom \(Room\))
-* [`Yard`](Yard \(Room\))
-* [`Library`](Library \(Room\))
+* [`CleaningCupboard`](CleaningCupboard \(Room\))
+* [`Laundry`](Laundry \(Room\))
+
+**Services:**
+
 * [`Chapel`](Chapel \(Room\))
+* [`Classroom`](Classroom \(Room\))
+* [`CommonRoom`](CommonRoom \(Room\))
+* [`Library`](Library \(Room\))
+* [`MailRoom`](MailRoom \(Room\))
 * [`Shop`](Shop \(Room\))
+* [`Visitation`](Visitation \(Room\))
+* [`Yard`](Yard \(Room\))
 
 **Resources:**
 
@@ -40,19 +56,6 @@
 * [`Exports`](Exports \(Room\))
 * [`Deliveries`](Deliveries \(Room\))
 * [`Garbage`](Garbage \(Room\))
-
-**Healthcare:**
-
-* [`MedicalWard`](MedicalWard \(Room\)) (Infirmary)
-* [`Morgue`](Morgue \(Room\))
-
-**Services:**
-
-* [`Classroom`](Classroom \(Room\))
-* [`MailRoom`](MailRoom \(Room\))
-
-* [`CleaningCupboard`](CleaningCupboard \(Room\))
-* [`Laundry`](Laundry \(Room\))
 
 **Workshop:**
 
