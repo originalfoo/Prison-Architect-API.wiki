@@ -51,7 +51,7 @@ You can define multiple sprites for an object, and use either the [`SpriteVarian
 
 Add or replace objects (regardless of category) using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
 
-A list of known settings is shown below. Which ones you can or should use depends on the category (see links in sidebar for more detailed information). Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, everything else is optional.
+A list of known settings is shown below. Which ones you can or should use depends on the category (see links in sidebar for more detailed information). Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, the others are optional.
 
 **`BEGIN Object`**
 
