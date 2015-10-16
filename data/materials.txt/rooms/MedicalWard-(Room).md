@@ -1,6 +1,6 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![MedicalWard](./ui/menus/rooms/Infirmary.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![MedicalWard](./ui/menus/rooms/MedicalWard.png)
 
 The `MedicalWard` room ... 
 
