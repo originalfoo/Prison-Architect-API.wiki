@@ -17,7 +17,7 @@ To add or update room icons, use [`data/`](data)[`ui.png`](ui.png)
 If adding icons:
 
 1. Put [`Sprite`](Sprite) `Room<roomId>` in the room definition (see next section)
-  * `<roomId>` is the [`Name`] of your room specified in its definition
+  * `<roomId>` is the [`Name`](Name) of your room specified in its definition
 2. Define a sprite called `Room<roomId>` in [`data/`](data)[`interface.spritebank`](interface.spritebank)
 
 ###`Room` Definitions
