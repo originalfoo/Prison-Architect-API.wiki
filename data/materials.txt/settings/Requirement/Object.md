@@ -39,4 +39,4 @@ Room requirements are not currently exposed by the scripting API :(
 ##See Also
 
 * [`Requirement`](Requirement) [`AdjacentObject *`](AdjacentObject)
-* [`LikelyObject ... *`]
+* [`LikelyObject ... *`](LikelyObject)
