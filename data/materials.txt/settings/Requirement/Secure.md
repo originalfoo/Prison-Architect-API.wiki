@@ -19,7 +19,7 @@ See Syntax above.
 
 ##Notes
 
-An escape route is defined as "_a path from the room to the edge of the map that does not have to go through at least one door_".
+An escape route is defined as "_a path from the room to the edge of the map that does not have to go through at least one lockable door_".
 
 In the base game, the [`Yard` room](Yard \(Room\)) is the only one that has the `Secure` requirement (the [`Enclosed`](Enclosed) requirement is much more widely used).
 
