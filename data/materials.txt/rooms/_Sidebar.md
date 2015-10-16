@@ -9,12 +9,12 @@
 **Prisoners:**
 
 * [`Intake`](Intake \(Room\)) (Reception)
-* [`HoldingCell`](HoldingCell \(Room\))
-* [`Shower`](Shower \(Room\))
+* [`HoldingCell`](HoldingCell \(Room\)) 
+* [`Shower`](Shower \(Room\)) 
 
 * [`Cell`](Cell \(Room\))
-* [`SuperiorCell`](SuperiorCell \(Room\))
-* [`Solitary`](Solitary \(Room\))
+* [`SuperiorCell`](SuperiorCell \(Room\)) 
+* [`Solitary`](Solitary \(Room\)) 
 
 * [`Visitation`](Visitation \(Room\))
 
