@@ -35,8 +35,8 @@ Fire is created in the following ways:
 
 * [`Object.Spawn()`](Object.Spawn\(\)) via [`/scripts`](scripts) (see example code above)
 * `Prisoner` setting fire to stuff with a `Lighter`
-* Events - `PowerStation` can explode
 * Water reaching an [`ExplodeWhenWet`](ExplodeWhenWet) object
+* Events: `PowerStation` can explode
 
 This is the same fire as used in base game, so it works exactly the same way:
 
@@ -44,8 +44,8 @@ This is the same fire as used in base game, so it works exactly the same way:
   * `Fire` causes [`.Damage`](obj.Damage) to nearby [Objects](Objects) (rate influenced by `MadeOf`?), [Entities](Entities), [Equipment](Equipment) and [Materials](Materials)
 * [Entities](Entities) will avoid the fire, workers won't be able to do jobs near it ('_too dangerous_')
 * [Walls and floors](Materials) will become [`BurntWall`](BurntWall \(Material\)) and [`BurntFloor`](BurntFloor \(Material\)) after prolonged exposure to fire
-* If not extinguished, `Fire` will eventually burn itself out and spawn [`SmokeGenerator`](SmokeGenerator \(Special Effect\)) objects
-* the fire can be extinguished with water from `Hose`, `Sprinkler`, etc.
+* `Fire` can be extinguished with water from `Hose`, `Sprinkler`, etc.
+  * If not extinguished, `Fire` eventually burns itself out and spawns [`SmokeGenerator`](SmokeGenerator \(Special Effect\)) objects
 
 ##See Also
 
