@@ -24,7 +24,7 @@ There are several types of definition block in this file as listed below. In add
   * [Tool](Tool) (`Properties` `Tool`)
   * [Weapon](Weapon) (`Properties` `Weapons`)
 * [`BEGIN Material ...`](Materials)
-* [`BEGIN Object ...`](Objects)
+* [`BEGIN Object ...`](Objects) -- all objects can be [scripted](scripts)
   * [Consumables](Consumables) (`Properties` `Material`)
   * [Cutscene Markers](Cutscene Markers) (`Properties` `CutsceneMarker`)
   * [Doors](Doors) (`Properties` `Door`)
