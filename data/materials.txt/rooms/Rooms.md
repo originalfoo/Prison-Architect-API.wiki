@@ -4,6 +4,8 @@
 
 Rooms are used to designate areas of your prison for a specific purpose.
 
+A list of all rooms in the base game can be found in the sidebar.
+
 ##Modding
 
 The following modding options are available...
