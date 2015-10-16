@@ -10,9 +10,9 @@ The following modding options are available...
 
 ###Menus
 
-Most materials, including any that your mod adds, appear on the "Materials" menu.
+All rooms defined in `materials.txt` are automatically added to the "Rooms" menu.
 
-It's not currently possible to add or remove things from the "Foundations" menu.
+If a room requires [`Research`](Research) to unlock, it will be hidden from the menu until that research is completed.
 
 Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 
