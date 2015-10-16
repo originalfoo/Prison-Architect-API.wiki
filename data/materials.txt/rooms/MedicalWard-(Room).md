@@ -1,8 +1,8 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![](./ui/menus/rooms/.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![MedicalWard](./ui/menus/rooms/Infirmary.png)
 
-The `` room ... 
+The `MedicalWard` room ... 
 
 ##Modding
 
