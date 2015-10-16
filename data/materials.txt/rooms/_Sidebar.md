@@ -18,26 +18,11 @@
 * [`SuperiorCell`](SuperiorCell \(Room\))
 * [`Solitary`](Solitary \(Room\))
 
-**Prisoner Exists:**
+**Prisoner Leaving:**
 
-* [`ParoleRoom`](ParoleRoom \(Room\))
-* [`Execution`](Execution \(Room\))
-* See also: `Morgue`
-
-**Healthcare:**
-
-* [`MedicalWard`](MedicalWard \(Room\)) (Infirmary)
-* [`Morgue`](Morgue \(Room\))
-
-**Food:**
-
-* [`Canteen`](Canteen \(Room\))
-* [`Kitchen`](Kitchen \(Room\))
-
-**Cleaning:**
-
-* [`CleaningCupboard`](CleaningCupboard \(Room\))
-* [`Laundry`](Laundry \(Room\))
+* [`ParoleRoom`](ParoleRoom \(Room\)) - freedom!
+* [`Execution`](Execution \(Room\)) - murder!
+* [`Morgue`](Morgue \(Room\)) - more murder!
 
 **Services:**
 
@@ -49,6 +34,21 @@
 * [`Shop`](Shop \(Room\))
 * [`Visitation`](Visitation \(Room\))
 * [`Yard`](Yard \(Room\))
+
+**Food:**
+
+* [`Canteen`](Canteen \(Room\))
+* [`Kitchen`](Kitchen \(Room\))
+
+**Healthcare:**
+
+* [`MedicalWard`](MedicalWard \(Room\)) (Infirmary)
+* [`Morgue`](Morgue \(Room\))
+
+**Cleaning:**
+
+* [`CleaningCupboard`](CleaningCupboard \(Room\))
+* [`Laundry`](Laundry \(Room\))
 
 **Resources:**
 
