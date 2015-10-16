@@ -2,7 +2,7 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Visitation](./ui/menus/rooms/Visitation.png)
 
-The `` room ... 
+The `Visitation` room ... 
 
 ##Modding
 
@@ -14,7 +14,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 `BEGIN Room`
 
-* [`Name`](Name) ``
+* [`Name`](Name) `Visitation`
 
 `END`
 
