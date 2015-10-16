@@ -1,5 +1,7 @@
 > Were you looking for [_Object script global_](Objects \(Global\)) or [_Objects_](Objects) category?
 
+> [PA Bug 9598](http://bugs.introversion.co.uk/view.php?id=9598) - room tooltip fail
+
 ##Overview
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms)
