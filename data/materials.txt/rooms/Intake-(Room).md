@@ -1,6 +1,6 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Intake](./ui/menus/rooms/Intake.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Intake](./ui/menus/rooms/Reception.png)
 
 The `Intake` room ... 
 
