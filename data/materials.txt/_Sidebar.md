@@ -1,3 +1,6 @@
+^ Open "Pages" to Search  
+***
+
 * [Home](Home)
 * [Creating a Mod](Creating a Mod)
 * [`data/`](data) **[`materials.txt`](materials.txt)**
@@ -23,7 +26,7 @@
 * [`Group`](Group) [`<groupId>`](group)
 * [`Height`](Height) `<tiles>`
 * [`IndoorOutdoor`](IndoorOutdoor) `<mode>`
-* [`LikelyObject ... *`](LikelyObject) `<objectId>`
+* [`LikelyObject ... *`](LikelyObject) `<objId>`
 * [`MadeOf`](MadeOf) `<id>`
 * [`MaxNumber`](MaxNumber) `<number>`
 * [`MaxStackSize`](MaxStackSize) `<number>`
