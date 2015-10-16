@@ -32,7 +32,7 @@ Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 Regardless of which of the three menus an object appears in, its menu icon can be defined in one of the following two ways:
 
 * [`ToolbarSprite`](ToolbarSprite)
-* Or the first defined object sprite...
+* Or the first defined `Sprite`...
 
 ###Sprites
 
@@ -41,11 +41,11 @@ The `Sprite` of an object defines what it looks like on the map. There are two a
 * [`Sprite` (using objects.png)](Sprite)
 * [`Sprite` (using sprites.png)](Sprite)
 
-If you're using a sprite that's already part of the base game, use the first approach (objects.png). All you'll need to do is refer to the existing sprite by its name.
+If you're using a sprite that's _already part of the base game_, use the first approach (objects.png). All you'll need to do is refer to the existing sprite by its name.
 
-If you want to use a custom sprite, use the second approach (sprites.png). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
+If you want to use a _custom sprite_, use the second approach (sprites.png). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
 
-You can define multiple sprites for an object, and use either the [`SpriteVariants` setting](SpriteVariants) to choose one at random, or [`.SubType` scripting](obj.SubType) to have precise control over which sprite is used.
+You can define multiple sprites for an object, and use either the [`SpriteVariants` setting](SpriteVariants) to choose one at random when the object is placed on the map, or use [`.SubType` scripting](obj.SubType) to have precise control over which sprite is used.
 
 ###`Object` Definitions
 
