@@ -29,11 +29,7 @@ end
 
 ##Notes
 
-When attacking, the weapon (equipment) and traits will determine the amount of damage inflicted. When defending, `obj.BodyArmour` will reduce the amount of damage taken and `Toughness` will increase the amount of damage that can be sustained.
-
-If an entity is carrying something, they will drop it should they become unconscious or die. It can then be picked up by other nearby prisoners (or workers when clearing up the aftermath).
-
-Amount of damage caused by Fire (and rate at which fire spreads) is affected by what an object is `MadeOf`. Entities will usually flee from fires, and `Worker` entities in particular will not go anywhere that's "too dangerous" even if you instruct them to ([`obj.PlayerOrderPos`](obj.PlayerOrderPos) might potentially circumvent this behaviour).
+During attacks, the weapon (equipment) and traits will determine the amount of damage inflicted. When defending, `obj.BodyArmour` will reduce the amount of damage taken and `Toughness` will increase the amount of damage that can be sustained.
 
 **For entities:**
 
@@ -42,6 +38,8 @@ Amount of damage caused by Fire (and rate at which fire spreads) is affected by 
 * Severely injured: ?
 * Injured: > 0
 * Healthy: <= 0
+
+If an entity is carrying something, they will drop it should they become unconscious or die. It can then be picked up by other nearby prisoners (or workers when clearing up the aftermath).
 
 **For all other types of object:**
 
