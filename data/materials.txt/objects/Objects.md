@@ -96,7 +96,7 @@ A list of known settings is shown below. Which ones you can or should use depend
 
 ###Scripting
 
-All objects, regardless of category, can be scripted. To learn more, see [`data/`](data)[`scripts/`](scripts).
+All objects, regardless of category, can be scripted using [`data/`](data)[`scripts/`](scripts)
 
 todo: grants.lua
 
