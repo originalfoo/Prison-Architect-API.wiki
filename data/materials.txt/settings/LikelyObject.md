@@ -8,7 +8,6 @@ The `LikelyObject` setting block is used to indicate which optional [Objects](Ob
 
 The setting is used in `materials.txt` and must be within a definition block. It can be used multiple times per definition block, once for each `<objectId>`.
 
-
 ```
     BEGIN LikelyObject Id <objectId> END
 ```
@@ -33,9 +32,11 @@ Taken from the [`Cell` room](Cell \(Room\)):
 
 ##Notes
 
-This setting causes hidden objects to reappear in the "Objects" menu when the room is near the middle of the map window. The object will also have a white border around its icon to make it easier to find.
+This setting causes hidden objects to reappear in the "Objects" menu when the room is near the middle of the map window.
 
-> Objects can be hidden from the menu by giving them the [`Properties`](Properties) [`RoomSpecific`](RoomSpecific) setting.
+The object will also have a white border around its icon in the "Objects" menu making it easier to find, regardless of whether it was previously hidden or not.
+
+Objects can be hidden from the menu by giving them the [`Properties`](Properties) [`RoomSpecific`](RoomSpecific) setting.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
