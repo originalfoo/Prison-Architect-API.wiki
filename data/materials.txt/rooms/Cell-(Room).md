@@ -1,6 +1,6 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![](./ui/menus/rooms/.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Cell](./ui/menus/rooms/Cell.png)
 
 The `` room ... 
 
