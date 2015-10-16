@@ -2,7 +2,7 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms) [![Entiteis](./ui/toolbar/Staff.png)](Entities) [![Objects](./ui/toolbar/Objects.png)](Objects) [![Ultilities](./ui/toolbar/Utilities.png)](Utilities)
 
-The `Research` setting defines which research is required to enable whatever is being defined.
+The `Research` setting defines which research is required to unlock the item being defined.
 
 ##Syntax
 
@@ -24,10 +24,11 @@ Where `<researchId>` is the [`Name`](Name \(research.txt\)) of a research task d
 
 The player must complete the specified research in order to unlock whatever it is that's being defined.
 
-Research is performed by `Properties Administrator` [Entities](Entities) in their [`Office` (Room)](Office \(Room\)).
+For more details on research, see [`research.txt`](research.txt)
 
 ##See Also
 
 * [`Properties`](Properties) [`Administrator`](Administrator)
 * [`research.txt`](research.txt): [`Name`](Name \(research.txt\))
+* [`Office` (Room)](Office \(Room\))
 * [Entities](Entities)
