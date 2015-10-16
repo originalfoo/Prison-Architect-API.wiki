@@ -10,7 +10,7 @@ The following modding options are available...
 
 ###Menu Icons
 
-It is currently not possible to use `sprites.png` for room icons.
+_It is currently not possible to use `sprites.png` for room icons._
 
 To add or update room icons, use [`data/`](data)[`ui.png`](ui.png)
 
