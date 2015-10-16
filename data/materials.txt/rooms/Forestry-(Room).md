@@ -26,8 +26,6 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 ###[`data/`](data)[`scripts/`](scripts)
 
-See:
-
 * [`.AssignedRoom`](obj.AssignedRoom)
 * [`.Age`](obj.Age) - can be used to determine age of trees
 * [`.SubType`](obj.SubType) - determine tree growth stage
