@@ -1,6 +1,6 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![ParoleRoom](./ui/menus/rooms/ParoleRoom.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![ParoleRoom](./ui/menus/rooms/Parole.png)
 
 The `ParoleRoom` room ... 
 
