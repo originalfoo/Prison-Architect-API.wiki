@@ -32,8 +32,8 @@ The room will not become active unless all specified objects have been fully con
 
 A red warning indicator will appear over any rooms not meeting the requirement.
 
-> This setting also causes hidden objects to reappear in the "Objects" menu when the room is near the middle of the map window. The object will also have a white border around its icon to make it easier to find.
-> 
+This setting also causes hidden objects to reappear in the "Objects" menu when the room is near the middle of the map window. The object will also have a white border around its icon to make it easier to find.
+ 
 > Objects can be hidden from the menu by giving them the [`Properties`](Properties) [`RoomSpecific`](RoomSpecific) setting.
 
 ###[`data/`](data)[`scripts/`](scripts)
