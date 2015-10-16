@@ -6,7 +6,7 @@ Materials.txt is one of the most commonly modded files in PA. It defines almost 
 >
 > If you add a `/data/materials.txt` file to your mod, it won't replace the original file. Instead it will add to it.
 >
-> If you define something in your mods' `materials.txt` file that has the same name as something in the game's `materials.txt` file, your definition of that item will overwrite the original. This allows you to change the things defined in the game from within your mod.
+> If you one of your definitions has the same [`Name`](Name) as something in the game's `materials.txt` file, your definition of that item will overwrite the original. This allows you to change the things defined in the game from within your mod.
 
 ##Modding
 
