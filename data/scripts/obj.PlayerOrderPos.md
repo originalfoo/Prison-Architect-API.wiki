@@ -4,7 +4,7 @@
 
 ##Overview
 
-[![Entities](./ui/toolbar/Staff.png])
+[![Entities](./ui/toolbar/Staff.png)](Entities)
 
 This property is specific to certain [Entities](Entities) and causes them to move to a new location whilst highlighting the remainder of the route to that location.
 
