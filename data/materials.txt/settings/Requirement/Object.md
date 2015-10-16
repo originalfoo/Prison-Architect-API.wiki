@@ -15,7 +15,7 @@ The setting is used in `materials.txt` and must be within a `BEGIN Room ...` def
     BEGIN Requirement Type Object Id <objectId> END
 ```
 
-Where `<objectId>` specifies which [Object][Objects] is required.
+Where `<objectId>` specifies an [Object](Objects) that the room requires.
 
 ##Example
 
