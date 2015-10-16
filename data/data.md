@@ -1,0 +1,34 @@
+##Overview
+
+The `data/` folder is where the real content of a mod lives.
+
+##Modding
+
+If your mod is in an folder called `MyFirstMod` then the `data/` folder will be at the following location:
+
+```
+MyFirstMod/data
+```
+
+For a summary of things that can go in the folder, see the sidebar.
+
+### How does it work?
+
+When you put a file in the `data/` folder, or one of its subfolders, it will either update or replace the file of the same name and path in [`main.dat`](main.dat).
+
+These files will _update_ their `main.dat` counterparts:
+
+* most `.txt` files
+* [`sprites.png`](sprites.png)
+
+These files will _replace_ their `main.dat` counterparts:
+
+* `biographies.txt`
+* `dsp-effects.txt`
+* `.png` files (except `sprites.png`)
+* `.bmp` files
+* `.spritebank` files
+* `.prison` files
+* `.lua` files
+
+Any files that don't have a main.dat counterpart will be added (but it might be ignored if it's something that the game isn't expecting).
