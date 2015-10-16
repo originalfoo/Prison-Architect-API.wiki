@@ -28,7 +28,7 @@ Taken from the Library room:
 
 ##Notes
 
-The room will not become active unless all specified objects have been fully constructed in it.
+The room will not become active unless all specified objects have been fully constructed within it.
 
 A red warning indicator will appear over any rooms not meeting the requirement.
 
