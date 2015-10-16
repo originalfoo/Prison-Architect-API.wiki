@@ -8,9 +8,17 @@ Rooms are used to designate areas of your prison for a specific purpose.
 
 The following modding options are available...
 
+###Menus
+
+Most materials, including any that your mod adds, appear on the "Materials" menu.
+
+It's not currently possible to add or remove things from the "Foundations" menu.
+
+Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
+
 ###Menu Icons
 
-_It is currently not possible to use `sprites.png` for room icons._
+_It is currently not possible to use `sprites.png` for room menu icons._
 
 To add or update room icons, use [`data/`](data)[`ui.png`](ui.png)
 
@@ -24,7 +32,7 @@ If adding icons:
 
 Add or replace rooms using `BEGIN Room...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
 
-A list of known settings (and common values, where applicable) is shown below. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
+A list of known settings (and common values, where applicable) is shown below. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, everything else is optional.
 
 **`BEGIN Room`**
 
