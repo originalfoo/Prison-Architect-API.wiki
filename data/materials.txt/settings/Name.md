@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials) [![Rooms](./ui/toolbar/Rooms.png)](Rooms) [![Staff](./ui/toolbar/Staff.png)](Entities) [![Objects](./ui/toolbar/Objects.png)](Objects) [![Utilities](./ui/toolbar/Utilities.png)](Utilities) [![Emergencies](./ui/toolbar/Emergencies.png)](Callouts)
+
 The `Name` setting is **mandatory** and must be specified for all definitions. It sets the id by which the object is referred to by other definitions (where applicable) and scripts.
 
 ##Syntax
