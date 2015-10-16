@@ -9,8 +9,6 @@
 
 ## Overview
 
-[![Objects](./ui/toolbar/Objects.png)](Statics)
-
 From an _end-user perspective_, Objects are things that appear on the "Objects" menu. However, from a _modding perspective_ Objects define a vast range of additional things that appear on the map.
 
 To try and avoid confusion, the wiki splits Objects in to several categories as shown in the sidebar (along with the [`Properties`](Properties) used to put stuff in that category, where applicable).
