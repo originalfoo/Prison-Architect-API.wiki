@@ -22,7 +22,7 @@ If you add a `/data/materials.txt` file to your mod, it won't replace the origin
 
 If you one of your definitions has the same [`Name`](Name) as something in the game's `materials.txt` file, your definition of that item will overwrite the original. This allows you to change the things defined in the game from within your mod.
 
-**What sort of things can I define?**
+###Definition Blocks
 
 There are several types of definition block in this file as listed below. In addition, various [`Properties`](Properties) within them will create sub-types that have specific features (for example, an `Object` definition can be turned in to an `Entity` by adding the `Properties` `Entity` setting to it).
 
