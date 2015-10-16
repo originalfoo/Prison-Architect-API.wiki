@@ -38,11 +38,9 @@ The `Forrestry` room is the only room in the game that can must be built outdoor
 
 Once placed, [`Gardener` entities](Gardener \(Entity\)) will start planting trees in the "room". More trees will be automatically ordered as necessary. The trees will then grow to maturity at which point they'll be cut down to produce [`Log` consumables](Log \(Consumable\)).
 
-If you have a [`Workshop` room](Workshop \(Room\)), the `Log` consumables can be processed in to [`Wood` consumables](Wood \(Consumable\)) on the `WorkshopSaw`, and the `Wood` consumable can then be processed in to a [`LuxuryBed` consumable](Wood \(LuxuryBed\)). If you have a mod that enables the [`SuperiorCell` room](SuperiorCell \(Room\)), or otherwise alters existing rooms to allow them to use `SuperiorBed`, you can start using those beds in your prison instead of selling them; otherwise the `SuperiorBed` consumable will be sold via the [`Exports` room](Exports \(Room\)).
+If you have a [`Workshop` room](Workshop \(Room\)), the `Log` consumables can be processed in to [`Wood` consumables](Wood \(Consumable\)) on the `WorkshopSaw`.
 
-If you don't have any `Log` processing facilities, the `Log` consumables will be sold via the `Exports` Room.
-
-If you don't have an `Exports` room, stuff will just start piling up and your prison drown in excess consumables.
+If you don't have any `Log` processing facilities, the `Log` consumables will be sold via the [`Exports` room](Exports \(Room\)). If you don't have an `Exports` room, stuff will just start piling up and your prison drown in excess consumables.
 
 ##See Also
 
