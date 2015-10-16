@@ -2,11 +2,11 @@
 
 Materials.txt is one of the most commonly modded files in PA. It defines almost everything that you're likely to see on the map.
 
-While it's not possible to tweak existing definitions, you can overwrite them simply by creating a new definition with the same [`Name`](Name) as the old one in your mods' `materials.txt` file which causes the old definition with the same `Name` to be completely overwritten.
-
-To add something new, simply give it a unique `Name` that's not used by any other object.
-
 > Note: You can view the base game's [`main.dat/data/materials.txt](https://github.com/aubergine10/PrisonArchitectAPI/blob/master/main/data/materials.txt) for reference.
+>
+> If you add a `/data/materials.txt` file to your mod, it won't replace the original file. Instead it will add to it.
+>
+> If you define something in your mods' `materials.txt` file that has the same name as something in the game's `materials.txt` file, your definition of that item will overwrite the original. This allows you to change the things defined in the game from within your mod.
 
 ##Modding
 
