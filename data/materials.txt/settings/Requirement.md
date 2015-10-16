@@ -41,7 +41,7 @@ Taken from the [`Shop` (Room)](Shop \(Room\)):
 
 `Secure` and `Enclosed` are never used together in the base game.
 
-`Indoor` and `Outdoor` requirements are incompatible with each other, or at least I think they are... I've never tried placing a room that's half indoors, half outdoors.
+`Indoor` and `Outdoor` requirements are incompatible with each other. If neither of them are specified, your room can be placed both indoors and outdoors.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
