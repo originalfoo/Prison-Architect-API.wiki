@@ -1,8 +1,31 @@
 >Further investigation required
 
+> [PA Bug 10209](http://bugs.introversion.co.uk/view.php?id=10209) - .PlayerOrderPos doesn't work on all entities
+
 ##Overview
 
-This property is specific to [Entities](Entities) and causes them to move to a new location whilst highlighting the remainder of the route to that location.
+[![Entities](./ui/toolbar/Staff.png])
+
+This property is specific to certain [Entities](Entities) and causes them to move to a new location whilst highlighting the remainder of the route to that location.
+
+##Compatibility
+
+The property only works on certain entities (further testing required)
+
+Confirmed working:
+
+* `Guard`
+* `ArmedGuard`
+* It's assumed that `Dog` and `DogHandler` will also work, but not yet tested to confirm
+
+Confirmed failing:
+
+* `Prisoner`
+* `Workman`
+* `Janitor`
+* `Warden`
+* `Doctor`
+* `TruckDriver`
 
 ##Syntax
 
@@ -60,8 +83,11 @@ end
 
 local nt = this.NavigateTo
 
+-- lookup table defining which entity types it works on
+local canShowRoute = { Guard = true, ArmedGuard = true }
+
 function this.NavigateTo( x, y, showRoute )
-  if showRoute and this.Type ~= 'Prisoner' then
+  if showRoute and canShowRoute[ this.Type ] then
     this.PlayerOrderPos.x, this.PlayerOrderPos.y = x, y
     return this.Dest.x == x and this.Dest.y == y -- true if success
   else
@@ -71,8 +97,6 @@ end
 ```
 
 ##Notes
-
-This property does not appear to be available on `Prisoner` entities.
 
 Respects [`BlockedBy`](BlockedBy), [`DontAvoid`](DontAvoid) and [`MoveSpeedFactor`](MoveSpeedFactor) settings in `materials.txt`.
 
