@@ -1,6 +1,6 @@
 ##Overview
 
-There isn't a function or method to find the closest object, however you can use the `range` values returned by [`.GetNearbyObjects`](obj.GetNearbyObjects) to work it out.
+There isn't a function or method to find the closest object, however you can use the `range` values returned by [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\)) to work it out.
 
 ##Example
 
