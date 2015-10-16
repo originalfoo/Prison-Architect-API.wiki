@@ -2,7 +2,7 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![](./ui/menus/rooms/.png)
 
-The `` room ... 
+The `Shop` room ... 
 
 ##Modding
 
