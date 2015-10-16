@@ -1,5 +1,7 @@
 ##Overview
 
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms)
+
 The `Enclosed` requirement prevents a [Room](Rooms) from becoming active until it has walls and at least one door on all adjacent tiles.
 
 ##Syntax
