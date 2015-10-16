@@ -27,7 +27,6 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 See:
 
 * [`.AssignedRoom`](obj.AssignedRoom)
-* [`.Walls`](obj.Walls)
 
 ##Notes
 
