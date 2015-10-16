@@ -27,6 +27,8 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 ###[`data/`](data)[`scripts/`](scripts)
 
+You can't script the room itself, but there's quite a bit of stuff you can do with the objects that go in it:
+
 * [`.AssignedRoom`](obj.AssignedRoom)
 * [`.Damage`](obj.Damage)
 * [`.HealingJobId`](obj.HealingJobId)
@@ -34,6 +36,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 * [`.Loaded`](obj.Loaded)
 * [`.Slot0..7`](obj.Slot0..7)
 * [`.StatusEffects`](obj.StatusEffects)
+* [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\))
 
 ##Notes
 
