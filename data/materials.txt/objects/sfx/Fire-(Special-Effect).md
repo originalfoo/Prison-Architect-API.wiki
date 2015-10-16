@@ -33,7 +33,7 @@ flames.Delete() -- remove fire
 
 This is the same fire as used in base game, so it works exactly the same way:
 
-* the fire will spread (affected by [`MadeOf`](MadeOf) property of surrounding objects)
+* the fire will spread (affected by [`MadeOf`](MadeOf) setting of surrounding objects)
 * people will avoid it, workers won't be able to do jobs near it ('_too dangerous_')
 * walls and floors will become [`BurntWall`](BurntWall \(Material\)) and [`BurntFloor`](BurntFloor \(Material\)) after prolonged exposure to fire
 * the fire will eventually burn itself out, creating [`SmokeGenerator`](SmokeGenerator \(Special Effect\)) objects as it does so
