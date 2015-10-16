@@ -8,7 +8,7 @@
 
 **Prisoners:**
 
-* [`Intake`](Intake \(Room\))
+* [`Intake`](Intake \(Room\)) (Reception)
 * [`HoldingCell`](HoldingCell \(Room\))
 * [`Shower`](Shower \(Room\))
 
@@ -43,7 +43,7 @@
 
 **Healthcare:**
 
-* [`MedicalWard`](MedicalWard \(Room\))
+* [`MedicalWard`](MedicalWard \(Room\)) (Infirmary)
 * [`Morgue`](Morgue \(Room\))
 
 **Services:**
