@@ -31,10 +31,17 @@ flames.Delete() -- remove fire
 
 ##Notes
 
+Fire is created in the following ways:
+
+* [`Object.Spawn()`](Object.Spawn\(\)) via [`/scripts`](scripts) (see example code above)
+* `Prisoner` setting fire to stuff with a `Lighter`
+* Events - `PowerStation` can explode
+* Water reaching an [`ExplodeWhenWet`](ExplodeWhenWet) object
+
 This is the same fire as used in base game, so it works exactly the same way:
 
 * the fire will spread (affected by [`MadeOf`](MadeOf) setting of surrounding objects)
-  * `Fire` causes [`.Damage`](obj.Damage) (rate influenced by `MadeOf`?)
+  * `Fire` causes [`.Damage`](obj.Damage) to nearby [Objects](Objects) (rate influenced by `MadeOf`?), [Equipment](Equipment) and [Materials](Materials)
 * people will avoid the fire, workers won't be able to do jobs near it ('_too dangerous_')
 * walls and floors will become [`BurntWall`](BurntWall \(Material\)) and [`BurntFloor`](BurntFloor \(Material\)) after prolonged exposure to fire
 * the fire will eventually burn itself out, creating [`SmokeGenerator`](SmokeGenerator \(Special Effect\)) objects as it does so
@@ -48,4 +55,3 @@ This is the same fire as used in base game, so it works exactly the same way:
   * [`FireEngine` (Vehicle)](FireEngine \(Vehicle\))
   * [`Fireman` (Entity)](Fireman \(Entity\))
     * [`Hose` (Equipment)](Hose \(Equipment\))
-* [`.Damage`](obj.Damage)
