@@ -38,9 +38,11 @@ local prisoner, range = GetNearest( 'Prisoner', 20 )
 
 if prisoner then -- we found nearest prisoner
   prisoner.Damage = 100 -- kill prisoner
+
 else -- we didn't find any prisoners...
   -- ...so let's spawn one and kill that instead :P
   prisoner = Object.Spawn( 'Prisoner', this.Pos.x, this.Pos.y )
   prisoner.Damage = 100
+
 end
 ```
