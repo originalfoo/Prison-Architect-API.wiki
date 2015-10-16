@@ -1,8 +1,8 @@
 ##Overview
 
-[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![](./ui/menus/rooms/.png)
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![CleaningCupboard](./ui/menus/rooms/CleaningCupboard.png)
 
-The `` room ... 
+The `CleaningCupboard` room ... 
 
 ##Modding
 
@@ -14,7 +14,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 `BEGIN Room`
 
-* [`Name`](Name) ``
+* [`Name`](Name) `CleaningCupboard`
 
 `END`
 
