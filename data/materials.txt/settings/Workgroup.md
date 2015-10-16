@@ -1,5 +1,7 @@
 ##Overview
 
+[![Rooms](./ui/toolbar/Rooms.png)](Rooms) [![Objects](./ui/toolbar/Objects.png)](Objects)
+
 The `` setting
 
 ##Syntax
