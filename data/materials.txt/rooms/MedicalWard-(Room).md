@@ -14,7 +14,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 `BEGIN Room`
 
-* [`Name`](Name) ``
+* [`Name`](Name) `MedicalWard`
 
 `END`
 
