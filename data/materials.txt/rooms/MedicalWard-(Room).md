@@ -37,7 +37,7 @@ The settings of this room can be [changed](Rooms). For reference, here are the d
 
 ##Notes
 
-If an [entity](Entities) is [injured](obj.Damage), or sometimes due to a [`.StatusEffect`](obj.StatusEffect), they will be [`.Carried`](obj.Carried) to the nearest available [`MedicalBed`](MedicalBed \(Object\)) in a `MedicalWard` (usually by a [`Guard` entity](Guard \(Entity\)), but sometimes by a [`Doctor` entity](Doctor \(Entity\)) if all `Guard` are busy and there is an idle `Doctor`).
+If an [entity](Entities) is [injured](obj.Damage), or sometimes due to a [`.StatusEffect`](obj.StatusEffect), they will be [`.Carried`](obj.Carried) (usually by a [`Guard` entity](Guard \(Entity\)), but sometimes by a [`Doctor` entity](Doctor \(Entity\)) if all `Guard` are busy and there is an idle `Doctor`) to the nearest available [`MedicalBed`](MedicalBed \(Object\)) in a `MedicalWard`.
 
 Note: If an entity's `.Damage` reaches `100`, they are dead and will instead be taken to the `Morgue` room.
 
