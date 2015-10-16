@@ -6,7 +6,7 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms)
 
-The `AdjacentObject` requirement prevents a [Room](Rooms) from becoming active until the required object has been constructed adjacent to it (see Notes).
+The `AdjacentObject` requirement prevents a [Room](Rooms) from becoming active until the specified object has been constructed adjacent to it (see Notes).
 
 ##Syntax
 
