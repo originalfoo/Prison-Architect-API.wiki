@@ -30,12 +30,13 @@ The design is that of a concrete roof (very plain) but there are also several ad
 
 Due to the way it's tileset is defined, the `Roof` material itself could be made to act like walls (if given `BlockMovement` property) and the adornments could also be made blocking (with `Properties` `BlockMovement`) - this could make for an interesting structure for use in prisons or campaigns.
 
-To fill the `Roof` "walls" the most suitable material seems to be `ConcreteTiles`.
+To fill the space between `Roof` "walls", the most suitable material seems to be `ConcreteTiles` or maybe `ConcreteFloor`.
 
 ##See Also
 
 * [Materials](Materials):
   * [`ConcreteTiles`](ConcreteTiles \(Material\))
+  * [`ConcreteFloor`](ConcreteFloor \(Material\))
   * [`Building`](Building \(Material\))
   * [`BuildingConcrete`](BuildingConcrete \(Material\))
   * [`BuildingFrame`](BuildingFrame \(Material\))
