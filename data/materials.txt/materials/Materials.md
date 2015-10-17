@@ -8,9 +8,27 @@ Materials define foundations, terrain, floors, walls and a few other things.
 
 A list of all foundations and materials from the base game can be found in the sidebar.
 
-[![Building](./ui/menus/materials/Building.png)](Building \(Material\)) [![BuildingConcrete](./ui/menus/materials/BuildingConcrete.png)](BuildingConcrete \(Material\)) [![BuildingFrame](./ui/menus/materials/BuildingFrame.png)](BuildingFrame \(Material\))
+[![Building](./ui/menus/materials/Building.png)](Building \(Material\)) 
+[![BuildingConcrete](./ui/menus/materials/BuildingConcrete.png)](BuildingConcrete \(Material\)) 
+[![BuildingFrame](./ui/menus/materials/BuildingFrame.png)](BuildingFrame \(Material\))
 
-[![BrickWall](./ui/menus/materials/BrickWall.png)](BrickWall \(Material\)) [![ConcreteWall](./ui/menus/materials/ConcreteWall.png)](ConcreteWall \(Material\)) [![Fence](./ui/menus/materials/Fence.png)](Fence \(Material\)) [![PerimeterWall](./ui/menus/materials/PerimeterWall.png)](PerimeterWall \(Material\)) [![Roof](./ui/menus/materials/Roof.png)](Roof \(Material\))
+[![BurntFloor](./ui/menus/materials/BurntFloor.png)](BurntFloor \(Material\))
+
+[![BrickWall](./ui/menus/materials/BrickWall.png)](BrickWall \(Material\)) 
+[![ConcreteWall](./ui/menus/materials/ConcreteWall.png)](ConcreteWall \(Material\)) 
+[![Fence](./ui/menus/materials/Fence.png)](Fence \(Material\)) 
+[![PerimeterWall](./ui/menus/materials/PerimeterWall.png)](PerimeterWall \(Material\)) 
+[![Roof](./ui/menus/materials/Roof.png)](Roof \(Material\))
+
+[![CeramicFloor](./ui/menus/materials/CeramicFloor.png)](CeramicFloor \(Material\)) 
+[![ConcreteFloor](./ui/menus/materials/ConcreteFloor.png)](ConcreteFloor \(Material\)) 
+[![FancyTiles](./ui/menus/materials/FancyTiles.png)](FancyTiles \(Material\)) 
+[![MarbleTiles](./ui/menus/materials/MarbleTiles.png)](MarbleTiles \(Material\)) 
+[![MetalFloor](./ui/menus/materials/MetalFloor.png)](MetalFloor \(Material\)) 
+[![MosaicFloor](./ui/menus/materials/MosaicFloor.png)](MosaicFloor \(Material\)) 
+[![WhiteTiles](./ui/menus/materials/WhiteTiles.png)](WhiteTiles \(Material\)) 
+[![WoodenFloor](./ui/menus/materials/WoodenFloor.png)](WoodenFloor \(Material\)) 
+
 
 ##Modding
 
