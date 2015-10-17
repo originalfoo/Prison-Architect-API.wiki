@@ -41,7 +41,7 @@ To add or update foundation or material sprites, use [`data/`](data)[`tileset.pn
 
 Note: You can view the base game's [tileset.png](https://github.com/aubergine10/Prison-Architect-API/blob/master/main/data/tileset.png) for reference.
 
-See [`SpriteType`] for details about how the sprites must be arranged and defined.
+See [`SpriteType`](SpriteType) for details about how the sprites must be arranged and defined.
 
 ###`Material` Definitions
 
