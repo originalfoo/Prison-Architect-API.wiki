@@ -33,28 +33,23 @@ As with all sprite-related images, `tileset.png` is arranged in 32 x 32 pixel ti
 
 ![Single](./data/materials.txt/settings/SpriteTypeSingle.png) ![Single Placed](./data/materials.txt/settings/SpriteTypeSingle_Placed.png)
 
-Taken from `RoadCrossing` definition (which incorrectly stated `NumSprites 2` lol, fixed that):
-
 ```
     SpriteType SingleSprite
     NumSprites 1  
-    SoftEdged -1 
-    BEGIN Sprite0  x 15  y 16  END
+    BEGIN Sprite0  x 1  y 1  END
 ```
 
 **`RandomList`**
 
 Two or more sprite blocks are defined, each depicting the top-left corner of a sprite in the `tileset.png`. The game then chooses a random sprite from the available sprite blocks.
 
-![RandomList](./data/materials.txt/settings/SpriteTypeRandomList.png)
-
-None of the materials that come with the game use this `SpriteType`, but here's what it would look like if they did:
+![RandomList](./data/materials.txt/settings/SpriteTypeRandomList.png) ![RandomList Placed](./data/materials.txt/settings/SpriteTypeRandomList_Placed.png)
 
 ```
     SpriteType RandomList  
     NumSprites 2  
-    BEGIN Sprite0  x 0  y 6  END
-    BEGIN Sprite1  x 5  y 2  END
+    BEGIN Sprite0  x 1  y 1  END
+    BEGIN Sprite1  x 2  y 2  END
 ```
 
 > It's similar to how `SpriteVariants` setting works in [`Object`](Objects) definition blocks.
