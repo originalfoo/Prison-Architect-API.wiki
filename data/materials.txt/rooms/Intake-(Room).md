@@ -49,6 +49,5 @@ Once in the `Intake` room, the `Prisoner` entities are strip-searched by a `Guar
 ##See Also
 
 * [Rooms](Rooms):
-  * [`HoldingCell`](HoldingCell \(Room\))
   * [`Deliveries`](Deliveries \(Room\)) - new `PrisonerUniform` consumables delivered here
   * [`Laundry`](Laundry \(Room\)) - existing `PrisonerUniform` consumables come from here
