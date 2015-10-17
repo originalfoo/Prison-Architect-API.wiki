@@ -27,9 +27,21 @@ Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 
 To add or update icons in the "Foundations" or "Materials" menus, use [`data/`](data)[`tileset.png`](tileset.png)
 
+Note: You can view the base game's [tileset.png](https://github.com/aubergine10/Prison-Architect-API/blob/master/main/data/tileset.png) for reference.
+
 The icon is set by the [`Sprite0`](SpriteN) setting in the materials' definition block.
 
 _It is not currently possible to use `sprites.png` for the icons._
+
+###Sprites
+
+Sprites define how the material will look when it is placed on the map.
+
+To add or update foundation or material sprites, use [`data/`](data)[`tileset.png`](tileset.png)
+
+Note: You can view the base game's [tileset.png](https://github.com/aubergine10/Prison-Architect-API/blob/master/main/data/tileset.png) for reference.
+
+See [`SpriteType`] for details about how the sprites must be arranged and defined.
 
 ###`Material` Definitions
 
