@@ -2,7 +2,7 @@
 
 [![Materials](./ui/toolbar/Materials.png)](Materials) ![RoadMarkingsLeft](./ui/menus/materials/RoadMarkingsEdge.png)
 
-The `RoadMarkingsLeft` material is a road texture used to depict the thin line along the left edge of a road. 
+The `RoadMarkingsLeft` material is a road texture used to depict the curb and thin line along the left edge of a road. 
 
 ##Modding
 
