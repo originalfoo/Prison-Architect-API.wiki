@@ -4,15 +4,40 @@
 
 ![Foundations](./ui/toolbar/Foundations.png) ![Materials](./ui/toolbar/Materials.png)
 
-Materials are used for terrain textures, floors, walls and building foundations. There are a few special ones for [`Fire`](Fire \(Special Effect\)) damage (which are themselves non-flammable) and several non-placeable ones that are mostly used in campaign scenarios.
+Materials are used for terrain textures, floors, walls and building foundations, and a few other things.
+
+A list of all foundations and materials from the base game can be found in the sidebar. 
 
 ##Modding
 
 The following modding options are available...
 
-###[`data/`](data)[`materials.txt`](materials.txt)
+###Menus
 
-The following list includes all known settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, all other settings are optional.
+_It is not currently possible to add materials to the "Foundations" menu (it's hard-coded in the base game)._
+
+You can, however, add materials to the "Materials" menu. To do so you will need have at least the following settings in the material's definition block (see later):
+
+* [`Name`](Name) `<materialId>`
+* [`ConstructionTime`](ConstructionTime) `<number>` - must be `0` or above (`-1` hides from menu)
+
+Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
+
+####Menu Icons
+
+To add or update icons in the "Foundations" or "Materials" menus, use [`data/`](data)[`tileset.png`](tileset.png)
+
+The menu icon is then defined by the [`Sprite0`](SpriteN) setting in the material's definition block.
+
+_It is not currently possible to use `sprites.png` for the menu icons._
+
+###`Material` Definitions
+
+Add or replace materials using `BEGIN Material...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
+
+Note: You can replace foundation definitions the same way, but you can't add new foundations.
+
+The following list includes all known settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, everything else is optional.
 
 **`BEGIN Material`**
 
@@ -33,29 +58,25 @@ The following list includes all known settings applicable to Materials. Bullet p
 
 **`END`**
 
-###[`data/`](data)[`scripts/`](scripts)
+###Scripting
 
-**Materials themselves can't currently be scripted**; however [Objects](Objects) can and they have some limited features for detecting (but not altering or spawning) materials.
+It's not currently possible to script the actual foundations or materials themselves.
 
-* [`Object.GetMaterial()`](Object.GetMaterial\(\)) returns the `<materialId>` for a given `x,y` co-ordinate on the map.
-* [`.Walls`](obj.Walls) gives some idea of whether there are walls adjacent to a specific map tile (although it doesn't handle walls on opposite sides very well)
+####[`data/`](data)[`scripts/`](scripts)
 
-While very limited, these features have facilitated things like gardening/vegetable mods that only allow growing plants on soil (dirt, grass, etc) and other mods to make 'wandering' entities which are constrained by walls.
+[Object](Objects) [scripts](scripts) can find adjacent walls using [`.Walls`](obj.Walls). They can also determine the type of foundation or material at any given location using the [`Object.GetMaterial()`] function. [Entities](Entities) will respect the `BlockMovement` setting of foundations and materials when moving around the map. [Vehicles](Vehicles), on the other hand, seem to ignore the `BlockedBy` setting.
+
+#### todo: grants.lua ?
+
+#### todo: campaign scripting
 
 ##Notes
 
-To get a material on the "Materials" menu, it needs to define at least the following settings:
-
-* [`Name`](Name) `<materialId>`
-* [`ConstructionTime`](ConstructionTime) `<number>` - must be `0` or above (`-1` hides from menu)
-
-There doesn't seem to be any way to move materials in to the "Foundations" menu, it seems that menu is completely hard-coded in the game.
-
-Any material with the `BlockMovement` `true` setting (or maybe just having `Wall` appear in it's `<materialId>`?) is added to [`Group`](Group) [`Wall`](Group) and can subsequently be used to block object placement via an objects' [`BlockedBy`](BlockedBy) setting.
-
-The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
+Any material with the `BlockMovement` `true` setting (or maybe just having `Wall` appear in it's `<materialId>`?) is added to [`Group`](Group) [`Wall`](Group) and can subsequently be used to block [Object](Objects) placement via its [`BlockedBy`](BlockedBy) setting.
 
 The fire damage materials are automatically placed by the game in areas that have suffered fire damage, replacing walls and ground affected by the [`Fire` (Special Effect)](Fire \(Special Effect\)).
+
+The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
 ##See Also
 
