@@ -80,8 +80,8 @@ A list of known settings is shown below (bullet points are just for aesthetics d
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Secure`](Secure) `END`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Indoor`](Indoor) `END`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Outdoor`](Outdoor) `END`
-* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id <objectId>` `END`
-* `BEGIN` [`Requirement`](Requirement) `Type` [`AdjacentObject`](AdjacentObject) `Id <objectId>` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`<objectId>`](Objects) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`AdjacentObject`](AdjacentObject) `Id` [`<objectId>`](Objects) `END`
 * `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`<objectId>`](Objects) `END`
 * `BEGIN` [`Contraband`](Contraband) `Id` [`<equipmentId>`](Equipment) `END`
 * [`Qualification`](Qualification) `<qualificationId>`
