@@ -27,7 +27,16 @@ It's not currently possible to script the actual rooms themselves.
 **[`data/`](data)[`scripts/`](scripts)**
 
 * [`.AssignedRoom`](obj.AssignedRoom)
+* [`.Cell`](obj.Cell)
+* [`.CellId`](obj.CellId)
+* [`.CellIdTimer`](obj.CellIdTimer)
+* [`.FailedToFindCell`](obj.FailedToFindCell
+* [`.Hidden`](obj.Hidden)
 * [`.IsNewIntake`](obj.IsNewIntake)
+* [`.Naked`](obj.Naked)
+* [`.RequiredCellType`](obj.RequiredCellType)
+* [`.Shackled`](obj.Shackled)
+* [`.TimeOfLastMisconduct`](obj.TimeOfLastMisconduct)
 
 ##Notes
 
@@ -39,6 +48,7 @@ Once in the `Intake` room, the `Prisoner` entities are strip-searched by a `Guar
 
 ##See Also
 
-* [`HoldingCell` (Room)](HoldingCell \(Room\))
-* [`Deliveries` (Room)](Deliveries \(Room\)) - new `PrisonerUniform` consumables delivered here
-* [`Laundry` (Room)](Laundry \(Room\)) - existing `PrisonerUniform` consumables come from here
+* [Rooms](Rooms):
+  * [`HoldingCell`](HoldingCell \(Room\))
+  * [`Deliveries`](Deliveries \(Room\)) - new `PrisonerUniform` consumables delivered here
+  * [`Laundry`](Laundry \(Room\)) - existing `PrisonerUniform` consumables come from here
