@@ -18,9 +18,7 @@ If a room requires [`Research`](Research) to unlock, it will be hidden from the 
 
 Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 
-###Menu Icons
-
-_It is currently not possible to use `sprites.png` for room menu icons._
+**Menu Icons**
 
 To add or update room icons, use [`data/`](data)[`ui.png`](ui.png)
 
@@ -29,6 +27,8 @@ If adding icons:
 1. Put [`Sprite`](Sprite) `Room<roomId>` in the room definition (see next section)
   * `<roomId>` is the [`Name`](Name) of your room specified in its definition
 2. Define a sprite called `Room<roomId>` in [`data/`](data)[`interface.spritebank`](interface.spritebank)
+
+_It is currently not possible to use `sprites.png` for room menu icons._
 
 ###`Room` Definitions
 
