@@ -8,9 +8,11 @@ The `ConcreteTiles` material is an all-purpose floor covering with faster than n
 
 The following modding options are available...
 
-###[`data/`](data)[`materials.txt`](materials.txt)
+###`Material` Definition
 
-The settings of this material can be [changed](Materials). For reference, here are the default settings it uses:
+The settings of this material can be [changed](Materials) in [`data/`](data)[`materials.txt`](materials.txt)
+
+For reference, here are the default settings it uses:
 
 `BEGIN Material`
 

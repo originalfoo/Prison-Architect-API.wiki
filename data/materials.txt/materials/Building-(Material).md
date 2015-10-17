@@ -8,9 +8,11 @@ The `Building` material is found on the "Foundations" menu and defines the found
 
 The following modding options are available...
 
-###[`data/`](data)[`materials.txt`](materials.txt)
+###`Material` Definition
 
-The settings of this material can be [changed](Materials). For reference, here are the default settings it uses:
+The settings of this material can be [changed](Materials) in [`data/`](data)[`materials.txt`](materials.txt)
+
+For reference, here are the default settings it uses:
 
 `BEGIN Material`
 
