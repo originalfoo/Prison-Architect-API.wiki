@@ -6,11 +6,9 @@ The `CommonRoom` room ...
 
 ##Modding
 
-The following modding options are available...
+See [Rooms - Modding](Rooms#modding) for details on how to change menu, icon, sprites and settings.
 
-###[`data/`](data)[`materials.txt`](materials.txt)
-
-The settings of this room can be [changed](Rooms). For reference, here are the default settings it uses:
+For refernece here is the definition of this Room:
 
 `BEGIN Room`
 
