@@ -34,7 +34,7 @@ _It is currently not possible to use `sprites.png` for room menu icons._
 
 Add or replace rooms using `BEGIN Room...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
 
-A list of known settings (and common values, where applicable) is shown below (bullet points are just for aesthetics don't include them in your definition). **Bold settings are mandatory**
+A list of known settings is shown below (bullet points are just for aesthetics don't include them in your definition). **Bold settings are mandatory**
 
 **`BEGIN Room`**
 
