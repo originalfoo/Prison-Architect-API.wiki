@@ -16,9 +16,11 @@ For refernece here is the definition of this Room:
 
 `END`
 
-###[`data/`](data)[`scripts/`](scripts)
+###Scripting
 
-See:
+It's not currently possible to script the actual rooms themselves.
+
+**[`data/`](data)[`scripts/`](scripts)**
 
 * [`.AssignedRoom`](obj.AssignedRoom)
 * [`.Office`](obj.Office)
