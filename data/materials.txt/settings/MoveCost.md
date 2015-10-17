@@ -30,6 +30,10 @@ Slow (half speed)...
     MoveCost 0.5
 ```
 
+Speeds of materials in base game...
+
+![MaterialSpeeds](./data/materials.txt/materials/MaterialSpeeds.png)
+
 ##Example Mods
 
 ##Notes
