@@ -6,7 +6,9 @@
 
 Materials define foundations, terrain, floors, walls and a few other things.
 
-A list of all foundations and materials from the base game can be found in the sidebar. 
+A list of all foundations and materials from the base game can be found in the sidebar.
+
+[![BuildingFrame](./ui/menus/materials/BuildingFrame.png)](BuildingFrame \(Material\)) [![BuildingFrame](./ui/menus/materials/BuildingFrame.png)](BuildingFrame \(Material\)) [![Roof](./ui/menus/materials/Roof.png)](Roof \(Material\)) [![BrickWall](./ui/menus/materials/BrickWall.png)](BrickWall \(Material\)) [![ConcreteWall](./ui/menus/materials/ConcreteWall.png)](ConcreteWall \(Material\)) [![Fence](./ui/menus/materials/Fence.png)](Fence \(Material\)) [![PerimeterWall](./ui/menus/materials/PerimeterWall.png)](PerimeterWall \(Material\)) 
 
 ##Modding
 
