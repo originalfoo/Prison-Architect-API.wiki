@@ -20,9 +20,14 @@ For refernece here is the definition of this Room:
 
 `END`
 
-###[`data/`](data)[`scripts/`](scripts)
+###Scripting
+
+It's not currently possible to script the actual rooms themselves.
+
+**[`data/`](data)[`scripts/`](scripts)**
 
 * [`.AssignedRoom`](obj.AssignedRoom)
+* [`.NewIntake`](obj.NewIntake
 
 ##Notes
 
