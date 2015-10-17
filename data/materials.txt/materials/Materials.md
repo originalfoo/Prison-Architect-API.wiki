@@ -23,7 +23,7 @@ You can, however, add materials to the "Materials" menu. To do so you will need 
 
 Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 
-####Menu Icons
+**Menu Icons**
 
 To add or update icons in the "Foundations" or "Materials" menus, use [`data/`](data)[`tileset.png`](tileset.png)
 
@@ -62,13 +62,13 @@ The following list includes all known settings applicable to Materials. Bullet p
 
 It's not currently possible to script the actual foundations or materials themselves.
 
-####[`data/`](data)[`scripts/`](scripts)
+**[`data/`](data)[`scripts/`](scripts)**
 
 [Object](Objects) [scripts](scripts) can find adjacent walls using [`.Walls`](obj.Walls). They can also determine the type of foundation or material at any given location using the [`Object.GetMaterial()`] function. [Entities](Entities) will respect the `BlockMovement` setting of foundations and materials when moving around the map. [Vehicles](Vehicles), on the other hand, seem to ignore the `BlockedBy` setting.
 
-#### todo: grants.lua ?
+**todo: grants.lua**
 
-#### todo: campaign scripting
+**todo: campaign scripting**
 
 ##Notes
 
