@@ -37,8 +37,6 @@ For reference, here are the default settings it uses:
 
 See [Materials - Scripting](Materials#scripting)
 
-See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
-
 ##Notes
 
 The `Fence` is the only wall in the base game that doesn't block visibility. It can only be used outside.

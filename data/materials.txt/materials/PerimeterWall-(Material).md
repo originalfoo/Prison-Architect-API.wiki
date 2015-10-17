@@ -39,8 +39,6 @@ For reference, here are the default settings it uses:
 
 See [Materials - Scripting](Materials#scripting)
 
-See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
-
 ##Notes
 
 The `PerimeterWall` is much stronger than it's `BrickWall` and `ConcreteWall` counterparts. In addition, it greatly inhibits tunnelling due to it's very low `MoveCost` value.

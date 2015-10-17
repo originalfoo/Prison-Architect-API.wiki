@@ -38,8 +38,6 @@ For reference, here are the default settings it uses:
 
 See [Materials - Scripting](Materials#scripting)
 
-See [`Object.GetMaterial()`](Object.GetMaterial\(\)) and [`.Walls`](obj.Walls).
-
 ##Notes
 
 `BurntWall` is not flammable.
