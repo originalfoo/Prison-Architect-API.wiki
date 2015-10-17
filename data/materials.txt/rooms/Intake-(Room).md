@@ -40,7 +40,7 @@ It's not currently possible to script the actual rooms themselves.
 
 ##Notes
 
-Clean [`PrisonerUniform` consumables](PrisonerUniform \(Consumable\)) must be delivered to the [`Table` objects](Table \(Object\)) in the room ready for the next daily prisoner intake.
+Clean [`PrisonerUniform` consumables](PrisonerUniform \(Consumable\)) must be delivered by a [`Workman` entity](Workman \(Entity\)) to the [`Table` objects](Table \(Object\)) in the room ready for the next daily prisoner intake.
 
 The daily intake [`Prisoner` entities](Prisoner \(Entity\)) are brought in by [`PrisonerBus`](PrisonerBus \(Vehicle\)). The bus drives down the road until it is horizontally aligned with the `Intake` room. Groups of [`.Shackled`](obj.Shackled) `Prisoner` then get off the bus and wait for [`Guard` entities](Guard \(Entity\)) to escort them to the `Intake` room.
 
