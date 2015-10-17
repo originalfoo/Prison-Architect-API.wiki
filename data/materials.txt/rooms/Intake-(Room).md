@@ -27,7 +27,7 @@ It's not currently possible to script the actual rooms themselves.
 **[`data/`](data)[`scripts/`](scripts)**
 
 * [`.AssignedRoom`](obj.AssignedRoom)
-* [`.NewIntake`](obj.NewIntake
+* [`.IsNewIntake`](obj.IsNewIntake)
 
 ##Notes
 
