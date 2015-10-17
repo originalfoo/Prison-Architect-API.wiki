@@ -41,4 +41,4 @@ The `ObjectRequired` causes deliveries of `Concrete` to be made, possibly to ens
 * [Consumables](Consumables):
   * [`Concrete`](Concrete \(Consumable\))
 * [Special Effects](Special Effects):
-  * [`Fire`](Fire \(Special Effects\))
+  * [`Fire`](Fire \(Special Effect\))
