@@ -1,6 +1,6 @@
 ##Overview
 
-[![Statics](./ui/toolbar/Objects.png)](Statics) [![Utilities](./ui/toolbar/Utilities.png)](Utilities) [![Entities](./ui/toolbar/Staff.png)](Entities)
+[![Entities](./ui/toolbar/Staff.png)](Entities) [![Statics](./ui/toolbar/Objects.png)](Statics) [![Utilities](./ui/toolbar/Utilities.png)](Utilities)
 
 The `BlockedBy` setting(s) state which groups of object will block placement or movement of the [Object](Objects) being defined.
 
