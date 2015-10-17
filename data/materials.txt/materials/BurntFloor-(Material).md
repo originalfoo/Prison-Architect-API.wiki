@@ -30,7 +30,7 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 `BurntFloor` is not flammable.
 
-The material is overlaid on top of existing ground or floor tiles to blacken them.
+The material is overlaid on top of existing ground or floor tiles to blacken them. `BurntFloor` uses the same texture as `Gravel`.
 
 The `ObjectRequired` causes deliveries of `Concrete` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
 
