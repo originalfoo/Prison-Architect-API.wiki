@@ -30,7 +30,7 @@ For reference, here is the default definition for this material:
 
 `BurntWall` is not flammable.
 
-The material is overlaid on top of existing walls to blacken them. It uses the [`RoadCrossing`](RoadCrossing \(Material\)) sprites with random [`Rubble`](Rubble \(Garbage\)) placed on top.
+The material is overlaid on top of existing walls to blacken them. It uses the various [`RoadMarkings`](RoadMarkings \(Material\)) sprites with random [`Rubble`](Rubble \(Garbage\)) placed on top.
 
 The `ObjectRequired` causes deliveries of `Brick` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
 
