@@ -1,10 +1,12 @@
 ##Overview
 
-The `BlockedBy` setting(s) state which groups of object will block placement or movement of the object being defined.
+[![Statics](./toolbar/Objects.png)](Statics) [![Utilities](./toolbar/Utilities.png)](Utilities) [![Entities](./toolbar/Staff.png)](Entities)
+
+The `BlockedBy` setting(s) state which groups of object will block placement or movement of the [Object](Objects) being defined.
 
 ##Syntax
 
-The optional setting is used in `materials.txt` and must be within a definition block. It can appear multiple times per definition block, once for each [`Group`](Group) as applicable.
+The optional setting is used in `materials.txt` and must be within a `BEGIN Object...` definition block. It can appear multiple times per definition block, once for each `<groupId>` as applicable.
 
 ```
     BlockedBy <group>
