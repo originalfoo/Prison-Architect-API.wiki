@@ -11,13 +11,15 @@ The `Sprite0..N ... *` block is only applicable to [Materials](Materials) and is
 This **mandatory setting** is used in `materials.txt` and must be within a [`BEGIN Material...`](Materials) definition block. The setting can be used multiple times per definition block, once for each sprite position required.
 
 ```
-    BEGIN Sprite<N> x <x> y <y> END
+    BEGIN Sprite<N> x <offsetX> y <offsetY> END
 ```
 
 Where:
 
 * `<N>` is a number starting at `0` and incrementing by `1` for each successive sprite block within the same definition
-* `<x>` and `<y>` define a point within the [`tileset.png`](https://github.com/aubergine10/Prison-Architect-API/blob/master/main/data/tileset.png) file located within `main.dat`.
+* `<offsetX>` and `<offsetY>` define a point within the [`tileset.png`](tileset.png)
+
+Note: You can view the base game's [tileset.png](https://github.com/aubergine10/Prison-Architect-API/blob/master/main/data/tileset.png) for reference.
 
 ##Example
 
