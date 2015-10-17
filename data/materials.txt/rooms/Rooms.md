@@ -34,12 +34,24 @@ If adding icons:
 
 Add or replace rooms using `BEGIN Room...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
 
-A list of known settings (and common values, where applicable) is shown below. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, everything else is optional.
+A list of known settings (and common values, where applicable) is shown below (bullet points are just for aesthetics don't include them in your definition). **Bold settings are mandatory**
 
 **`BEGIN Room`**
 
 * **[`Name`](Name) `<roomId>`**
-* todo
+* [`Capturable`](Capturable) `true|false`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`MinimumSize`](MinimumSize) `x <x>` `y <y>` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Enclosed`](Enclosed) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Secure`](Secure) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Indoor`](Indoor) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Outdoor`](Outdoor) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id <objectId>` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`AdjacentObject`](AdjacentObject) `Id <objectId>` `END`
+* `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`<objectId>`](Objects) `END`
+* `BEGIN` [`Contraband`](Contraband) `Id` [`<equipmentId>`](Equipment) `END`
+* [`Qualification`](Qualification) `<qualificationId>`
+* [`Research`](Research) [`<researchId>`](research.txt)
+* [`Workgroup`](Workgroup) `<id>`
 
 **`END`**
 
