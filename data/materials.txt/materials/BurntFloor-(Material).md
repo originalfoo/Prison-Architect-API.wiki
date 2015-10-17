@@ -1,6 +1,6 @@
 ##Overview
 
-[![Foundations](./ui/toolbar/Foundations.png)](Materials)
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) ![BurntFloor](./ui/menus/materials/BurntFloor.png)
 
 The `BurntFloor` material is is a special kind of wall that automatically appears on areas of ground or floor that have suffered prolonged exposure to `Fire`. 
 
@@ -30,7 +30,7 @@ See [`Object.GetMaterial()`](Object.GetMaterial\(\))
 
 `BurntFloor` is not flammable.
 
-The material is overlaid on top of existing ground or floor tiles to blacken them. `BurntFloor` uses the same texture as `Gravel`.
+The material is overlaid on top of existing ground or floor tiles to blacken them. `BurntFloor` uses the same texture as `Gravel`, but the soft edges make it appear blurred.
 
 The `ObjectRequired` causes deliveries of `Concrete` to be made, possibly to ensure that stocks are available for subsequent rebuilding of walls.
 
