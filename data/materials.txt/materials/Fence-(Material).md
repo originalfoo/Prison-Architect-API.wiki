@@ -31,8 +31,10 @@ The `Fence` is the only wall in the base game that doesn't block visibility. It 
 
 ##See Also
 
-* [`Group`](Group) [`Wall`](Group) ?
-* [`BrickWall` (Material)](BrickWall \(Material\))
-* [`BurntWall` (Material)](BurntWall \(Material\))
-* [`ConcreteWall` (Material)](ConcreteWall \(Material\))
-* [`PerimeterWall` (Material)](PerimeterWall \(Material\))
+* [Settings](materials.txt):
+  * [`Group`](Group) [`Wall`](Group) ?
+* [Materials](Materials):
+  * [`BrickWall`](BrickWall \(Material\))
+  * [`BurntWall`](BurntWall \(Material\))
+  * [`ConcreteWall`](ConcreteWall \(Material\))
+  * [`PerimeterWall`](PerimeterWall \(Material\))
