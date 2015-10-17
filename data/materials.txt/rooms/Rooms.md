@@ -61,7 +61,7 @@ It's not currently possible to script the actual rooms themselves.
 
 **[`data/`](data)[`scripts/`](scripts)**
 
-[Objects], regardless of subcategory, can retrieve some information about rooms. Room-specific information can be found via the links in the sidebar.
+[Objects](Objects), regardless of subcategory, can retrieve some information about rooms. Room-specific information can be found via the links in the sidebar.
 
 **todo: grants.lua**
 
