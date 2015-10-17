@@ -6,17 +6,9 @@ The `WoodenFloor` material is a hugely popular indoor floor covering with normal
 
 ##Modding
 
-The following modding options are available...
+See [Materials - Modding](Materials#modding) for scripting information and details on how to change menu, icons, sprites, and settings.
 
-###Menus
-
-See [Materials - Menus](Materials#menus)
-
-###`Material` Definition
-
-The settings of this material can be [changed](Materials#material-definitions) in [`data/`](data)[`materials.txt`](materials.txt)
-
-For reference, here are the default settings it uses:
+For reference, here is the default definition for this material:
 
 `BEGIN Material`
 
@@ -31,14 +23,11 @@ For reference, here are the default settings it uses:
 
 `END`
 
-###Scripting
-
-See [Materials - Scripting](Materials#scripting)
-
 ##Notes
 
 Ideal flooring for most rooms, especially those with `BrickWall` around them. This prison is starting to look more comfortable than my own home. I wish my home had a canteen. A drinks machine would be nice too. Not sure about sharing my shower with a herd of naked blokes though...
 
 ##See Also
 
-* [`Brick` (Consumable)](Brick \(Consumable\))
+* [Consumables](Consumables):
+  * [`Brick` (Consumable)](Brick \(Consumable\))

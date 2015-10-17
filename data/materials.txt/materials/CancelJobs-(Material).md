@@ -4,17 +4,9 @@ The `CancelJobs` material is used by the player as a tool to remove walls.
 
 ##Modding
 
-The following modding options are available...
+See [Materials - Modding](Materials#modding) for scripting information and details on how to change menu, icons, sprites, and settings.
 
-###Menus
-
-See [Materials - Menus](Materials#menus)
-
-###`Material` Definition
-
-The settings of this material can be [changed](Materials#material-definitions) in [`data/`](data)[`materials.txt`](materials.txt)
-
-For reference, here are the default settings it uses:
+For reference, here is the default definition for this material:
 
 `BEGIN Material`
 
@@ -24,10 +16,6 @@ For reference, here are the default settings it uses:
 * `BEGIN` [`Sprite0`](SpriteN) `x 0` `y 3` `END`
 
 `END`
-
-###Scripting
-
-See [Materials - Scripting](Materials#scripting)
 
 Doesn't seem to be scriptable in any way.
 
