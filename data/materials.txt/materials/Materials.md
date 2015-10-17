@@ -4,7 +4,7 @@
 
 ![Foundations](./ui/toolbar/Foundations.png) ![Materials](./ui/toolbar/Materials.png)
 
-Materials are used for terrain textures, floors, walls and building foundations, and a few other things.
+Materials are used foundations, terrain, floors, walls and a few other things.
 
 A list of all foundations and materials from the base game can be found in the sidebar. 
 
