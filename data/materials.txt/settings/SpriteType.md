@@ -31,6 +31,8 @@ Single `Sprite0` block is used to define top-left corner of the sprite, and that
 
 As with all sprite-related images, `tileset.png` is arranged in 32 x 32 pixel tiles. The `x,y` in the `tileset.png` is therefore `32 * x, 32 * y` of the values defined in the sprite block.
 
+![Single](./data/materials.txt/settings/SpriteTypeSingle.png)
+
 Taken from `RoadCrossing` definition (which incorrectly stated `NumSprites 2` lol, fixed that):
 
 ```
@@ -43,6 +45,8 @@ Taken from `RoadCrossing` definition (which incorrectly stated `NumSprites 2` lo
 **`RandomList`**
 
 Two or more sprite blocks are defined, each depicting the top-left corner of a sprite in the `tileset.png`. The game then chooses a random sprite from the available sprite blocks.
+
+![RandomList](./data/materials.txt/settings/SpriteTypeRandomList.png)
 
 None of the materials that come with the game use this `SpriteType`, but here's what it would look like if they did:
 
