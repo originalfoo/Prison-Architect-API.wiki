@@ -35,9 +35,13 @@ When building `PerimeterWall`, the game will often automatically place `PavingSt
 
 ##See Also
 
-* [`Group`](Group) [`Wall`](Group)
-* [`BrickWall` (Material)](BrickWall \(Material\))
-* [`BurntWall` (Material)](BurntWall \(Material\))
-* [`ConcreteWall` (Material)](ConcreteWall \(Material\))
-* [`PavingStone` (Material)](PavingStone \(Material\))
-* [`Brick` (Consumable)](Brick \(Consumable\))
+* [Settings](materials.txt):
+  * [`Group`](Group) [`Wall`](Group)
+* [Materials](Materials):
+  * [`BrickWall`](BrickWall \(Material\))
+  * [`BurntWall`](BurntWall \(Material\))
+  * [`ConcreteWall`](ConcreteWall \(Material\))
+  * [`Fence`](Fence \(Material\))
+  * [`PavingStone`](PavingStone \(Material\))
+* [Consumables](Consumables):
+  * [`Brick`](Brick \(Consumable\))
