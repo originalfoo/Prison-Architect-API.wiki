@@ -35,7 +35,7 @@ _It is not currently possible to use `sprites.png` for the icons._
 
 ###Sprites
 
-Sprites define how the material will look when it is placed on the map.
+Sprites define how the foundation or material will look when it is placed on the map.
 
 To add or update foundation or material sprites, use [`data/`](data)[`tileset.png`](tileset.png)
 
