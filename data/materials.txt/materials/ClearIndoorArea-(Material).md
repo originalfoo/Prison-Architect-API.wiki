@@ -10,9 +10,13 @@ The `ClearIndoorArea` material is a command that removes all [Equipment](Equipme
 
 The following modding options are available...
 
+###Menus
+
+See [Materials - Menus](Materials#menus)
+
 ###`Material` Definition
 
-The settings of this material can be [changed](Materials) in [`data/`](data)[`materials.txt`](materials.txt)
+The settings of this material can be [changed](Materials#material-definitions) in [`data/`](data)[`materials.txt`](materials.txt)
 
 For reference, here are the default settings it uses:
 
@@ -25,7 +29,9 @@ For reference, here are the default settings it uses:
 
 `END`
 
-###[`data/`](data)[`scripts/`](scripts)
+###Scripting
+
+See [Materials - Scripting](Materials#scripting)
 
 Doesn't seem to be scriptable in any way.
 
