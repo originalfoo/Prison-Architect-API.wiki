@@ -13,7 +13,6 @@
 * [`Building`](Building \(Material\))
 * [`BuildingConcrete`](BuildingConcrete \(Material\))
 * [`BuildingFrame`](BuildingFrame \(Material\))
-* [`Roof !`](Roof \(Material\))
 
 **Fire Damage:**
 
@@ -26,6 +25,7 @@
 * [`ConcreteWall`](ConcreteWall \(Material\))
 * [`Fence`](Fence \(Material\))
 * [`PerimeterWall`](PerimeterWall \(Material\))
+* [`Roof !`](Roof \(Material\))
 
 **Indoor Floor**
 
