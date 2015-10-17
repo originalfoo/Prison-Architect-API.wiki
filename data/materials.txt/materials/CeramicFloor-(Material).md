@@ -29,5 +29,7 @@ Often used in canteens, kitchens, and areas relating to prison labour. Anywhere 
 
 ##See Also
 
-* [`WhiteTiles` (Material)](WhiteTiles \(Material\))
-* [`Brick` (Consumable)](Brick \(Consumable\))
+* [Materials](Materials):
+  * [`WhiteTiles`](WhiteTiles \(Material\))
+* [Consumables](Consumables):
+  * [`Brick`](Brick \(Consumable\))
