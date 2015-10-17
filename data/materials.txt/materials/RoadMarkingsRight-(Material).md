@@ -2,7 +2,7 @@
 
 [![Materials](./ui/toolbar/Materials.png)](Materials) ![RoadMarkingsRight](./ui/menus/materials/RoadMarkingsEdge.png)
 
-The `RoadMarkingsRight` material is a road texture used to depict the thin line along the right edge of a road. 
+The `RoadMarkingsRight` material is a road texture used to depict the thin line and curb along the right edge of a road. 
 
 ##Modding
 
