@@ -37,7 +37,7 @@ Add or replace materials using `BEGIN Material...` definition blocks within [`da
 
 Note: You can replace foundation definitions the same way, but you can't add new foundations.
 
-The following list includes all known applicable settings (bullet points are just for aesthetics don't include them in your definition). **Bold settings are mandatory**.
+A list of known settings is shown below (bullet points are just for aesthetics don't include them in your definition). **Bold settings are mandatory**.
 
 **`BEGIN Material`**
 
