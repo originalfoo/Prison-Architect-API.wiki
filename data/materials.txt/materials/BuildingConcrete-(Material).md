@@ -1,6 +1,6 @@
 ##Overview
 
-[![Foundations](./ui/toolbar/Foundations.png)](Materials)
+[![Foundations](./ui/toolbar/Foundations.png)](Materials)  ![BuildingConcrete](./ui/menus/materials/BuildingConcrete.png)
 
 The `BuildingConcrete` material defines the foundations for `ConcreteWall` buildings.
 
