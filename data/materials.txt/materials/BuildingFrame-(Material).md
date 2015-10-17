@@ -49,10 +49,12 @@ If there isn't a [door](Doors) or other gap in the walls, the building construct
 
 ##See Also
 
-* [`Building` (Material)](Building \(Material\)) - foundations
-* [`BuildingConcrete` (Material)](BuildingConcrete \(Material\)) - foundations
-* [`ConcreteFloor` (Material)](ConcreteFloor \(Material\))
-* [`BrickWall` (Material)](BrickWall \(Material\))
-* [`ConcreteWall` (Material)](ConcreteWall \(Material\))
-* [`Steel` (Consumable)](Steel \(Consumable\))
+* [Materials](Materials):
+	* [`Building`](Building \(Material\)) - foundations
+	* [`BuildingConcrete`](BuildingConcrete \(Material\)) - foundations
+	* [`ConcreteFloor`](ConcreteFloor \(Material\))
+	* [`BrickWall`](BrickWall \(Material\))
+	* [`ConcreteWall`](ConcreteWall \(Material\))
+* [Consumables](Consumables):
+	* [`Steel`](Steel \(Consumable\))
 * `Light` (Object)
