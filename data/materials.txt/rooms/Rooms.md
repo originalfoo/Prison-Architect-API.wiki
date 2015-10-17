@@ -67,7 +67,7 @@ _It is currently not possible to use `sprites.png` for room menu icons._
 
 ###Sprites
 
-_Room don't have sprites._
+_Rooms don't have sprites._
 
 Their area is automatically filled with a checkerboard pattern, and the room name is then overlaid on top. Both these things are hard-coded in the base game.
 
