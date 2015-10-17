@@ -14,6 +14,17 @@ For refernece here is the definition of this Room:
 
 * [`Name`](Name) ``
 
+* [`Capturable`](Capturable) `true`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`MinimumSize`](MinimumSize) `x 5` `y 5` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Enclosed`](Enclosed) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Indoor`](Indoor) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`Toilet`](Toilet \(Object\)) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`Bench`](Bench \(Object\)) `END`
+* `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`ShowerHead`](ShowerHead \(Object\)) `END`
+* `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`Drain`](Drain \(Object\)) `END`
+* `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`PhoneBooth`](PhoneBooth \(Object\)) `END`
+* `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`Bed`](Bed \(Object\)) `END`
+
 `END`
 
 ###Scripting
