@@ -45,7 +45,7 @@ Two or more sprite blocks are defined, each depicting the top-left corner of a s
 
 ![RandomList](./data/materials.txt/settings/SpriteTypeRandomList.png) ![RandomList Placed](./data/materials.txt/settings/SpriteTypeRandomList_Placed.png)
 
-Note: The positions depicted above aren't important, you can place the tiles anywhere in the `tileset.png`; I just used those positions to make it easier to place the arrows on the diagram :P
+_Note: The positions depicted above aren't important, I just used those positions to make it easier to place the arrows on the diagram :P_
 
 ```
     SpriteType RandomList  
