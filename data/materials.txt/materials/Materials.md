@@ -12,6 +12,7 @@ A list of all foundations and materials from the base game can be found in the s
 [![BuildingConcrete](./ui/menus/materials/BuildingConcrete.png)](BuildingConcrete \(Material\)) 
 [![BuildingFrame](./ui/menus/materials/BuildingFrame.png)](BuildingFrame \(Material\)) 
 [![BurntFloor](./ui/menus/materials/BurntFloor.png)](BurntFloor \(Material\)) 
+[![BurntWall](./ui/menus/materials/BurntWall.png)](BurntWall \(Material\)) 
 [![BrickWall](./ui/menus/materials/BrickWall.png)](BrickWall \(Material\)) 
 [![ConcreteWall](./ui/menus/materials/ConcreteWall.png)](ConcreteWall \(Material\)) 
 [![Fence](./ui/menus/materials/Fence.png)](Fence \(Material\)) 
