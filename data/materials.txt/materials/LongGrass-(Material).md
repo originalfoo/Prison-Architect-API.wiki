@@ -26,6 +26,10 @@ For reference, here is the default definition for this material:
 
 `END`
 
+##Example Mods
+
+* [Long Grass mod](http://steamcommunity.com/sharedfiles/filedetails/?id=536615313) - Adds long grass, which is locally sourced from nearby parks and can be used to give your incarceration facility that un-tended, wild look to match the quality of your inmates.
+
 ##Notes
 
 The hairy uncle of `Grass`.
