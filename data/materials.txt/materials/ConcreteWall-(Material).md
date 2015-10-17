@@ -50,9 +50,12 @@ A `ConcreteWall` is automatically constructed around completed `BuildingConcrete
 
 ##See Also
 
-* [`Group`](Group) [`Wall`](Group)
-* [`BuildingConcrete` (Material)](BuildingConcrete \(Material\))
-* [`BrickWall` (Material)](BrickWall \(Material\))
-* [`PerimeterWall` (Material)](PerimeterWall \(Material\))
-* [`BurntWall` (Material)](BurntWall \(Material\))
-* [`Brick` (Consumable)](Brick \(Consumable\))
+* [Settings](materials.txt):
+  * [`Group`](Group) [`Wall`](Group)
+* [Materials](Materials):
+  * [`BuildingConcrete`](BuildingConcrete \(Material\))
+  * [`BrickWall`](BrickWall \(Material\))
+  * [`PerimeterWall`](PerimeterWall \(Material\))
+  * [`BurntWall`](BurntWall \(Material\))
+* [Consumables](Consumables):
+  * [`Brick`](Brick \(Consumable\))
