@@ -31,7 +31,7 @@ Single `Sprite0` block is used to define top-left corner of the sprite, and that
 
 As with all sprite-related images, `tileset.png` is arranged in 32 x 32 pixel tiles. The `x,y` in the `tileset.png` is therefore `32 * x, 32 * y` of the values defined in the sprite block.
 
-![Single](./data/materials.txt/settings/SpriteTypeSingle.png)
+![Single](./data/materials.txt/settings/SpriteTypeSingle.png) ![Single Placed](./data/materials.txt/settings/SpriteTypeSingle_Placed.png)
 
 Taken from `RoadCrossing` definition (which incorrectly stated `NumSprites 2` lol, fixed that):
 
