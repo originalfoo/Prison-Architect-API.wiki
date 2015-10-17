@@ -36,7 +36,8 @@ The `ObjectRequired` causes deliveries of `Brick` to be made, possibly to ensure
 
 ##See Also
 
-* [`Group`](Group) [`Wall`](Group) ?
+* [Settings](materials.txt):
+  * [`Group`](Group) [`Wall`](Group) ?
 * [Materials](Materials):
   * [`BurntFloor`](BurntFloor \(Material\))
 * [Consumables](Consumables):
