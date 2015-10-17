@@ -6,6 +6,8 @@ Rooms are used to designate areas of your prison for a specific purpose.
 
 A list of all rooms in the base game can be found in the sidebar.
 
+[![Intake](./ui/menus/rooms/Intake.png)](Intake \(Room\))
+
 ##Modding
 
 The following modding options are available...
