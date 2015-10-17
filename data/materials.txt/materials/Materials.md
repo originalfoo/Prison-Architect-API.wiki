@@ -65,7 +65,7 @@ It's not currently possible to script the actual foundations or materials themse
 **[`data/`](data)[`scripts/`](scripts)**
 
 * Find adjacent walls using [`.Walls`](obj.Walls).
-* Determine the foundation or material at any given map location using [`Object.GetMaterial()`].
+* Determine the foundation or material at any given map location using [`Object.GetMaterial()`](Object.GetMaterial\(\)).
 * [Entities](Entities) respect the `BlockMovement` setting.
 * [Vehicles](Vehicles) seem to ignore the `BlockMovement` setting.
 
