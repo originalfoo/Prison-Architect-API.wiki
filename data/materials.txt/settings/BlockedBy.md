@@ -19,9 +19,13 @@ Where `<group>` is any valid [`Group`](Group) used in `materials.txt`:
 * `UtilityStation`
 * `Wall`
 
-If no `BlockedBy` settings are defined, your item defaults to not being blocked by anything.
+If no `BlockedBy` settings are defined, the item can be placed anywhere, except...
 
-> There was also an additional group which seems to have been removed (from the game's `materials.txt` anyway) sometime between Alpha 34 and the initial 1.0 release:
+* [Road (Material)](Road \(Material\)) - [Statics](Statics) and [Utilities](Utilities) can't be placed on roads unless they have the [`Properties`] [`CanPlaceOnRoad`] setting
+* [Water (Material)](Water \(Material\)) (as in lakes) - nothing can be placed on or move on lakes. Ever.
+* Map border - nothing can be placed on the map border, although entities seem able to walk on it
+
+> An additional group seems to have been remove sometime between Alpha 35 and 1.0:
 >
 > * `MustBeOutdoors` - required that the object had to be outdoors
 >
@@ -39,11 +43,16 @@ Most objects are blocked by `Wall`, `StaticObject` and `UtilityStation` groups, 
 
 ##Notes
 
-In the case of [Entities](Entities), `BlockedBy` restricts their placement and movement. For all other object types, `BlockedBy` only affects placement.
+For [Entities](Entities), `BlockedBy` restricts their placement _and_ movement. For all other object types, `BlockedBy` only affects placement.
 
-Items with [`RenderDepth`](RenderDepth) `3` are not usually blocked by `StaticObject` but are blocked by `UtilityStation` and `Wall`.
+[Vehicles](Vehicles) seem to completely ignore the `BlockedBy` setting. They're driving down that road no matter what, unless a [`RoadGate` (Door)](RoadGate \(Door\)) stops them.
 
-###[`data/`](data)[`scripts/`](scripts)
+In the base game:
+
+* [Objects](Objects) with [`RenderDepth`](RenderDepth) `3` or above are not usually blocked by `StaticObject` but are blocked by `UtilityStation` and `Wall`.
+* The [`PowerStation`](PowerStation \(Utility\)) and [`WaterPumpStation`](WaterPumpStation \(Utility\)) are blocked by all [groups](Group).
+
+**[`data/`](data)[`scripts/`](scripts)**
 
 When spawning items with [`Object.Spawn()`](Object.Spawn\(\)), or changing [`.Pos`](obj.Pos), the `BlockedBy` settings are completely ignored. However, when using [`.NavigateTo()`](obj.NavigateTo\(\)) or [`.PlayerOrderPos`](obj.PlayerOrderPos), the normal restrictions apply.
 
@@ -52,4 +61,8 @@ Tip: Scripts can search for certain collections of object (see [`.GetNearbyObjec
 ##See Also
 
 * [`Group`](Group)
-* [`Properties`](Properties) [`BlockMovement`](BlockMovement)
+* [Materials](Materials):
+  * [`Properties`](Properties) [`BlockMovement`](BlockMovement)
+* [Rooms](Rooms):
+  * [`Requirement`](Requirement) [`Indoor`](Indoor)
+  * [`Requirement`](Requirement) [`Outdoor`](Outdoor)
