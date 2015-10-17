@@ -1,6 +1,6 @@
 ##Overview
 
-[![Foundations](./ui/toolbar/Foundations.png)](Materials)
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) ![BurntWall](./ui/menus/materials/BurntWall.png)
 
 The `BurntWall` material is is a special kind of wall that is automatically overlaid on walls that have suffered prolonged exposure to `Fire`. 
 
