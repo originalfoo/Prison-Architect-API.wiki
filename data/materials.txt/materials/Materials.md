@@ -16,7 +16,7 @@ The following modding options are available...
 
 _It is not currently possible to add materials to the "Foundations" menu (it's hard-coded in the base game)._
 
-You can, however, add materials to the "Materials" menu. To do so you will need have at least the following settings in the material's definition block (see later):
+To add a material to the "Materials" menu, ensure it has the following settings in its definition block (see later):
 
 * [`Name`](Name) `<materialId>`
 * [`ConstructionTime`](ConstructionTime) `<number>` - must be `0` or above (`-1` hides from menu)
@@ -27,9 +27,9 @@ Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 
 To add or update icons in the "Foundations" or "Materials" menus, use [`data/`](data)[`tileset.png`](tileset.png)
 
-The menu icon is then defined by the [`Sprite0`](SpriteN) setting in the material's definition block.
+The icon is set by the [`Sprite0`](SpriteN) setting in the materials' definition block.
 
-_It is not currently possible to use `sprites.png` for the menu icons._
+_It is not currently possible to use `sprites.png` for the icons._
 
 ###`Material` Definitions
 
@@ -37,7 +37,7 @@ Add or replace materials using `BEGIN Material...` definition blocks within [`da
 
 Note: You can replace foundation definitions the same way, but you can't add new foundations.
 
-The following list includes all known settings applicable to Materials. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, everything else is optional.
+The following list includes all known applicable settings (bullet points are just for aesthetics don't include them in your definition). **Bold settings are mandatory**.
 
 **`BEGIN Material`**
 
