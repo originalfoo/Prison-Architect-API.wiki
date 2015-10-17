@@ -60,7 +60,7 @@
 * [`.CellId`](obj.CellId)
 * [`.CellIdTimer`](obj.CellIdTimer)
 * [`.CloseTimer`](obj.CloseTimer)
-* [`.Connections`](obj.Connections) /!\\
+* [`.Connections`](obj.Connections) :warning:
 * [`.Contents`](obj.Contents)
 * [`.CutsceneActor`](obj.CutsceneActor)
 * [`.Damage`](obj.Damage)
@@ -69,7 +69,7 @@
 * [`.Energy`](obj.Energy)
 * [`.Equipment`](obj.Equipment)
 * [`.Entity`](obj.Entity)
-* [`.ExternalPower`](obj.ExternalPower) /!\\
+* [`.ExternalPower`](obj.ExternalPower) :warning:
 * [`.FailedToFindCell`](obj.FailedToFindCell)
 * [`.FeedJobId`](obj.FeedJobId)
 * [`.FollowerId`](obj.FollowerId)
@@ -95,7 +95,7 @@
 * [`.Name`](obj.Name)
 * [`.Needs`](obj.Needs)
 * [`.Office`](obj.Office)
-* [`.On`](obj.On) /!\\
+* [`.On`](obj.On) :warning:
 * [`.Open`](obj.Open)
 * [`.OpenDir`](obj.OpenDir)
 * [`.OpenOnTrigger`](obj.OpenOnTrigger)
@@ -107,7 +107,7 @@
 * [`.PermitPlayerControl`](obj.PermitPlayerControl)
 * [`.PlayerOrderPos`](obj.PlayerOrderPos)
 * [`.Pos`](obj.Pos)
-* [`.Powered`](obj.Powered) /!\\
+* [`.Powered`](obj.Powered) :warning:
 * [`.Prisoner`](Pobj.risoner)
 * [`.Quantity`](obj.Quantity)
 * [`.ReloadTimer`](obj.ReloadTimer)
@@ -138,5 +138,5 @@
 * [`.Walls`](obj.Walls)
 * [`.WatchingFight`](obj.WatchingFight)
 * [`.Weight`](obj.Weight)
-* [`.Wired`](obj.Wired) /!\\
-* [`.WorldObject`](obj.WorldObject) /!\\
+* [`.Wired`](obj.Wired) :warning:
+* [`.WorldObject`](obj.WorldObject)
