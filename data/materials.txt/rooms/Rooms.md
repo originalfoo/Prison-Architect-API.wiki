@@ -40,7 +40,7 @@ A list of known settings (and common values, where applicable) is shown below (b
 
 * **[`Name`](Name) `<roomId>`**
 * [`Capturable`](Capturable) `true|false`
-* `BEGIN` [`Requirement`](Requirement) `Type` [`MinimumSize`](MinimumSize) `x <x>` `y <y>` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`MinimumSize`](MinimumSize) `x <tiles>` `y <tiles>` `END`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Enclosed`](Enclosed) `END`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Secure`](Secure) `END`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Indoor`](Indoor) `END`
@@ -57,11 +57,15 @@ A list of known settings (and common values, where applicable) is shown below (b
 
 ###Scripting
 
-You can get room-related information from [Objects](Objects) (and sub-categories of object) via [`data/`](data)[`scripts/`](scripts). For more information, see the detailed room pages listed in the sidebar.
+It's not currently possible to script the actual rooms themselves.
 
-todo: grants script
+**[`data/`](data)[`scripts/`](scripts)**
 
-todo: campaign script
+[Objects], regardless of subcategory, can retrieve some information about rooms. Room-specific information can be found via the links in the sidebar.
+
+**todo: grants.lua**
+
+**todo: campaign script**
 
 ##See Also
 
