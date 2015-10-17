@@ -45,14 +45,14 @@ Two or more sprite blocks are defined, each depicting the top-left corner of a s
 
 ![RandomList](./data/materials.txt/settings/SpriteTypeRandomList.png) ![RandomList Placed](./data/materials.txt/settings/SpriteTypeRandomList_Placed.png)
 
+Note: The positions depicted above aren't important, you can place the tiles anywhere in the `tileset.png`; I used used those positions to make it easier to place the arrows on the diagram :P
+
 ```
     SpriteType RandomList  
     NumSprites 2  
     BEGIN Sprite0  x 1  y 1  END
     BEGIN Sprite1  x 2  y 2  END
 ```
-
-> It's similar to how `SpriteVariants` setting works in [`Object`](Objects) definition blocks.
 
 **`RandomArea`**
 
