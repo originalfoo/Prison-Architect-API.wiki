@@ -33,11 +33,12 @@ A `BrickWall` is automatically constructed around completed `Building` foundatio
 
 ##See Also
 
-* [`Group`](Group) [`Wall`](Group)
+* [Settings](materials.txt):
+  * [`Group`](Group) [`Wall`](Group) ?
 * [Materials](Materials):
-	* [`Building`](Building \(Material\))
-	* [`ConcreteWall`](ConcreteWall \(Material\))
-	* [`PerimeterWall`](PerimeterWall \(Material\))
-	* [`BurntWall`](BurntWall \(Material\))
+  * [`Building`](Building \(Material\))
+  * [`ConcreteWall`](ConcreteWall \(Material\))
+  * [`PerimeterWall`](PerimeterWall \(Material\))
+  * [`BurntWall`](BurntWall \(Material\))
 * [Consumables](Consumables):
   * [`Brick`](Brick \(Consumable\))
