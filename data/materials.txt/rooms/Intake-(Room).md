@@ -30,7 +30,7 @@ It's not currently possible to script the actual rooms themselves.
 * [`.Cell`](obj.Cell)
 * [`.CellId`](obj.CellId)
 * [`.CellIdTimer`](obj.CellIdTimer)
-* [`.FailedToFindCell`](obj.FailedToFindCell
+* [`.FailedToFindCell`](obj.FailedToFindCell)
 * [`.Hidden`](obj.Hidden)
 * [`.IsNewIntake`](obj.IsNewIntake)
 * [`.Naked`](obj.Naked)
