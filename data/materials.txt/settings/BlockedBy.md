@@ -21,7 +21,7 @@ Where `<group>` is any valid [`Group`](Group) used in `materials.txt`:
 
 If no `BlockedBy` settings are defined, the item can be placed anywhere, except...
 
-* [Road (Material)](Road \(Material\)) - [Statics](Statics) and [Utilities](Utilities) can't be placed on roads unless they have the [`Properties`] [`CanPlaceOnRoad`] setting
+* [Road (Material)](Road \(Material\)) - [Statics](Statics) and [Utilities](Utilities) can't be placed on roads unless they have the [`Properties`](Properties) [`CanPlaceOnRoad`](CanPlaceOnRoad) setting
 * [Water (Material)](Water \(Material\)) (as in lakes) - nothing can be placed on or move on lakes. Ever.
 * Map border - nothing can be placed on the map border, although entities seem able to walk on it
 
