@@ -64,7 +64,10 @@ It's not currently possible to script the actual foundations or materials themse
 
 **[`data/`](data)[`scripts/`](scripts)**
 
-[Object](Objects) [scripts](scripts) can find adjacent walls using [`.Walls`](obj.Walls). They can also determine the type of foundation or material at any given location using the [`Object.GetMaterial()`] function. [Entities](Entities) will respect the `BlockMovement` setting of foundations and materials when moving around the map. [Vehicles](Vehicles), on the other hand, seem to ignore the `BlockedBy` setting.
+* Find adjacent walls using [`.Walls`](obj.Walls).
+* Determine the foundation or material at any given map location using [`Object.GetMaterial()`].
+* [Entities](Entities) respect the `BlockMovement` setting.
+* [Vehicles](Vehicles) seem to ignore the `BlockMovement` setting.
 
 **todo: grants.lua**
 
