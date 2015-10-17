@@ -2,7 +2,7 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![HoldingCell](./ui/menus/rooms/HoldingCell.png)
 
-The `HoldingCell` room ... 
+The `HoldingCell` room provides temporary accommodation for prisoners who don't yet have their own cell. 
 
 ##Modding
 
@@ -23,12 +23,24 @@ It's not currently possible to script the actual rooms themselves.
 **[`data/`](data)[`scripts/`](scripts)**
 
 * [`.AssignedRoom`](obj.AssignedRoom)
-* [`.Walls`](obj.Walls)
+* [`.Cell`](obj.Cell)
+* [`.CellId`](obj.CellId)
+* [`.CellIdTimer`](obj.CellIdTimer)
+* [`.FailedToFindCell`](obj.FailedToFindCell)
+* [`.Hidden`](obj.Hidden)
+* [`.IsNewIntake`](obj.IsNewIntake)
+* [`.Naked`](obj.Naked)
+* [`.RequiredCellType`](obj.RequiredCellType)
+* [`.Shackled`](obj.Shackled)
+* [`.TimeOfLastMisconduct`](obj.TimeOfLastMisconduct)
 
 ##Notes
 
-...
+[`Prisoner` entities](Prisoner \(Entity\)) are brought to the `HoldingCell` whenever there isn't an available cell for them to live in (see [`.FailedToFindCell`](obj.FailedToFindCell) for more info). Most commonly, this is occurs for new intakes who have just come from the [`Intake` room](Intake \(Room\)).
+
+The primary disadvantage of a `HoldingCell` is that it increases, rather than decreases, the [`.Needs.Privacy`](obj.Needs) of the prisoner. Apart from that downside, if you provide a `Bed` and other items usually found in a well-equipped [`Cell` room](Cell \(Room\)) then the holding cell is perfectly good shared accommodation.
 
 ##See Also
 
-* [`` (Room)]( \(Room\))
+* [Rooms](Rooms):
+  * [`Solitary`](Solitary \(Room\))
