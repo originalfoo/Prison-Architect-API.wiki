@@ -2,7 +2,11 @@
 
 ##Overview
 
+[![Prisoner](./ui/menus/staff/Prisoner.png)](Prisoner \(Entity\))
+
 This property defines the personal bank balance of a [`Prisoner` entity](Prisoner \(Entity\)).
+
+![obj.AvailableMoney](./data/scripts/obj.AvailableMoney.png)
 
 ##Syntax
 
