@@ -13,4 +13,4 @@ When used within [`data/`](data)[`scripts/`](scripts), it provides just two meth
 
 * [`data/`](data)[`scripts/`](scripts):
   * [Script Debugger](scripts#debugging)
-  * [`Update()`](Update() \(Event\))
+  * [`Update()`](Update\(\))
