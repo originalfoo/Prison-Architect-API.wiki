@@ -41,15 +41,15 @@ It's not currently possible to script the actual rooms themselves.
 * [`.IsNewIntake`](obj.IsNewIntake)
 * [`.Naked`](obj.Naked)
 * [`.Needs](obj.Needs):
-  * `.Hygiene`
   * `.Bladder`
   * `.Bowel`
-  * `.Sleep`
-  * `.Family`
-  * `.Comfort`
-  * `.Privacy`
-  * `.Freedom`
   * `.Clothing`
+  * `.Comfort`
+  * `.Family`
+  * `.Freedom`
+  * `.Hygiene`
+  * `.Privacy`
+  * `.Sleep`
 * [`.RequiredCellType`](obj.RequiredCellType)
 * [`.Shackled`](obj.Shackled)
 * [`.TimeOfLastMisconduct`](obj.TimeOfLastMisconduct)
@@ -67,4 +67,7 @@ While `Shower` objects can be put in a holding cell, it wastes valuable accommod
 ##See Also
 
 * [Rooms](Rooms):
+  * [`Deliveries`](Deliveries \(Room\)) - new `PrisonerUniform` consumables delivered here
+  * [`Laundry`](Laundry \(Room\)) - existing `PrisonerUniform` consumables come from here
   * [`Solitary`](Solitary \(Room\))
+  * [`SuperiorCell`](SuperiorCell \(Room\))
