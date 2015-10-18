@@ -83,3 +83,7 @@ If the `Prisoner` is determined to escape, they may start digging an escape `Tun
   * [`Laundry`](Laundry \(Room\)) - existing `PrisonerUniform` consumables come from here
   * [`Solitary`](Solitary \(Room\))
   * [`SuperiorCell`](SuperiorCell \(Room\))
+* Other Sites:
+  * [DevWiki](http://devwiki.introversion.co.uk/pa/index.php/Cell)
+  * [Prison Architect Wikia](http://prison-architect.wikia.com/wiki/Cell)
+    * [Cell Quality](http://prison-architect.wikia.com/wiki/Cell_Quality)
