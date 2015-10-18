@@ -8,7 +8,7 @@ The `Intake` room (known in-game as "Reception") is where new prisoners are take
 
 See [Rooms - Modding](Rooms#modding) for details on how to change menu, icon, sprites and settings.
 
-For refernece here is the definition of this Room:
+For referenece here is the definition of this Room:
 
 `BEGIN Room`
 
