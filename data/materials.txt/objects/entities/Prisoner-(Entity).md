@@ -1,6 +1,6 @@
 ##Overview
 
-![Prisoner](./ui/toolbar/menus/prisoners/Prisoner.png)
+![Prisoner](./ui/menus/staff/Prisoner.png)
 
 Represents a prisoner, and has a vast array of properties.
 
