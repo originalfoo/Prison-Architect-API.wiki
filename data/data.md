@@ -29,7 +29,7 @@ These files will _replace_ their `main.dat` counterparts:
 * `dsp-effects.txt`
 * `.png` files (except `sprites.png`)
 * `.bmp` files
-* `.spritebank` files
+* [`.spritebank`](.spritebank) files
 * `.prison` files
 * `.lua` files
 
