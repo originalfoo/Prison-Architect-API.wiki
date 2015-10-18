@@ -6,5 +6,5 @@ It is assumed this property contains information pertaining to any current rotat
 
 ##See Also
 
-* [.Or](obj.Or)
-* [.ApplyVelocity()](obj.ApplyVelocity\(\))
+* [`.Or`](obj.Or)
+* [`.ApplyVelocity()`](obj.ApplyVelocity\(\))
