@@ -23,8 +23,8 @@ It's not currently possible to script the actual rooms themselves.
 
 **[`data/`](data)[`scripts/`](scripts)**
 
-* [.Naked](obj.Naked)
-* [.Needs.Hygiene](obj.Needs)
+* [`.Naked`](obj.Naked)
+* [`.Needs.Hygiene`](obj.Needs)
 
 ##Notes
 
