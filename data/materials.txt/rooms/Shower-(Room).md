@@ -37,5 +37,8 @@ The "Hygiene" need is primarily increased by sleeping, so `Shower` rooms should 
 * [Rooms](Rooms):
   * [`HoldingCell`](HoldingCell \(Room\))
 * [Consumables](Consumables):
-  * [`LargePipe`](LargePipe \(Consumables\))
-  * [`SmallPipe`](SmallPipe \(Consumables\))
+  * [`LargePipe`](LargePipe \(Consumable\))
+  * [`SmallPipe`](SmallPipe \(Consumable\))
+* [Materials](Materials):
+  * [`CeramicFloor`](CeramicFloor \(Material\))
+  * [`WhiteTiles`](WhiteTiles \(Material\))
