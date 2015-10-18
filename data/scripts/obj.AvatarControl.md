@@ -6,7 +6,7 @@
 
 [![Avatar](./ui/menus/staff/Avatar.png)](Avatar \(Entity\)) [![Prisoner](./ui/menus/staff/Prisoner.png)](Prisoner \(Entity\))
 
-In escape mode, this property of `Prisoner` and `Avatar` entity objects indicates whether the can or is controlling them (not sure which yet).
+In escape mode, this property of `Prisoner` and `Avatar` entity objects indicates whether the player can or is controlling them (not sure which yet).
 
 ##Syntax
 
