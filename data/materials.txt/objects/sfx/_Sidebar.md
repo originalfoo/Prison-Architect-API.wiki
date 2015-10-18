@@ -17,3 +17,7 @@
 
 * [`.PlayerOrderPos`](obj.PlayerOrderPos)
 * [`.Sound()`](obj.Sound`(`))
+
+**Other Finds:**
+
+* [`Collectable`](Collectable \(Special Effect\)) :warning:
