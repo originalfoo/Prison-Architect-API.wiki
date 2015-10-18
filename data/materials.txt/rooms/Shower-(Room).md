@@ -17,6 +17,8 @@ For refernece here is the definition of this Room:
 * `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`Drain`](Drain \(Object\)) `END`
 `END`
 
+`END`
+
 ###Scripting
 
 It's not currently possible to script the actual rooms themselves.
