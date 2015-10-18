@@ -70,13 +70,13 @@ Prisoner entities expose the following [Properties](Object Properties):
 * [`.Hidden`](obj.Hidden)
 * [`.Hostage`](obj.Hostage)
 * [`.Id`](obj.Id)
-* - [`.IsExternalTeacher`] - always `false` for prisoners, obviously
+* - [`.IsExternalTeacher`](obj.IsExternalTeacher) - always `false` for prisoners, obviously
 * [`.IsNewIntake`](obj.IsNewIntake)
 * [`.JobId`](obj.JobId)
 * [`.LastAte`](obj.LastAte)
 * [`.LastTreated`](obj.LastTreated)
 * [`.LastVisitors`](obj.LastVisitors)
-* [`.LeavingMap`]
+* [`.LeavingMap`](obj.LeavingMap)
 * [`.Loaded`](obj.Loaded)
 * - [`.Locked`](obj.Locked) - isn't this door-specific?
 * [`.Misbehaviour`](obj.Misbehaviour)
