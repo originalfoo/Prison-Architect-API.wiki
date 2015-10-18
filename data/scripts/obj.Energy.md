@@ -24,7 +24,7 @@ Where `<number>` is an integer in the range `0` to `100`:
 ##Example
 
 ```lua
--- give nearby Guard full energy
+-- give nearby Guard entities full energy
 
 -- shortcuts:
 local find = this.GetNearbyObjects
