@@ -4,7 +4,7 @@
 
 ##Overview
 
-[![Avatar](./ui/menus/staff/Avatar.png)][Avatar] [![Prisoner](./ui/menus/staff/Prisoner.png)][Prisoner]
+[![Avatar](./ui/menus/staff/Avatar.png)](Avatar) [![Prisoner](./ui/menus/staff/Prisoner.png)](Prisoner)
 
 In escape mode, this property of `Prisoner` and `Avatar` entity objects indicates whether the can or is controlling them (not sure which yet).
 
