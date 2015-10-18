@@ -2,7 +2,7 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![SuperiorCell](./ui/menus/rooms/SuperiorCell.png)
 
-The `SuperiorCell` room provides superior long-term accommodation for prisoners, just like the room you are sitting in now. 
+The `SuperiorCell` room provides superior long-term accommodation for prisoners. Just like the room you are sitting in now. 
 
 ##Modding
 
