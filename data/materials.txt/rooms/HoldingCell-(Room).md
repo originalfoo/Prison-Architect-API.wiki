@@ -40,6 +40,16 @@ It's not currently possible to script the actual rooms themselves.
 * [`.Hidden`](obj.Hidden)
 * [`.IsNewIntake`](obj.IsNewIntake)
 * [`.Naked`](obj.Naked)
+* [`.Needs](obj.Needs):
+  * `.Hygiene`
+  * `.Bladder`
+  * `.Bowel`
+  * `.Sleep`
+  * `.Family`
+  * `.Comfort`
+  * `.Privacy`
+  * `.Freedom`
+  * `.Clothing`
 * [`.RequiredCellType`](obj.RequiredCellType)
 * [`.Shackled`](obj.Shackled)
 * [`.TimeOfLastMisconduct`](obj.TimeOfLastMisconduct)
@@ -49,6 +59,8 @@ It's not currently possible to script the actual rooms themselves.
 [`Prisoner` entities](Prisoner \(Entity\)) are brought to the `HoldingCell` whenever there isn't an available cell for them to live in (see [`.FailedToFindCell`](obj.FailedToFindCell) for more info). Most commonly, this is occurs for new intakes who have just come from the [`Intake` room](Intake \(Room\)).
 
 The primary disadvantage of a `HoldingCell` is that it increases, rather than decreases, the [`.Needs.Privacy`](obj.Needs) of the prisoner. Apart from that downside, if you provide a `Bed` and other items usually found in a well-equipped [`Cell` room](Cell \(Room\)) then the holding cell is perfectly good shared accommodation.
+
+If `Bed` statics are placed in the `HoldingCell` then each bed will require a [`PrisonerUniform` consumable](PrisonerUniform \(Consumable\)) per day (only if a `Prisoner` entity is likely to be sleeping in it that night).
 
 While `Shower` objects can be put in a holding cell, it wastes valuable accommodation space. Assuming you have a "Shower" regime slot, it's best to create a dedicated [`Shower` room](Shower \(Room\)) next to the `HoldingCell`, allowing you to cram more prisoners in to the `HoldingCell` as a result.
 
