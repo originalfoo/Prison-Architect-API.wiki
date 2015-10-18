@@ -1,5 +1,7 @@
 ##Overview
 
+![Collectable](./ui/menus/objects/Collectable.png)
+
 The `Collectable` is an object that randomly spawns in the centre of a map when starting a new prison.
 
 ##Modding
