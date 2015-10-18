@@ -2,6 +2,8 @@
 
 ##Overview
 
+![Avatar](./ui/menus/staff/Avatar.png)
+
 Represents the player's character in escape mode games.
 
 ##Modding
