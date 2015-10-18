@@ -40,7 +40,7 @@ It's not currently possible to script the actual rooms themselves.
 * [`.Hidden`](obj.Hidden)
 * [`.IsNewIntake`](obj.IsNewIntake)
 * [`.Naked`](obj.Naked)
-* [`.Needs](obj.Needs):
+* [`.Needs`](obj.Needs):
   * `.Bladder`
   * `.Bowel`
   * `.Clothing`
