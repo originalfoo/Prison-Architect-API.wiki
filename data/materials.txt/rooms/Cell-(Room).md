@@ -12,7 +12,7 @@ For reference here is the definition of this Room:
 
 `BEGIN Room`
 
-* [`Name`](Name) `HoldingCell`
+* [`Name`](Name) `Cell`
 * [`Capturable`](Capturable) `true`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`MinimumSize`](MinimumSize) `x 2` `y 3` `END`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Enclosed`](Enclosed) `END`
