@@ -74,7 +74,7 @@ The `Bed` statics will require a [`PrisonerUniform` consumable](PrisonerUniform 
 
 If a prisoner is on "Lockdown" then [`Guard` entities](Guard \(Entity\)) will deliver food to them to reduce their `.Needs.Food`.
 
-If the `Prisoner` is determined to escape, they may start digging an escape `Tunnel` underneath the `Toilet` in their `Cell`. To detect the `Tunnel`, `Guard` entities will need to search the room, and ideally specifically search the `Toilet`, or alternatively a `Dog` will need to detect it while on [`.Patrol`](obj.Patrol).
+If the `Prisoner` is determined to escape, they may start digging an escape `Tunnel` underneath the `Toilet` in their `Cell`. To detect the `Tunnel`, `Guard` entities will need to search the room, and ideally specifically search the `Toilet`, or alternatively a [`Dog`](Dog \(Entity\)) will need to detect it while on [`.Patrol`](obj.Patrol). The exposed `Tunnel` can then be removed using the [`RemoveTunnels` command](RemoveTunnels \(Material\)),
 
 ##See Also
 
