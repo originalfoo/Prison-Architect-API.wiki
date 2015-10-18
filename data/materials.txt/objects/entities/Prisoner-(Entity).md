@@ -38,46 +38,75 @@ They can perform a wide range of tasks including working, fighting, satisfying n
 Prisoner entities expose the following [Properties](Object Properties):
 
 * [`.Age`](obj.Age)
+* [`AiSetTarget`](obj.AiSetTarget)
+* [`.AiWalkSpeed`](obj.AiWalkSpeed)
 * [`.AnimateRotation`](obj.AnimateRotation)
 * [`.AnimateVelocity`](obj.AnimateVelocity)
 * [`.Attacker`](obj.Attacker)
+* [`.AttackTimer`](obj.AttackTimer)
+* [`.AvailableMoney`](obj.AvailableMoney)
 * [`.AvatarControl`](obj.AvatarControl) - only in escape mode
-* - [`.BodyArmour`](obj.BodyArmour) - possibly only guard staff?
 * [`.BoilingPoint`](obj.BoilingPoint)
+* [`.BookInCell`](obj.BookInCell)
 * [`.Carried`](obj.Carried)
 * [`.CarrierId`](obj.CarrierId)
 * [`.Carrying`](obj.Carrying)
+* [`.CarryingBook`](obj.CarryingBook)
 * [`.Category`](obj.Category)
 * [`.CellId`](obj.CellId)
 * [`.CellIdTimer`](obj.CellIdTimer)
+* [`.CutsceneActor`](obj.CutsceneActor)
 * [`.Damage`](obj.Damage)
 * [`.Dest`](obj.Dest)
-* - [`.Energy`](obj.Energy) - possibly only guard staff?
+* [`.Energy`](obj.Energy)
+* [`.Entity`](obj.Entity)
 * [`.Equipment`](obj.Equipment)
+* [`.FailedToFindCell`](obj.FailedToFindCell)
+* [`.FeedJobId`](obj.FeedJobId)
 * [`.FollowerId`](obj.FollowerId)
 * [`.Gang`](obj.Gang)
+* - [`.Garbage`](obj.Garbage) - wat?!
+* [`.HealingJobId`](obj.HealingJobId)
+* [`.Hidden`](obj.Hidden)
+* [`.Hostage`](obj.Hostage)
 * [`.Id`](obj.Id)
+* - [`.IsExternalTeacher`] - always `false` for prisoners, obviously
+* [`.IsNewIntake`](obj.IsNewIntake)
 * [`.JobId`](obj.JobId)
+* [`.LastAte`](obj.LastAte)
+* [`.LastTreated`](obj.LastTreated)
+* [`.LastVisitors`](obj.LastVisitors)
+* [`.LeavingMap`]
+* [`.Loaded`](obj.Loaded)
+* - [`.Locked`](obj.Locked) - isn't this door-specific?
 * [`.Misbehaviour`](obj.Misbehaviour)
+* [`.Naked`](obj.Naked)
 * [`.Name`](obj.Name)
 * [`.Needs`](obj.Needs)
 * [`.Or`](obj.Or)
-* - [`.Patrol`](obj.Patrol) - possibly only guard staff?
+* [`.PermitPlayerControl`](obj.PermitPlayerControl)
 * [`.PlayerOrderPos`](obj.PlayerOrderPos)
 * [`.Pos`](obj.Pos)
-* - [`.RestState`](obj.RestState) - possibly only guard staff?
+* [`.Prisoner`](obj.Prisoner) - always `true` for prisoners
+* [`.ReloadTimer`](obj.ReloadTimer)
+* [`.RequiredCellType`](obj.RequiredCellType)
+* [`.RestState`](obj.RestState)
+* [`.Shackled`](obj.Shackled)
 * - [`.Slot0..7`](obj.Slot0..7) - unreliable on entities (can crash game)
+* [`.SnitchTimer`](obj.SnitchTimer)
 * - [`.Station`](obj.Station) - possibly only guard staff?
 * [`.StatusEffects`](obj.StatusEffects)
 * [`.SubType`](obj.SubType)
 * [`.TargetObject`](obj.TargetObject)
 * [`.Timer`](obj.Timer)
+* [`.TimeOfLastMisconduct`](obj.TimeOfLastMisconduct)
 * [`.Tooltip`](obj.Tooltip)
 * [`.Type`](obj.Type)
+* [`.UnlockingDoor`](obj.UnlockingDoor)
 * [`.Vel`](obj.Vel)
 * [`.Walls`](obj.Walls)
-* - [`.Weight`](obj.Weight) - not sure?
-* - [`.WorldObject`](obj.WorldObject) - doesn't seem to do anything
+* [`.WatchingFight`](obj.WatchingFight)
+* [`.WorldObject`](obj.WorldObject)
 
 They also expose the usual [Methods](Object Methods)
 
