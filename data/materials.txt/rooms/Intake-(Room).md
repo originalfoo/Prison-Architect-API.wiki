@@ -58,4 +58,4 @@ Once in the `Intake` room, the `Prisoner` entities are strip-searched by a `Guar
 * [Materials](Materials):
   * [`CeramicFloor`](CeramicFloor \(Material\))
   * [`WhiteTiles`](WhiteTiles \(Material\))
-  * [`Stone`](Stone \(Material\)) - great for path from the [`Road`](Road \(Material\)) to `Intake` room
+  * [`Stone`](Stone \(Material\)) - great for path from the [`Road` material](Road \(Material\)) to the `Intake` room
