@@ -51,3 +51,7 @@ Once in the `Intake` room, the `Prisoner` entities are strip-searched by a `Guar
 * [Rooms](Rooms):
   * [`Deliveries`](Deliveries \(Room\)) - new `PrisonerUniform` consumables delivered here
   * [`Laundry`](Laundry \(Room\)) - existing `PrisonerUniform` consumables come from here
+* [Materials](Materials):
+  * [`CeramicFloor`](CeramicFloor \(Material\))
+  * [`WhiteTiles`](WhiteTiles \(Material\))
+  * [`WoodenFloor`](WoodenFloor \(Material\))
