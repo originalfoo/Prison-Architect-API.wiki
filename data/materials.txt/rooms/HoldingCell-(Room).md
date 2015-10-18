@@ -50,6 +50,8 @@ It's not currently possible to script the actual rooms themselves.
 
 The primary disadvantage of a `HoldingCell` is that it increases, rather than decreases, the [`.Needs.Privacy`](obj.Needs) of the prisoner. Apart from that downside, if you provide a `Bed` and other items usually found in a well-equipped [`Cell` room](Cell \(Room\)) then the holding cell is perfectly good shared accommodation.
 
+While `Shower` objects can be put in a holding cell, it wastes valuable accommodation space. Assuming you have a "Shower" regime slot, it's best to create a dedicated [`Shower` room](Shower \(Room\)) next to the `HoldingCell`, allowing you to cram more prisoners in to the `HoldingCell` as a result.
+
 ##See Also
 
 * [Rooms](Rooms):
