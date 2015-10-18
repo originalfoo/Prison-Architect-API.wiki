@@ -8,7 +8,7 @@ The `Visitation` room ...
 
 See [Rooms - Modding](Rooms#modding) for details on how to change menu, icon, sprites and settings.
 
-For referenece here is the definition of this Room:
+For reference here is the definition of this Room:
 
 `BEGIN Room`
 
