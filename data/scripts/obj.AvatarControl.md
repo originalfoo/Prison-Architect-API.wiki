@@ -28,7 +28,7 @@ Setting the value of this property generally has no effect, other than sometimes
 
 ##Example
 
-```
+```lua
 -- find all .AvatarControl entities
 
 local controllable = {} -- to store the list
