@@ -27,7 +27,7 @@ end
 
 ##Performance
 
-Whatever your frame rate is (frames per second), that's how many times this event is being called. For every instance of your object on the map. So if you've got 100 objects, and 25 fps, that's a total of 2,500 calls to their `Update()` functions per second. Because of this you should always 'despam' the function - like this:
+Whatever your frame rate is (frames per second), that's how many times this event is being called. For every instance of your object on the map. So if you've got 100 objects, and 25 fps, that's a total of 2,500 calls to their `Update()` functions per second. Because of this you should always 'despam' the function using [`Game.Time()`](Game.Time\(\)) - like this:
 
 ```lua
 -- despam Update
