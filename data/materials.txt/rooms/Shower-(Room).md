@@ -2,7 +2,7 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms) ![Shower](./ui/menus/rooms/Shower.png)
 
-The `Shower` room ... 
+The `Shower` room caters to the "Hygiene" need of `Prisoner` entities.
 
 ##Modding
 
@@ -12,8 +12,9 @@ For refernece here is the definition of this Room:
 
 `BEGIN Room`
 
-* [`Name`](Name) ``
-
+* [`Name`](Name) `Shower`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`ShowerHead`](ShowerHead \(Object\)) `END`
+* `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`Drain`](Drain \(Object\)) `END`
 `END`
 
 ###Scripting
@@ -22,13 +23,17 @@ It's not currently possible to script the actual rooms themselves.
 
 **[`data/`](data)[`scripts/`](scripts)**
 
-* [`.AssignedRoom`](obj.AssignedRoom)
-* [`.Walls`](obj.Walls)
+* [.Naked](obj.Naked)
+* [.Needs.Hygiene](obj.Needs)
 
 ##Notes
 
-...
+The "Hygiene" need is primarily increased by sleeping, so `Shower` rooms should be placed close to accommodation rooms.
 
 ##See Also
 
-* [`` (Room)]( \(Room\))
+* [Rooms](Rooms):
+  * [`HoldingCell`](HoldingCell \(Room\))
+* [Consumables](Consumables):
+  * [`LargePipe`](LargePipe \(Consumables\))
+  * [`SmallPipe`](SmallPipe \(Consumables\))
