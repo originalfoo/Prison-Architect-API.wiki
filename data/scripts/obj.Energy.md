@@ -45,9 +45,9 @@ This property appears to exist on all [Entities](Entities):
 
 ##See Also
 
-* [Scripts](scripts):
-  * [.FailedToFindCell](obj.FailedToFindCell)
-  * [.Needs](obj.Needs)
-  * [.Patrol](obj.Patrol)
-  * [.RestState](obj.RestState)
-  * [.StatusEffects](obj.StatusEffects)
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.FailedToFindCell`](obj.FailedToFindCell)
+  * [`.Needs`](obj.Needs)
+  * [`.Patrol`](obj.Patrol)
+  * [`.RestState`](obj.RestState)
+  * [`.StatusEffects`](obj.StatusEffects)
