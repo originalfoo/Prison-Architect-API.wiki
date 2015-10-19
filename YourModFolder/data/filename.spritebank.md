@@ -32,3 +32,9 @@ BEGIN Markers    Size 0  END
 ```
 
 At the time of writing, only the [`objects.spritebank`](objects.spritebank) defines actual markers, so we've put the remainder of documentation on that linked page.
+
+##See Also
+
+* [`materials.txt`](materials.txt):
+  * [`Sprite`](Sprite)
+  * [`ToolbarSprite`](ToolbarSprite)
