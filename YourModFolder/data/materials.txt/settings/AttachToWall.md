@@ -35,7 +35,7 @@ Sprite design is essential when using `AttachToWall true` - if there is a gap ar
 
 > It's not particularly clear what happens when an object has `AttachToWall true` and is then placed with walls on opposite sides - which wall does it choose, if any?
 
-When attaching to a wall, the game will automatically update the positions of `Markers` for slots.
+When attaching to a wall, the game will automatically update the positions of [`Marker`](Marker) positions for [slots](obj.Slot0..7).
 
 ###[`data/`](data)[`scripts/`](scripts)
 
