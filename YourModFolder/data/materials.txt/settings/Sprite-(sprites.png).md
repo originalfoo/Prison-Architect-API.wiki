@@ -25,7 +25,7 @@ This optional setting is almost always used in `materials.txt` and must be withi
 Where:
 
 * `<x>` and `<y>` are offset counts in `32px` steps from the top-left of the file `(0, 0)`, which define the top-left of the south-facing part of your sprite `(<x>, <y>)` in your `sprites.png`
-* `<w>` and `<h>` are offset counts in `32px` steps from `(<x>, <y>)` that define the bottom-left of the south-facing part of your sprite `(<x>+<w>, <y>+<h>)` in your `sprites.png`
+* `<w>` and `<h>` are offset counts in `32px` steps from `(<x>, <y>)` that define the bottom-right of the south-facing part of your sprite `(<x>+<w>, <y>+<h>)` in your `sprites.png`
 * `RotateType` is optional, for more details see [`RotateType`](RotateType)
 * `Marker` block is optional, for more details see [`Marker`](Marker)
 
