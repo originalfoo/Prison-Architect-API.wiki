@@ -49,8 +49,9 @@ Let's start by covering the basics:
 * Each marker has an id number in the form `"[i <num>]"`...
   * the first marker has a `<num>` of `0`
   * `<num>` then increments by `1` for each successive marker
-* The total number of markers is stated as `Size <num+1>` near the top
-  * if you have `"[i 214]"` markers, you'd put `Size 215`
+* `<numMarkers>` is the total number of markers in the file
+  * `<numMarkers>` = `largest <num>` + `1`
+  * so, if you have `"[i 214]"` markers, you'd put `Size 215`
 * `<oX>`, `<oY>` and `<slot>` work just the same as their counterparts in the [`Marker`](Marker) block of `materials.txt`
 * The `<x>` and `<y>` define the markers's position within the merged file, in 32px increments, from the top-left corner of _`objects.png`_
 
