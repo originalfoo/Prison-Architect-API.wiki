@@ -4,7 +4,7 @@
 
 This `IndoorOutdoor` setting is only applicable to [Materials](Materials) and determines whether the material can be placed indoors, outdoors or both.
 
-![IndoorOutdoor](./data/materials.txt/settings/IndoorOutdoor.png)
+![IndoorOutdoor](./mod/data/materials.txt/settings/IndoorOutdoor.png)
 
 ##Syntax
 

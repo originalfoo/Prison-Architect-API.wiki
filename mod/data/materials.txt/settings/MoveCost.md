@@ -4,7 +4,7 @@
 
 This `MoveCost` setting is only applicable to [Materials](Materials) and determines what effects the material has on the walking speed of [Entities](Entities).
 
-![MoveCost](./data/materials.txt/settings/MoveCost.png)
+![MoveCost](./mod/data/materials.txt/settings/MoveCost.png)
 
 ##Syntax
 
@@ -32,7 +32,7 @@ Slow (half speed)...
 
 Speeds of materials in base game...
 
-![MaterialSpeeds](./data/materials.txt/materials/MaterialSpeeds.png)
+![MaterialSpeeds](./mod/data/materials.txt/materials/MaterialSpeeds.png)
 
 ##Example Mods
 

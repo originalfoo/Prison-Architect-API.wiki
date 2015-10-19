@@ -4,7 +4,7 @@
 
 The `ObjectRequired` setting is only applicable to [Materials](Materials) and specifies what sort of [Consumable](Consumable) resource is required to construct the material.
 
-![ObjectRequired](./data/materials.txt/settings/ObjectRequired.png)
+![ObjectRequired](./mod/data/materials.txt/settings/ObjectRequired.png)
 
 ##Syntax
 
