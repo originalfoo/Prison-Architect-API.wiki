@@ -1,6 +1,6 @@
 ##Overview
 
-Your mods' main folder, as you might expect, should only contain two files, [`manifest.txt`] and [`thumbnail.png`], and a subfolder, [`data/`](data) (we'll discuss that later). Anything else in there will be ignored by the game, but will still uploaded to Steam if you share your mod to the Steam Workshop.
+Your mods' main folder, as you might expect, should only contain two files, [`manifest.txt`](manifest.txt) and [`thumbnail.png`](thumbnail.png), and a subfolder, [`data/`](data) (we'll discuss that later). Anything else in there will be ignored by the game, but will still uploaded to Steam if you share your mod to the Steam Workshop.
 
 ##Files
 
