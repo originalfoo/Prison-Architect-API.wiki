@@ -31,6 +31,6 @@ These files will _replace_ their `main.dat` counterparts:
 * `.bmp` files
 * [`.spritebank`](filename.spritebank) files
 * `.prison` files
-* `.lua` files
+* [`.lua` files](lua)
 
 Any files that don't have a main.dat counterpart will be added (but it might be ignored if it's something that the game isn't expecting).
