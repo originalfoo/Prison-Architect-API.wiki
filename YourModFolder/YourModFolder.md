@@ -1,12 +1,18 @@
 ##Overview
 
-Your mods' main folder, as you might expect, should only contain two files, [`manifest.txt`](manifest.txt) and [`thumbnail.png`](thumbnail.png), and a subfolder, [`data/`](data) (we'll discuss that later). Anything else in there will be ignored by the game, but will still uploaded to Steam if you share your mod to the Steam Workshop.
+Your mods' main folder should only contain:
+
+* [`manifest.txt`](manifest.txt) - mod description, version, author, etc.
+* [`thumbnail.png`](thumbnail.png) - preview thumbnail
+* [`data/`](data) (folder)
+
+Anything else in there will be ignored by the game, but will still uploaded to Steam if you share your mod to the Steam Workshop.
 
 ##Files
 
-The manifest contains some basic information about your mod, and the thumbnail provides a preview image. These things appear both on the Mods screen in the game, and also on the Steam Workshop page if you share your mod to Steam.
+The two files provide the information shown on the "Mods" screen in-game, and also the Steam Workshop page should you share your mod online. For reference, here's what the end results could look like:
 
-pics
+[![ModScreen](./YourModFolder/ModsScreenThumb.png)](./YourModFolder/ModsScreen.png)
 
 It's essential that you have both of these files, otherwise you will look like a complete tit when you share your mod.
 
