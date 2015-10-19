@@ -5,6 +5,8 @@
 * [`YourModFolder/`](YourModFolder)
 * [`data/`](data) **[`research.txt`](research.txt)**
 
+***
+
 **All Settings:**
 
 * [`Name`](Name \(research.txt\)) `<researchId>`

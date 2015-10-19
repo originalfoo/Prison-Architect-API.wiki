@@ -7,6 +7,8 @@
   * [Objects](Objects)
     * **[Entities](Entities)**
 
+***
+
 **Scripting:**
 
 * [`data/`](data) [`scripts/`](scripts)

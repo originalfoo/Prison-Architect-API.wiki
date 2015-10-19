@@ -4,8 +4,9 @@
 * [Home](Home)
 * [`YourModFolder/`](YourModFolder)
 * [`data/`](data) [`materials.txt`](materials.txt)
+  * **[`Properties`](Properties):**
 
-**[`Properties`](Properties):**
+***
 
 * [`Administrator`](Administrator)
 * [`BlockMovement`](BlockMovement)

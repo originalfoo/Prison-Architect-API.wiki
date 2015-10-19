@@ -7,6 +7,8 @@
   * [Objects](Objects)
     * **[Special Effects](Special Effects)**
 
+***
+
 **Scripting:**
 
 * [`data/`](data)[`scripts/`](scripts)

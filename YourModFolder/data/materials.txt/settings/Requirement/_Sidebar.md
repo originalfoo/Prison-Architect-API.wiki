@@ -4,8 +4,9 @@
 * [Home](Home)
 * [`YourModFolder/`](YourModFolder)
 * [`data/`](data) [`materials.txt`](materials.txt)
+  * **[`Requirement ... *`](Requirement):**
 
-**[`Requirement ... *`](Requirement):**
+***
 
 * [`MinimumSize`](MinimumSize)
 * [`Enclosed`](Enclosed)
