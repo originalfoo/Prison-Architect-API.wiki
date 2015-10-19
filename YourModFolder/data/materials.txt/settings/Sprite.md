@@ -31,11 +31,6 @@ For detailed information, see:
 * [`.spritebank`](filename.spritebank) - the old way of doing things
 * [`sprites.png`](sprites.png) - the new way, which is better but still has some issues
 
-And for detailed information on the sub-settings see:
-
-* [`Marker`](Marker) - positions of 'slots' on the object
-* [`RotateType`](RotateType) - defines how object rotation affects the sprite
-
 ###[`data/`](data)[`scripts/`](scripts)
 
 You can get and set the currently active `Sprite` index for an object using the [`.SubType`](obj.SubType) property.
