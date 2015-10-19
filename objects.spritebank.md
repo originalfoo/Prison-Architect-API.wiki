@@ -4,7 +4,7 @@ The `objects.spritebank` file is the [`.spritebank`](.spritebank) (read that pag
 
 ###Wait, what?
 
-Why couldn't they just have made a `people.spritebank`? It looks like they ran out of space in the `objects.png` and decided to spill over in to `people.png`. Because all vanilla [Objects](Objects) and [Equipment](Equipment) in `materials.txt` reference named sprites in `objects.spritebank` the solution they chose was to just quietly merge the two files when the game loads, like this...
+It looks like they ran out of space in the `objects.png` and decided to spill over in to `people.png`. Why couldn't they just have made a `people.spritebank`? ...because all vanilla [Objects](Objects) and [Equipment](Equipment) in `materials.txt` are hard-coded to reference named sprites in `objects.spritebank`. The solution they chose was to just quietly merge the two files when the game loads, like this...
 
 ![CrazyShit](./data/objects.spritebank.png)
 
