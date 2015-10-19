@@ -1,14 +1,19 @@
+^ Open "Pages" to Search  
+***
+
 * [Home](Home)
 * **[`YourModFolder/`](YourModFolder)**
+
+***
 
 **Settings:**
 
 * [`manifest.txt`](manifest.txt)
 
-Images:
+**Images:**
 
 * [`thumbnail.png`](thumbnail.png)
 
-Subfolders:
+**Subfolders:**
 
 * [`data/`](data)
