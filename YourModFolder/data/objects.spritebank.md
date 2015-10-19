@@ -52,8 +52,8 @@ Let's start by covering the basics:
 * `<numMarkers>` is the total number of markers in the file
   * `<numMarkers>` = `largest <num>` + `1`
   * so, if you have `"[i 214]"` markers, you'd put `Size 215`
-* `<oX>`, `<oY>` and `<slot>` work just the same as their counterparts in the [`Marker`](Marker) block of `materials.txt`
 * The `<x>` and `<y>` define the markers's position within the merged file, in 32px increments, from the top-left corner of _`objects.png`_
+* `<oX>`, `<oY>` and `<slot>` work just the same as their counterparts in the [`Marker`](Marker) block of `materials.txt`
 
 ###Linking Markers to Sprites
 
