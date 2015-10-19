@@ -16,3 +16,7 @@ If you want text on the image to be in the same font as the game uses, install t
 ##Example
 
 ![thumbnail.png](./YourModFolder/thumbnail.png)
+
+##Adding Screenshots & Videos
+
+Once your mod is published, you can add screenshots and videos to your mods' Steam Workshop page. For more information see [Publishing Your Mod](Publishing Your Mod).
