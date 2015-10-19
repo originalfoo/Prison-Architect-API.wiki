@@ -6,7 +6,7 @@ The `objects.spritebank` file is the [`.spritebank`](filename.spritebank) (read 
 
 It looks like they ran out of space in the `objects.png` and decided to spill over in to `people.png`. Why couldn't they just have made a `people.spritebank`? ...because all vanilla [Objects](Objects) and [Equipment](Equipment) in `materials.txt` are hard-coded to reference named sprites in `objects.spritebank`. The solution they chose was to just quietly merge the two files when the game loads, like this...
 
-![CrazyShit](./mod/data/objects.spritebank.png)
+![CrazyShit](./YourModFolder/data/objects.spritebank.png)
 
 ###Sprites
 

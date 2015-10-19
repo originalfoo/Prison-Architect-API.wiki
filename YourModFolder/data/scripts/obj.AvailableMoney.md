@@ -6,7 +6,7 @@
 
 This property defines the personal bank balance of a [`Prisoner` entity](Prisoner \(Entity\)).
 
-![obj.AvailableMoney](./mod/data/scripts/obj.AvailableMoney.png)
+![obj.AvailableMoney](./YourModFolder/data/scripts/obj.AvailableMoney.png)
 
 ##Syntax
 

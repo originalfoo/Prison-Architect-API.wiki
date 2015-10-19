@@ -57,11 +57,11 @@ A single south-facing sprite is defined:
 * `x`,`y` defines the top-left corner of the sprite
 * `w`,`h` defines the bottom-left corner of the sprite
 
-![RotateType 0 Sprite](./mod/data/materials.txt/settings/RotateType0Sprite.png)
+![RotateType 0 Sprite](./YourModFolder/data/materials.txt/settings/RotateType0Sprite.png)
 
 Each time the object is rotated on the map, the south-facing sprite is rotated through 90°:
 
-![RotateType 0 Rotations](./mod/data/materials.txt/settings/RotateType0Rotations.png)
+![RotateType 0 Rotations](./YourModFolder/data/materials.txt/settings/RotateType0Rotations.png)
 
 `RotateType 1`:
 
@@ -81,11 +81,11 @@ A single south-facing sprite is defined:
 * `x`,`y` defines the top-left corner of the sprite
 * `w`,`h` defines the bottom-left corner of the sprite
 
-![RotateType 0 Sprite](./mod/data/materials.txt/settings/RotateType4Sprite.png)
+![RotateType 0 Sprite](./YourModFolder/data/materials.txt/settings/RotateType4Sprite.png)
 
 The south-facing sprite is re-used, without auto-rotation, regardless of how the object is rotated on the map:
 
-![RotateType 0 Rotations](./mod/data/materials.txt/settings/RotateType4Rotations.png)
+![RotateType 0 Rotations](./YourModFolder/data/materials.txt/settings/RotateType4Rotations.png)
 
 `RotateType 6`:
 

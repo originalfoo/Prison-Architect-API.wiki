@@ -31,7 +31,7 @@ Single `Sprite0` block is used to define top-left corner of the sprite, and that
 
 As with all sprite-related images, `tileset.png` is arranged in 32 x 32 pixel tiles. The `x,y` in the `tileset.png` is therefore `32 * x, 32 * y` of the values defined in the sprite block.
 
-![Single](./mod/data/materials.txt/settings/SpriteTypeSingle.png) ![Single Placed](./mod/data/materials.txt/settings/SpriteTypeSingle_Placed.png)
+![Single](./YourModFolder/data/materials.txt/settings/SpriteTypeSingle.png) ![Single Placed](./YourModFolder/data/materials.txt/settings/SpriteTypeSingle_Placed.png)
 
 ```
     SpriteType SingleSprite
@@ -43,7 +43,7 @@ As with all sprite-related images, `tileset.png` is arranged in 32 x 32 pixel ti
 
 Two or more sprite blocks are defined, each depicting the top-left corner of a sprite in the `tileset.png`. The game then chooses a random sprite from the available sprite blocks.
 
-![RandomList](./mod/data/materials.txt/settings/SpriteTypeRandomList.png) ![RandomList Placed](./mod/data/materials.txt/settings/SpriteTypeRandomList_Placed.png)
+![RandomList](./YourModFolder/data/materials.txt/settings/SpriteTypeRandomList.png) ![RandomList Placed](./YourModFolder/data/materials.txt/settings/SpriteTypeRandomList_Placed.png)
 
 _Note: The positions depicted above aren't important, I just used those positions to make it easier to place the arrows on the diagram :P_
 
