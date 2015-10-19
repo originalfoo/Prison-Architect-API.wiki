@@ -17,7 +17,7 @@ The sprites are defined as with any other [`.spritebank`](.spritebank) file, the
 
 ###Markers
 
-The `objects.spritebank` is the only `.spritebank` that currently defines actual markers. They look something like this:
+The `objects.spritebank` is currently the only `.spritebank` file that defines actual markers. They look something like this:
 
 ```
 BEGIN Markers    
