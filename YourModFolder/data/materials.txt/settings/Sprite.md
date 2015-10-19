@@ -28,7 +28,7 @@ The `.spritebank` format is notoriously troublesome to work with, because you ha
 
 For detailed information, see:
 
-* [`.spritebank`](.spritebank) - the old way of doing things
+* [`.spritebank`](filename.spritebank) - the old way of doing things
 * [`sprites.png`](sprites.png) - the new way, which is better but still has some issues
 
 And for detailed information on the sub-settings see:
