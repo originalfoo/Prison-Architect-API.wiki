@@ -1,6 +1,6 @@
 ##Overview
 
-The `objects.spritebank` file is the [`.spritebank`](.spritebank) (read that page if you haven't already) that defines the sprites and markers **in both [`objects.png`](objects.png) and [`people.png`](people.png)**...
+The `objects.spritebank` file is the [`.spritebank`](filename.spritebank) (read that page if you haven't already) that defines the sprites and markers **in both [`objects.png`](objects.png) and [`people.png`](people.png)**...
 
 ###Wait, what?
 
@@ -10,7 +10,7 @@ It looks like they ran out of space in the `objects.png` and decided to spill ov
 
 ###Sprites
 
-The sprites are defined as with any other [`.spritebank`](.spritebank) file, the main difference being:
+The sprites are defined as with any other [`.spritebank`](filename.spritebank) file, the main difference being:
 
 * Any `y` value below `64` is referring to something in `objects.png`
 * Any `y` value of `64` or above is referring to something in `people.png`
