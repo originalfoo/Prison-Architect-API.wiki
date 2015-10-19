@@ -38,12 +38,12 @@ Regardless of which of the three menus an object appears in, its menu icon can b
 
 The `Sprite` of an object defines what it looks like on the map. There are two approaches to defining sprites (keep reading before choosing one):
 
-* [`Sprite` (using objects.png)](Sprite)
-* [`Sprite` (using sprites.png)](Sprite)
+* [`Sprite` (using `objects.png`)](Sprite)
+* [`Sprite` (using `sprites.png`)](Sprite \(sprites.png\))
 
-If you're using a sprite that's _already part of the base game_, use the first approach (objects.png). All you'll need to do is refer to the existing sprite by its name.
+If you're using a sprite that's _already part of the base game_, use the first approach (`objects.png`). All you'll need to do is refer to the existing sprite by its name.
 
-If you want to use a _custom sprite_, use the second approach (sprites.png). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
+If you want to use a _custom sprite_, use the second approach (`sprites.png`). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
 
 You can define multiple sprites for an object, and use either the [`SpriteVariants` setting](SpriteVariants) to choose one at random when the object is placed on the map, or use [`.SubType` scripting](obj.SubType) to have precise control over which sprite is used.
 
