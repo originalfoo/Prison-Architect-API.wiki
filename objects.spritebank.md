@@ -1,0 +1,51 @@
+##Overview
+
+The `objects.spritebank` file is the [`.spritebank`](.spritebank) (read that page if you haven't already) that defines the sprites and markers **in both `objects.png` and `people.png**`...
+
+###Wait, what?
+
+Why couldn't they just have made a `people.spritebank`? It looks like they ran out of space in the `objects.png` and decided to spill over in to `people.png`. Because all vanilla [Objects](Objects) and [Equipment](Equipment) in `materials.txt` reference named sprites in `objects.spritebank` the solution they chose was to just merge the two files (when the game loads), like this...
+
+![CrazyShit](./data/objects.spritebank.png)
+
+###Sprites
+
+The sprites are defined as with any other [`.spritebank`](.spritebank) file, the main difference being:
+
+* Any `y` value below `64` is referring to something in `objects.png`
+* Any `y` value of `64` or above is referring to something in `people.png`
+
+###Markers
+
+The `objects.spritebank` is the only `.spritebank` that currently defines actual markers. They look something like this:
+
+```
+BEGIN Markers    
+    Size                 215  
+    BEGIN "[i 0]"      x 0.9375000  y 16.09375  orientation.x 0.0000000  orientation.y 0.0000000  Index 0  END
+    BEGIN "[i 1]"      x 2.968750  y 16.12500  orientation.x 0.0000000  orientation.y 0.0000000  Index 1  END
+
+# ... massive long list of markers ....
+
+    BEGIN "[i 213]"    x 31.81250  y 111.1563  orientation.x 0.0000000  orientation.y 0.0000000  Index 1  END
+    BEGIN "[i 214]"    x 43.71875  y 26.68750  orientation.x 0.0000000  orientation.y 0.0000000  Index 1  END
+END
+```
+
+Let's start by covering the basics:
+
+* Each marker in the `.spritebank` goes in its own `BEGIN..END` block, and that block must be within the `BEGIN Markers ...` block
+* Each marker has an id number in the form `"[i <num>]"`, where `<num>` increments by one for each successive marker
+* The total number of markers is stated at the top of the `BEGIN Markers ...` block in the form `Size <num+1>` (so if you have `"[i 214]"` markers, you put `Size 215`).
+* The `orientation` and `Index` properties of a marker work just the same as their counterparts in `materials.txt` - see [`Marker`](Marker) for details
+* The `x` and `y` define the markers's position within the file, in 32px increments, from the top-left corner of `objects.png`
+
+###Linking Markers to Sprites
+
+At first glance, there is nothing in a `.spritebank` file that associates a _marker_ with a _sprite_. There is also nothing in `materials.txt` that links the sprite and marker. So how does the game know which marker relates to a given sprite? The unusually large `x` and `y` positions of markers in a `.spritebank` gives away the secret. Here's how it works...
+
+* Each sprite defined in the file covers a specific region of the merged image file (illustrated at top of this page) - defined by it's `x`, `y`, `w` and `h` settings.
+* Each marker defines as specific `x` and `y` coordinate in the merged image file - not an offset from the sprite, but an offset from the top-left of the `objects.png` file.
+* If the marker position falls within the area of a sprite, then it is associated with that sprite.
+
+> This is notably different to the markers defined in `materials.txt` where, the `Marker` is defined within the `BEGIN Sprite ...` block to clearly associate it with the sprite, and the markers' `x` and `y` values are offsets from the top-left of the sprite.
