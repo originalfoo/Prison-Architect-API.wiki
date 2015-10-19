@@ -7,7 +7,7 @@ Every mod should include a `thumbnail.png` - it appears in two places:
 
 ##Design
 
-The image should be square, 500 x 500 px. Both Steam and PA will automatically resize the image where required.
+The image should be square, 260 x 260 px. Both Steam and PA will automatically resize the image where required.
 
 The design can be pretty much anything you want, and if desired you can use a transparent background.
 
