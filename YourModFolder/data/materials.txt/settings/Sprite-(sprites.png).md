@@ -1,6 +1,6 @@
 > This page relates to the `sprites.png`-related setting.
 >
-> If you were looking for the `.spritebank`-related setting, see [Sprite](Sprite).
+> If you were looking for the [`.spritebank`](filename.spritebank)-related setting, see [Sprite](Sprite).
 
 ##Overview
 
