@@ -1,0 +1,16 @@
+##Overview
+
+Every mod should include a `thumbnail.png` - it appears in two places:
+
+* Steam workshop - in the top-right corner of your mods' workshop page, and in search results, etc.
+* The mods' screen in the game - it will appear above the description from your [`manifest.txt`](manifest.txt)
+
+##Design
+
+The image should be square, 500 x 500 px. 
+
+The design can be pretty much anything you want, and if desired you can use a transparent background.
+
+##Example
+
+![thumbnail.png](./YourModFolder/thumbnail.png)
