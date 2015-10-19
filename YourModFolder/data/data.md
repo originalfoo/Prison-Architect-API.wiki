@@ -14,7 +14,7 @@ For a summary of things that can go in the folder, see the sidebar.
 
 ### How does it work?
 
-When you put a file in the `data/` folder, or one of its subfolders, it will either update or replace the file of the same name and path in [`main.dat`](main.dat).
+When you put a file in the `data/` folder, or one of its subfolders, it will either _update_ or _replace_ the file of the same name and path in [`main.dat`](main.dat).
 
 _Note: You can view the base game's [`main.dat/data/`](https://github.com/aubergine10/Prison-Architect-API/tree/master/main/data) for reference._
 
