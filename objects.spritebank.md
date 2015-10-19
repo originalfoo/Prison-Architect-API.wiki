@@ -32,15 +32,15 @@ BEGIN Markers
 END
 ```
 
-Here's a simplified version:
+The syntax can be summarised as:
 
-`BEGIN Markers`
-
-* `Size` `<numMarkers>`
-* `BEGIN` `"[i <num>]"` `x <x>` `y <y>` `orientation.x <oX>` `orientation.y <oY>` `Index <slot>` `END`
-* etc...
-
-`END`
+```
+BEGIN Markers
+  Size <numMarkers>
+  BEGIN "[i <num>]" x <x> y <y> orientation.x <oX> orientation.y <oY> Index <slot> END
+  ...
+END
+```
 
 Let's start by covering the basics:
 
