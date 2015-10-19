@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Creating a Mod](Creating a Mod)
+* [`YourModFolder/`](Creating a Mod)
 * **[`data/`](data)**
 
 **Settings:**
@@ -9,9 +9,21 @@
 
 Images:
 
+* [`complaints.png`](complaints.png)
+* [`objects.png`](objects.png)
+* [`people.png`](people.png)
 * [`sprites.png`](sprites.png)
+* [`tileset.png`](tileset.png)
+* [`ui.png`](ui.png)
 
-Subfolders:
+**[Spritebanks](filename.spritebank):**
+
+* [`complaimts.spritebank`](complaimts.spritebank)
+* [`flags.spritebank`](flags.spritebank)
+* [`interface.spritebank`](interface.spritebank)
+* [`objects.spritebank`](objects.spritebank)
+
+**Subfolders:**
 
 * [`scripts/`](scripts)
 * [`language/`](language)

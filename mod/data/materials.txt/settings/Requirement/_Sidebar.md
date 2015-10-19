@@ -1,5 +1,9 @@
+^ Open "Pages" to Search  
+***
+
 * [Home](Home)
-* [`materials.txt`](materials.txt)
+* [`YourModFolder/`](Creating a Mod)
+* [`data/`](data) [`materials.txt`](materials.txt)
 
 **[`Requirement ... *`](Requirement):**
 
