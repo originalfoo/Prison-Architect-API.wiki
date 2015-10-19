@@ -32,13 +32,27 @@ BEGIN Markers
 END
 ```
 
+Here's a simplified version:
+
+`BEGIN Markers`
+
+* `Size` `<numMarkers>`
+* `BEGIN` `"[i <num>]"` `x <x>` `y <y>` `orientation.x <oX>` `orientation.y <oY>` `Index <slotNum>` `END`
+* etc...
+
+`END`
+
 Let's start by covering the basics:
 
-* Each marker in the `.spritebank` goes in its own `BEGIN..END` block, and that block must be within the `BEGIN Markers ...` block
-* Each marker has an id number in the form `"[i <num>]"`, where `<num>` increments by one for each successive marker
-* The total number of markers is stated at the top of the `BEGIN Markers ...` block in the form `Size <num+1>` (so if you have `"[i 214]"` markers, you put `Size 215`).
-* The `orientation` and `Index` properties of a marker work just the same as their counterparts in `materials.txt` - see [`Marker`](Marker) for details
-* The `x` and `y` define the markers's position within the file, in 32px increments, from the top-left corner of `objects.png`
+* Each marker in the `.spritebank` goes in its own `BEGIN..END` block...
+  * that block must be within the `BEGIN Markers ...` block
+* Each marker has an id number in the form `"[i <num>]"`...
+  * the first marker has a `<num>` of `0`
+  * `<num>` then increments by `1` for each successive marker
+* The total number of markers is stated as `Size <num+1>` near the top
+  * if you have `"[i 214]"` markers, you'd put `Size 215`
+* The `<oX>`, <oY> and `<slotNum>` values work just the same as their counterparts in the [`Marker`](Marker) block of `materials.txt`
+* The `<x>` and `<y>` define the markers's position within the merged file, in 32px increments, from the top-left corner of `objects.png`
 
 ###Linking Markers to Sprites
 
