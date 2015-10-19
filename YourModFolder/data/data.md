@@ -2,8 +2,6 @@
 
 The `data/` folder is where the real content of a mod lives.
 
-Note: You can view the base game's [`main.dat/data/`](https://github.com/aubergine10/Prison-Architect-API/tree/master/main/data) for reference.
-
 ##Modding
 
 If your mod is in an folder called `MyFirstMod` then the `data/` folder will be at the following location:
@@ -17,6 +15,8 @@ For a summary of things that can go in the folder, see the sidebar.
 ### How does it work?
 
 When you put a file in the `data/` folder, or one of its subfolders, it will either update or replace the file of the same name and path in [`main.dat`](main.dat).
+
+_Note: You can view the base game's [`main.dat/data/`](https://github.com/aubergine10/Prison-Architect-API/tree/master/main/data) for reference._
 
 These files will _update_ their `main.dat` counterparts:
 
