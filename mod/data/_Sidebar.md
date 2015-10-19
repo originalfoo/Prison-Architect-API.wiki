@@ -1,5 +1,5 @@
 * [Home](Home)
-* [`YourModFolder/`](Creating a Mod)
+* [`YourModFolder/`](YourModFolder)
 * **[`data/`](data)**
 
 **Settings:**

@@ -2,7 +2,7 @@
 ***
 
 * [Home](Home)
-* [`YourModFolder/`](Creating a Mod)
+* [`YourModFolder/`](YourModFolder)
 * [`data/`](data) **[`research.txt`](research.txt)**
 
 **All Settings:**
