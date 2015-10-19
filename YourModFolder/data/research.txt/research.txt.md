@@ -26,7 +26,7 @@ Each research task is defined within a `BEGIN Research ...` definition block; an
 
 ##Notes
 
-While you can add your own research tasks quite easily, but to make them actually have some effect on the game you'll need to associate them with other aspects of the game:
+While you can add your own research tasks quite easily, to make them actually have some effect on the game you'll need to associate them with other aspects of the game:
 
 * [`grants.lua`](grants.lua)
 * [`materials.txt`](materials.txt)
