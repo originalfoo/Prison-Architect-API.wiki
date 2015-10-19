@@ -11,6 +11,8 @@ The image should be square, 500 x 500 px. Both Steam and PA will automatically r
 
 The design can be pretty much anything you want, and if desired you can use a transparent background.
 
+If you want text on the image to be in the same font as the game uses, install the [Catalogue](http://www.dafont.com/catalogue.font) font which is free for personal use (such as open source mods).
+
 ##Example
 
 ![thumbnail.png](./YourModFolder/thumbnail.png)
