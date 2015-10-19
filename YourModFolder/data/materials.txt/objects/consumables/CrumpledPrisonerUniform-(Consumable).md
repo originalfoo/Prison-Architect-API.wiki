@@ -1,0 +1,24 @@
+##Overview
+
+##Modding
+
+The following modding options are available...
+
+###[`data/`](data)[`materials.txt`](materials.txt)
+
+BEGIN Object
+    Name                CrumpledPrisonerUniform
+    MaxStackSize        20
+    RenderDepth         1
+    Sprite              PrisonUniformDirty
+    StackSprite         StackPrisonUniformDirty
+    Properties          Material
+END
+
+##Notes
+
+###[`data/`](data)[`scripts/`](scripts)
+
+##See Also
+
+* 
