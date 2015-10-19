@@ -37,7 +37,7 @@ Here's a simplified version:
 `BEGIN Markers`
 
 * `Size` `<numMarkers>`
-* `BEGIN` `"[i <num>]"` `x <x>` `y <y>` `orientation.x <oX>` `orientation.y <oY>` `Index <slotNum>` `END`
+* `BEGIN` `"[i <num>]"` `x <x>` `y <y>` `orientation.x <oX>` `orientation.y <oY>` `Index <slot>` `END`
 * etc...
 
 `END`
@@ -51,7 +51,7 @@ Let's start by covering the basics:
   * `<num>` then increments by `1` for each successive marker
 * The total number of markers is stated as `Size <num+1>` near the top
   * if you have `"[i 214]"` markers, you'd put `Size 215`
-* The `<oX>`, <oY> and `<slotNum>` values work just the same as their counterparts in the [`Marker`](Marker) block of `materials.txt`
+* The `<oX>`, <oY> and `<slot>` values work just the same as their counterparts in the [`Marker`](Marker) block of `materials.txt`
 * The `<x>` and `<y>` define the markers's position within the merged file, in 32px increments, from the top-left corner of `objects.png`
 
 ###Linking Markers to Sprites
