@@ -57,7 +57,7 @@ There are two ways to open the scripting console for an object:
 
 The easiest way to force an error is to call the non-existent `print()` function:
 
-```
+```lua
 -- top level code
 
 function Create()
