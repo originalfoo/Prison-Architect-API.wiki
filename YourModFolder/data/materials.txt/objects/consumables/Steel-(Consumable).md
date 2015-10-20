@@ -8,16 +8,18 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 Steel  
-    MaxStackSize         20  
-    Teleportable         true  
-    Price                -10  
-    RenderDepth          1  
-    Sprite               Girder  
-    StackSprite          StackGirder
-    Properties           Material
-END
+`BEGIN Object`
+
+* [`Name`](Name) `Steel`
+* [`MaxStackSize`](MaxStackSize) `20`
+* [`Teleportable`](Teleportable) `true`
+* [`Price`](Price) `-10`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Sprite`](Sprite) `Girder`
+* [`StackSprite`](StackSprite) `StackGirder`
+* [`Properties`](Properties) [`Material`](Material)
+
+`END`
 
 ##Notes
 
