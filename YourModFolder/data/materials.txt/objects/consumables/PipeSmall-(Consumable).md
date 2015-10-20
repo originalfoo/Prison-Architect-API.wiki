@@ -1,5 +1,7 @@
 ##Overview
 
+![PipeSmall](./ui/menus/objects/consumables/PipeSmall.png)
+
 ##Modding
 
 The following modding options are available...
