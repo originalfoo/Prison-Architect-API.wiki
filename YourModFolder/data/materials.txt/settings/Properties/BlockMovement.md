@@ -2,11 +2,13 @@
 
 ##Overview
 
+![Materials](./ui/toolbar/Materials.png)
+
 The `BlockMovement` property/setting prevents entities from walking through the object being defined.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The setting is used in `materials.txt` and must be within a `BEGIN Object ...` definition block. It can be used only once per definition block.
 
 For [Materials](Materials) (`Material` definition block) use:
 
