@@ -33,20 +33,20 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
 
 **`BEGIN Object`**
 
-* [`Name`](Name) `<consumableId>`
+* **[`Name`](Name) `<consumableId>`**
+* [`MadeOf`](MadeOf) `<id>`
+* [`MaxStackSize`](MaxStackSize) `<number>` - must also define `StackSprite` setting (see below)
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
-* [`Toughness`](Toughness) `<number>`
+* [`Price`](Price) `<number>`
+* **[`Properties`](Properties) [`Material`](Material)**
+* [`Properties`](Properties) [`Sellable`](Sellable)
+* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
 * [`RenderDepth`](RenderDepth) `1`
 * [`Sprite`](Sprite) [`<spriteId>`](objects.spritebank)
 * [`SpriteScale`](SpriteScale) `<number>`
-* [`MadeOf`](MadeOf) `<id>`
-* [`Properties`](Properties) [`Material`](Material)
-* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
-* [`Properties`](Properties) [`Sellable`](Sellable)
-* [`MaxStackSize`](MaxStackSize) `<number>`
+* [`StackSprite`](StackSprite) [`<spriteId>`](objects.spritebank) - required if you defined `MaxStackSize`
 * [`Teleportable`](Teleportable) `true|false`
-* [`Price`](Price) `<number>`
-* [`StackSprite`](StackSprite) [`<spriteId>`](objects.spritebank)
+* [`Toughness`](Toughness) `<number>`
 
 **`END`**
 
