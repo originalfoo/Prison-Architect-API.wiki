@@ -2,7 +2,7 @@
 
 [![Foundations](./ui/toolbar/Foundations.png)](Materials) ![BurntFloor](./ui/menus/materials/BurntFloor.png)
 
-The `BurntFloor` material is is a special kind of wall that automatically appears on areas of ground or floor that have suffered prolonged exposure to `Fire`. 
+The `BurntFloor` material is is a special material that automatically spawns on areas of ground or floor that have suffered prolonged exposure to [`Fire`](Fire \(Special Effect\)). 
 
 ##Modding
 
