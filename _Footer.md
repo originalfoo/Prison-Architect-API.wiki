@@ -1,1 +1,1 @@
-[Contributing](Contributing) | [Report Misinformation](https://github.com/aubergine10/PrisonArchitectAPI/issues)
+[Contributing](Contributing) | [Report Fuck-ups](https://github.com/aubergine10/PrisonArchitectAPI/issues)
