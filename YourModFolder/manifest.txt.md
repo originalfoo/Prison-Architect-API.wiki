@@ -2,11 +2,11 @@
 
 The `manifest.txt` is the first file the game looks at when loading your mod. It also contains all the information that other users will look at if they use your mod or view it's page in Steam Workshop. As files go, this one is pretty important. Vital, actually... your mod won't work without it.
 
-###Plain-text editor!!
+###Use a proper text editor!
 
 Most text editors add all sorts of crap to the files they create, because they are document editors not plain-text editors. A list of decent editors to use is shown below (please add to the list!):
 
-* [Sublime Text](http://www.sublimetext.com/) - edits all .txt, .spritebank and .lua files with ease
+* [Sublime Text](http://www.sublimetext.com/) - $70, but infinite free trial period
 
 ##Syntax
 
@@ -28,10 +28,12 @@ Where:
 
 * `<name>` is a short name/title of your mod
   * it must be enclosed in double-quotes
+  * it will appear on Steam Workshop page when publishing
 * `<username>` is your Steam username
 * `<description>` is a chunk of text explaining what your mod does
   * it must be enclosed in double-quotes
   * keep it short! if it scrolls on the "Mods" page in-game, it's too long
+  * it will appear on Steam Workshop page when publishing
 * `<version>` is a number depicting the version of your mod
   * it must be in the format `1.000000`
   * yes, it often fails to work = bugs in game
