@@ -1,5 +1,7 @@
 ##Overview
 
+![DirtyPrisonerUniform](./ui/menus/objects/consumables/DirtyPrisonerUniform.png)
+
 ##Modding
 
 The following modding options are available...
