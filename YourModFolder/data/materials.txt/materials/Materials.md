@@ -127,8 +127,10 @@ The non-placeable materials listed in the sidebar are mostly used in the campaig
 
 ##See Also
 
-* [`Properties`](Properties) [`Material`](Material) aka [Consumables](Consumables)
-* [`Group`](Group) [`Wall`](Group)
-* [`BlockedBy`](BlockedBy) `Wall`
-* [`Object.GetMaterial()`](Object.GetMaterial\(\))
-* [`.Walls`](obj.Walls)
+* [`materials.txt`](materials.txt):
+  * [`Properties`](Properties) [`Material`](Material) aka [Consumables](Consumables)
+  * [`Group`](Group) [`Wall`](Group)
+  * [`BlockedBy`](BlockedBy) `Wall`
+* [`data/`](data)[`scripts/`](scripts):
+  * [`Object.GetMaterial()`](Object.GetMaterial\(\))
+  * [`.Walls`](obj.Walls)
