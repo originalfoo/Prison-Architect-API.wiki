@@ -1,5 +1,7 @@
 ##Overview
 
+![Concrete](./ui/menus/objects/consumables/Concrete.png)
+
 ##Modding
 
 The following modding options are available...
