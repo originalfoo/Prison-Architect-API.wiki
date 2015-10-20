@@ -12,17 +12,19 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 ShopGoods  
-    MaxStackSize         10  
-    RenderDepth          1  
-    Sprite               ShopGoods1  
-    StackSprite          StackShopGoods1
-    SpriteVariants       3  
-    Properties           Material
-    Properties           SlowDelivery
-    WorkGroup            Shop
-END
+`BEGIN Object`
+
+* [`Name`](Name) `ShopGoods`
+* [`MaxStackSize`](MaxStackSize) `10`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Sprite`](Sprite) `ShopGoods1`
+* [`StackSprite`](StackSprite) `StackShopGoods1`
+* [`SpriteVariants`](SpriteVariants) `3`
+* [`Properties`](Properties) [`Material`](Material)
+* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
+* [`WorkGroup`](WorkGroup) `Shop`
+
+`END`
 
 ##Notes
 
