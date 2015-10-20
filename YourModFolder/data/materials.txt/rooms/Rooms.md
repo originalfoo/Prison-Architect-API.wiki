@@ -89,7 +89,7 @@ A list of known settings is shown below (bullet points are just for aesthetics d
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`<objectId>`](Objects) `END`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`AdjacentObject`](AdjacentObject) `Id` [`<objectId>`](Objects) `END`
 * `BEGIN` [`LikelyObject`](LikelyObject) `Id` [`<objectId>`](Objects) `END`
-* `BEGIN` [`Contraband`](Contraband) `Id` [`<equipmentId>`](Equipment) `END`
+* `BEGIN` [`Contraband`](Contraband) `Id` [`<equipmentId>`](Equipments) `END`
 * [`Qualification`](Qualification) `<qualificationId>`
 * [`Research`](Research) [`<researchId>`](research.txt)
 * [`Workgroup`](Workgroup) `<id>`

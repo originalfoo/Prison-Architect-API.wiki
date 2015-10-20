@@ -61,7 +61,7 @@ A list of known settings is shown below. Which ones you can or should use depend
 * [`AutoOrderQuantity`](AutoOrderQuantity) `<number>` - required if `AutoOrder` setting used
 * [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
 * [`ConstructionTime`](ConstructionTime) `<number>`
-* [`Equipment`](Equipment) [`<equipmentId>`](Equipment)
+* [`Equipment`](Equipment) [`<equipmentId>`](Equipments)
 * [`Group *`](Group) [`<groupId>`](group)
 * [`Height`](Height) `<tiles>`
 * [`MadeOf`](MadeOf) `<id>`
