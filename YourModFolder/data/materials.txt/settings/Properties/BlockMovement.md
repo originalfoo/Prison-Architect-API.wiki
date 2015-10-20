@@ -5,19 +5,19 @@
 [![Materials](./ui/toolbar/Materials.png)](Materials) 
 [![Objects](./ui/toolbar/Objects.png)](Objects)
 
-The `BlockMovement` property/setting prevents entities from walking through the object being defined.
+The `BlockMovement` property/setting prevents entities from walking across the material or object being defined.
 
 ##Syntax
 
 The setting is used in `materials.txt` and must be within a `BEGIN Material ...` definition block (for [Materials](Materials)) or a `BEGIN Object ...` definition block (for [Objects](Objects)). It can be used only once per definition block.
 
-For [Materials](Materials) (`Material` definition block) use:
+For [Materials](Materials) (`BEGIN Material` definition block) use:
 
 ```
     BlockMovement true
 ```
 
-For [Objects](Objects) (`Object` definition block) use:
+For [Objects](Objects) (`BEGIN Object` definition block) use:
 
 ```
     Properties BlockMovement
