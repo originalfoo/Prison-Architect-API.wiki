@@ -1,26 +1,38 @@
 ##Overview
 
-The `` setting
+The `CanPlaceOnRoad` property enables the associated object to be placed on roads. The [`RoadGate` door](RoadGate \(Door\)) is a good example.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a `BEGIN Object ...` definition block. It can be used only once per definition block.
 
 
 ```
-    ...
+    Properties CanPlaceOnRoad
 ```
-
-Where:
-
-* 
-
-##Example
 
 ##Notes
 
-###[`data/`](data)[`scripts/`](scripts)
+By default all objects are implicitly prohibited from being placed on roads.
 
 ##See Also
 
-* 
+* [`materials.txt`](materials.txt):
+  * [`BlockedBy`](BlockedBy)
+  * [`BlockMovement`](BlockMovement)
+  * [`BlockVisibility`](BlockVisibility)
+  * [`Properties`](Properties) [`BuiltOnWall`](BuiltOnWall)
+* [Consumables](Consumables):
+  * [`ElectricalCable`](ElectricalCable \(Consumable\))
+  * [`LargePipe`](LargePipe \(Consumable\))
+  * [`SmallPipe`](SmallPipe \(Consumable\))
+* [Doors](Doors):
+  * [`RoadGate`](RoadGate \(Door\))
+* [Materials](Materials):
+  * [`Road`](Road \(Material\))
+  * [`RoadCrossing`](RoadCrossing \(Material\))
+  * [`RoadCrossingLeft`](RoadCrossingLeft \(Material\))
+  * [`RoadCrossingRight`](RoadCrossingRight \(Material\))
+  * [`RoadMarkings`](RoadMarkings \(Material\))
+  * [`RoadMarkingsLeft`](RoadMarkingsLeft \(Material\))
+  * [`RoadMarkingsRight`](RoadMarkingsRight \(Material\))
