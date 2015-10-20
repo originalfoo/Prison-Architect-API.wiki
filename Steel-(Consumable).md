@@ -1,5 +1,7 @@
 ##Overview
 
+![Steel](./ui/menus/objects/consumables/Steel.png)
+
 ##Modding
 
 The following modding options are available...
