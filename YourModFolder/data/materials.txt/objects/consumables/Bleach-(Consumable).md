@@ -2,9 +2,9 @@
 
 ##Modding
 
-The following modding options are available...
+See [Consumables - Modding](Consumables#modding) for details on how to change menu, icon, sprites and settings.
 
-###[`data/`](data)[`materials.txt`](materials.txt)
+For reference here is the definition of this Consumable:
 
 BEGIN Object     
     Name                 Steel  
