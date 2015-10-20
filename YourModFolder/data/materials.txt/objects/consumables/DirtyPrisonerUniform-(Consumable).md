@@ -8,15 +8,17 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 DirtyPrisonerUniform  
-    MaxStackSize         20  
-    RenderDepth          1
-    Sprite               PrisonUniformDirty  
-    StackSprite          StackPrisonUniformDirty
-    SpriteScale          1.2
-    Properties           Material
-END
+`BEGIN Object`
+
+* [`Name`](Name) `DirtyPrisonerUniform`
+* [`MaxStackSize`](MaxStackSize) `20`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Sprite`](Sprite) `PrisonUniformDirty`
+* [`StackSprite`](StackSprite) `StackPrisonUniformDirty`
+* [`SpriteScale`](SpriteScale) `1.2`
+* [`Properties`](Properties) [`Material`](Material)
+
+`END`
 
 ##Notes
 
