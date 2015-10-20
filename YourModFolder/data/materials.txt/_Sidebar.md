@@ -77,28 +77,6 @@
 
 
 
-
-
-
-
-Rooms:
-
-Name
-Capturable
-Requirement...
- MinimumSize x y
- Enclosed
- Secure
- Indoor
- Outdoor
- Object Id <id>
- AdjacentObject Id <id>
-LikelyObject... Id <id>
-Contraband... Id <id>
-Qualification programmeId
-Research researchId
-Workgroup
-
 Equipment:
 
 Name
