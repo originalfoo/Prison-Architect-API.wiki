@@ -15,6 +15,8 @@ This optional setting is used in `materials.txt` and must be within a `BEGIN Obj
 
 By default all objects are implicitly prohibited from being placed on roads.
 
+In [`scripts/`](scripts), the [`Object.Spawn()`](Object.Spawn\(\)) function ignores any placement restrictions and can place anything on a road, regardless of this setting.
+
 ##See Also
 
 * [`materials.txt`](materials.txt):
