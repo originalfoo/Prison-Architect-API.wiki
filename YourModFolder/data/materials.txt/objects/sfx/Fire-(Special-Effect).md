@@ -49,9 +49,20 @@ This is the same fire as used in base game, so it works exactly the same way:
 
 ##See Also
 
-* [`SmokeGenerator` (Special Effect)](SmokeGenerator \(Special Effect\))
-* [`Sprinkler` (Object)](Sprinkler \(Object\))
-* [`FireEngine` (Callout)](FireEngine \(Callout\))
-  * [`FireEngine` (Vehicle)](FireEngine \(Vehicle\))
-  * [`Fireman` (Entity)](Fireman \(Entity\))
-    * [`Hose` (Equipment)](Hose \(Equipment\))
+* [Special Effects](Special Effects):
+  * [`SmokeGenerator`](SmokeGenerator \(Special Effect\))
+* [Statics](Statics):
+  * [`Sprinkler`](Sprinkler \(Static\))
+* [Callouts](Callouts):
+  * [`FireEngine`](FireEngine \(Callout\))
+* [Vehicles](Vehicles):
+  * [`FireEngine`](FireEngine \(Vehicle\))
+* [Entities](Entities):
+  * [`Fireman`](Fireman \(Entity\))
+* [Equipments](Equipments):
+  * [`Hose`](Hose \(Equipment\))
+* [Materials](Materials):
+  * [`BurntFloor`](BurntFloor \(Material\))
+  * [`BurntWall`](BurntWall \(Material\))
+* [`materials.txt`](materials.txt):
+  * [`MadeOf`](MadeOf)
