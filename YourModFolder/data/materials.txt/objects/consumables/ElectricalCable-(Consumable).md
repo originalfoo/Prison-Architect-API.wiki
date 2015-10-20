@@ -24,6 +24,8 @@ For reference here is the definition of this Consumable:
 
 `END`
 
+Wondering why it looks so different to other consumables? See [Consumables - Utilities Consumables](Consumables#utilities-consumables).
+
 ##Notes
 
 ###[`data/`](data)[`scripts/`](scripts)
