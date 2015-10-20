@@ -6,16 +6,18 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 SheetMetal
-    MaxStackSize         10
-    RenderDepth          1  
-    Price                -10
-    Sprite               SheetMetal
-    StackSprite          StackSheetMetal
-    Properties           Material    
-    Properties           SlowDelivery
-END
+`BEGIN Object`
+
+* [`Name`](Name) `SheetMetal`
+* [`MaxStackSize`](MaxStackSize) `10`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Price`](Price) `-10`
+* [`Sprite`](Sprite) `SheetMetal`
+* [`StackSprite`](StackSprite) `StackSheetMetal`
+* [`Properties`](Properties) [`Material`](Material)
+* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
+
+`END`
 
 ##Notes
 
