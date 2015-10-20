@@ -38,7 +38,7 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
 * [`MaxStackSize`](MaxStackSize) `<number>` - must also define `StackSprite` setting (see below)
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
 * [`Price`](Price) `<number>`
-* **[`Properties`](Properties) [`Material`](Material)**
+* **[`Properties`](Properties) [`Material`](Material)** - required to identify object as a consumable
 * [`Properties`](Properties) [`Sellable`](Sellable)
 * [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
 * [`RenderDepth`](RenderDepth) `1`
