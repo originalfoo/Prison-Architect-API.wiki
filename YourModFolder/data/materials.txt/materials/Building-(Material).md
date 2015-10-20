@@ -24,6 +24,8 @@ For reference, here is the default definition for this material:
 
 ##Notes
 
+Unlike `BuildingConcrete`, `Building` doesn't require any consumables and is thus slightly faster to build.
+
 The `Building` material is accessed from the "Building (Brick)" option on the "Foundations" menu. It uses the same sprite as the `BuildingConcrete` material, the toolbar sprite must therefore be hardcoded.
 
 A layer of `BuildingFrame` material will be constructed first, then the floor will be replaced with `ConcreteFloor` and the `BrickWall` will be added around the building (except where the building intersects with some existing building in which case some wall segments might be removed).
