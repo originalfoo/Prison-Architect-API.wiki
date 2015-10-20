@@ -14,9 +14,9 @@ For reference here is the definition of this Room:
 
 * [`Name`](Name) `Intake`
 * `BEGIN` [`Requirement`](Requirement) `Type` [`Indoor`](Indoor) `END`
-* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`OfficeDesk`](OfficeDesk \(Object\)) `END`
-* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`Table`](Table \(Object\)) `END`
-* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`Chair`](Chair \(Object\)) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`OfficeDesk`](OfficeDesk \(Static\)) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`Table`](Table \(Static\)) `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` [`Object`](Object) `Id` [`Chair`](Chair \(Static\)) `END`
 
 `END`
 
