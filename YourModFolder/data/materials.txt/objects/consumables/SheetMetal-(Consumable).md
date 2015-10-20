@@ -1,5 +1,7 @@
 ##Overview
 
+![SheetMetal](./ui/menus/objects/consumables/SheetMetal.png)
+
 ##Modding
 
 See [Consumables - Modding](Consumables#modding) for details on how to change menu, icon, sprites and settings.
