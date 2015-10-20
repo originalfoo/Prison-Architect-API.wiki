@@ -11,14 +11,16 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 IngredientsCooking  
-    MaxStackSize         10  
-    RenderDepth          1  
-    Sprite               StackMeals1  
-    StackSprite          StackMeals1
-    Properties           Material
-END
+`BEGIN Object`   
+
+* [`Name`](Name) `IngredientsCooking`
+* [`MaxStackSize`](MaxStackSize) `10`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Sprite`](Sprite) `StackMeals1`
+* [`StackSprite`](StackSprite) `StackMeals1`
+* [`Properties`](Properties) [`Material`](Material)
+
+`END`
 
 ##Notes
 
