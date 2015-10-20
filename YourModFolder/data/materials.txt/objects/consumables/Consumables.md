@@ -42,7 +42,12 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
 * [`Properties`](Properties) [`Sellable`](Sellable)
 * [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
 * [`RenderDepth`](RenderDepth) `1`
-* [`Sprite`](Sprite) [`<spriteId>`](objects.spritebank)
+* [`Sprite`](Sprite) [`<spriteId>`](objects.spritebank) - using [`objects.png`](objects.png)
+* [`Sprite ... *`](Sprite \(sprites.png\)) - using [`sprites.png`](sprites.png)
+  * `x <offset> y <offset>`
+  * `w <offset> h <offset>`
+  * [`RotateType`](RotateType) `<mode>`
+  * [`Marker ... *`](Marker)
 * [`SpriteScale`](SpriteScale) `<number>`
 * [`StackSprite`](StackSprite) [`<spriteId>`](objects.spritebank) - required if you defined `MaxStackSize`
 * [`Teleportable`](Teleportable) `true|false`
