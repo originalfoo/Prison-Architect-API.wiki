@@ -1,5 +1,7 @@
 ##Overview
 
+![Wood](./ui/menus/objects/consumables/Wood.png)
+
 ##Modding
 
 See [Consumables - Modding](Consumables#modding) for details on how to change menu, icon, sprites and settings.
