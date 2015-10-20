@@ -8,17 +8,19 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 Brick  
-    Toughness            1.00000  
-    MaxStackSize         20  
-    Teleportable         true  
-    Price                -50  
-    RenderDepth          1  
-    Sprite               Brick  
-    StackSprite          StackBrick
-    Properties           Material
-END
+`BEGIN Object`
+
+* [`Name`](Name) `Brick`
+* [`Toughness`](Toughness) `1.00000`
+* [`MaxStackSize`](MaxStackSize) `20`
+* [`Teleportable`](Teleportable) `true`
+* [`Price`](Price) `-50`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Sprite`](Sprite) `Brick`
+* [`StackSprite`](StackSprite) `StackBrick`
+* [`Properties`](Properties) [`Material`](Material)
+
+`END`
 
 ##Notes
 
