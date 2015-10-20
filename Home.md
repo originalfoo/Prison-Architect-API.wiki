@@ -1,10 +1,12 @@
 ##Read first!
 
-This wiki is heavily under construction. Help us by [Contributing](Contributing)!
-
-You can find the bulk of documentation here: [`data/`](data) - in that part of the wiki the sidebars are customised to have context sensitive links.
+This wiki is heavily under construction. There are lots of broken links and empty/missing pages.
 
 You can search the wiki using the search box in the "Pages" sidebar.
+
+You can find the bulk of modding documentation here: [`YourModFolder/`](YourModFolder) - in that part of the wiki the sidebars are customised to have context sensitive links.
+
+Help us improve the wiki by [Contributing](Contributing)!
 
 ***
 
