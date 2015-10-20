@@ -1,5 +1,7 @@
 ##Overview
 
+![MailUnsorted](./ui/menus/objects/consumables/MailUnsorted.png)
+
 ##Modding
 
 See [Consumables - Modding](Consumables#modding) for details on how to change menu, icon, sprites and settings.
