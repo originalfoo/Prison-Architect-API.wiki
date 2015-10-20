@@ -1,5 +1,10 @@
 ##Overview
 
+![Cabbage](./ui/menus/objects/consumables/IngredientsCooking_Cabbage.png)  
+![Potatoes](./ui/menus/objects/consumables/IngredientsCooking_Potatoes.png)  
+![Bacon](./ui/menus/objects/consumables/IngredientsCooking_Bacon.png)  
+![Eggs](./ui/menus/objects/consumables/IngredientsCooking_Eggs.png) 
+
 ##Modding
 
 The following modding options are available...
