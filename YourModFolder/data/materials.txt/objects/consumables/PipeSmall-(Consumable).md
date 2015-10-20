@@ -8,22 +8,24 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 PipeSmall  
-    ConstructionTime     1.00000  
-    MaxStackSize         10  
-    Price                -2  
-    RenderDepth          1  
-    Group                SmallPipe  
-    BlockedBy            LargePipe  
-    BlockedBy            SmallPipe  
-    BlockedBy            UtilityStation  
-    Sprite               PipeSmall  
-    StackSprite          StackPipes
-    Properties           Utility
-    Properties           Material
-    Properties           CanPlaceOnRoad
-END
+`BEGIN Object`
+
+* [`Name`](Name) `PipeSmall`
+* [`ConstructionTime`](ConstructionTime) `1.00000`
+* [`MaxStackSize`](MaxStackSize) `10`
+* [`Price`](Price) `-2`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Group`](Group) `SmallPipe`
+* [`BlockedBy`](BlockedBy) `LargePipe`
+* [`BlockedBy`](BlockedBy) `SmallPipe`
+* [`BlockedBy`](BlockedBy) `UtilityStation`
+* [`Sprite`](Sprite) `PipeSmall`
+* [`StackSprite`](StackSprite) `StackPipes`
+* [`Properties`](Properties) [`Utility`](Utility)
+* [`Properties`](Properties) [`Material`](Material)
+* [`Properties`](Properties) [`CanPlaceOnRoad`](CanPlaceOnRoad)
+
+`END`
 
 ##Notes
 
