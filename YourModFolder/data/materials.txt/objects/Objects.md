@@ -56,25 +56,25 @@ A list of known settings is shown below. Which ones you can or should use depend
 **`BEGIN Object`**
 
 * **[`Name`](Name) `<objectId>`**
-* [`AttachToWall`](AttachToWall)
-* [`AutoOrder`](AutoOrder)
-* [`AutoOrderQuantity`](AutoOrderQuantity)
+* [`AttachToWall`](AttachToWall) `true|false`
+* [`AutoOrder`](AutoOrder) [`<consumableId>`](Consumables)
+* [`AutoOrderQuantity`](AutoOrderQuantity) `<number>` - required if `AutoOrder` setting used
 * [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
-* [`ConstructionTime`](ConstructionTime)
-* [`Equipment`](Equipment) `<equipmentId>`
+* [`ConstructionTime`](ConstructionTime) `<number>`
+* [`Equipment`](Equipment) [`<equipmentId>`](Equipment)
 * [`Group *`](Group) [`<groupId>`](group)
 * [`Height`](Height) `<tiles>`
 * [`MadeOf`](MadeOf) `<id>`
-* [`MaxStackSize`](MaxStackSize) `<number>|-1`
+* [`MaxStackSize`](MaxStackSize) `<number>` - `-1` = don't stack?
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
-* [`NumSlots`](NumSlots) `<number>`
+* [`NumSlots`](NumSlots) `<number>` - must also define markers (see `Sprite` settings)
 * [`Price`](Price) `<number>`
 * [`Properties *`](Properties) `<id>`
 * [`RenderDepth`](RenderDepth) `<number>`
 * [`RenderPostOffset`](RenderPostOffset) `<number>`
 * [`RenderPreOffset`](RenderPreOffset) `<number>`
 * [`Research`](Research) [`<researchId>`](Name \(research.txt\))
-* [`Sprite`](Sprite) `<spriteId>` - using [`objects.png`](objects.png)
+* [`Sprite`](Sprite) [`<spriteId>`](objects.spritebank) - using [`objects.png`](objects.png)
 * [`Sprite ... *`](Sprite \(sprites.png\)) - using [`sprites.png`](sprites.png)
   * `x <offset> y <offset>`
   * `w <offset> h <offset>`
@@ -84,11 +84,11 @@ A list of known settings is shown below. Which ones you can or should use depend
 * [`SpriteVariants`](SpriteVariants) `<number>`
 * [`StackSprite`](StackSprite) `<spriteId>`
 * [`Teleportable`](Teleportable) `true|false`
-* [`ToolbarSprite`](ToolbarSprite) `<spriteId>`
+* [`ToolbarSprite`](ToolbarSprite) [`<spriteId>`](objects.spritebank)
 * [`Toughness`](Toughness) `<number>`
 * [`ViewRange`](ViewRange) `<number>`
 * [`Width`](Width) `<tiles>`
-* [`Workers ...`](Workers)
+* [`Workers ...`](Workers) - only for [`Processor`](Processor) objects
   * [`Worker *`](Worker) [`<entityId>`](Entities)
 * [`Workgroup`](Workgroup) `<id>`
 
