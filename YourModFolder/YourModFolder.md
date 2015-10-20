@@ -4,7 +4,7 @@ Your mods' main folder should only contain:
 
 * [`manifest.txt`](manifest.txt) - mod description, version, author, etc.
 * [`thumbnail.png`](thumbnail.png) - preview thumbnail
-* [`data/`](data) (folder)
+* [`data/`](data) - everything else goes in this folder
 
 Anything else in there will be ignored by the game, but will still uploaded to Steam if you share your mod to the Steam Workshop.
 
