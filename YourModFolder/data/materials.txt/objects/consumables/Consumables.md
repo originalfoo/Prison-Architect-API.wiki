@@ -8,7 +8,9 @@ The following modding options are available...
 
 ###Menus & Menu Icons
 
-Consumables generally don't appear on any menu, however as the `Utility` consumables (see sidebar) illustrate, it's possible to put consumables on a menu (most likely the [Objects](Objects) or [Utilities](Utilities) menus). For more details on the required settings for various menus, see [Menus](Menus). 
+Consumables generally don't appear on any menu; however as the `Utility` consumables (see sidebar) illustrate, it's possible to put consumables on a menu (most likely the [Objects](Objects) or [Utilities](Utilities) menus).
+
+For more details on the required settings for various menus, see [Menus](Menus). 
 
 ###Sprites
 
