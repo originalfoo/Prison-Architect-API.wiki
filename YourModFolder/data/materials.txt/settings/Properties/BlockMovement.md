@@ -9,7 +9,7 @@ The `BlockMovement` property/setting prevents entities from walking through the 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a `BEGIN Object ...` definition block. It can be used only once per definition block.
+The setting is used in `materials.txt` and must be within a `BEGIN Material ...` definition block (for [Materials](Materials)) or a `BEGIN Object ...` definition block (for [Objects](Objects)). It can be used only once per definition block.
 
 For [Materials](Materials) (`Material` definition block) use:
 
