@@ -2,7 +2,8 @@
 
 ##Overview
 
-![Materials](./ui/toolbar/Materials.png)
+[![Materials](./ui/toolbar/Materials.png)](Materials) 
+[![Objects](./ui/toolbar/Objects.png)](Objects)
 
 The `BlockMovement` property/setting prevents entities from walking through the object being defined.
 
