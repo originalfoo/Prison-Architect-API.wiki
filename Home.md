@@ -1,4 +1,14 @@
-Heavily under construction.
+##Read first!
+
+This wiki is heavily under construction. Help us by [Contributing](Contributing)!
+
+You can find the bulk of documentation here: [`data/`](data) - in that part of the wiki the sidebars are customised to have context sensitive links.
+
+You can search the wiki using the search box in the "Pages" sidebar.
+
+***
+
+Stuff below here is just my sort of personal to-do list for things that need doing so, uhm, ignore the rest of this page.
 
 ## Image Files
 
