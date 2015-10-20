@@ -30,5 +30,6 @@ Images:
 
 **Subfolders:**
 
+* [`fonts/`](fonts)
 * [`scripts/`](scripts)
 * [`language/`](language)
