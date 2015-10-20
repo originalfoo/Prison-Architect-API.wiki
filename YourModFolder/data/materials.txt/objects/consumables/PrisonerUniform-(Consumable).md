@@ -1,5 +1,7 @@
 ##Overview
 
+![PrisonerUniform](./ui/menus/objects/consumables/PrisonerUniform.png)
+
 ##Modding
 
 The following modding options are available...
