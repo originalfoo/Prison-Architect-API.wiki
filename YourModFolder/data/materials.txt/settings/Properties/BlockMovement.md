@@ -1,4 +1,4 @@
-> [PA Bug 10052](http://bugs.introversion.co.uk/view.php?id=10052) - the property prevents [Statics](Statics) from being dismantled or dumped
+> :warning: [PA Bug 10052](http://bugs.introversion.co.uk/view.php?id=10052) - the property prevents [Statics](Statics) from being dismantled or dumped
 
 ##Overview
 
