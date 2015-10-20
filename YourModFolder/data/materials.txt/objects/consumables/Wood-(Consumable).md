@@ -8,16 +8,18 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object
-    Name                Wood
-    MaxStackSize        20
-    RenderDepth         1
-    Price               -100
-    Sprite              Wood
-    StackSprite         StackWood
-    Properties          Material
-    Properties          Sellable
-END 
+`BEGIN Object`
+
+* [`Name`](Name) `Wood`
+* [`MaxStackSize`](MaxStackSize) `20`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Price`](Price) `-100`
+* [`Sprite`](Sprite) `Wood`
+* [`StackSprite`](StackSprite) `StackWood`
+* [`Properties`](Properties) [`Material`](Material)
+* [`Properties`](Properties) [`Sellable`](Sellable)
+
+`END`
 
 ##Notes
 
