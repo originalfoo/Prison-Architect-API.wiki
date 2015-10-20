@@ -61,7 +61,7 @@ There is a special collection of consumables relating to [Utilities](Utilities).
 
 * [`BlockedBy`](BlockedBy) `LargePipe` - only for `SmallPipe` consumable
 * [`BlockedBy`](BlockedBy) `UtilityStation`
-* [`ConstructionTime`] `1.00000` - required for menu inclusion
+* [`ConstructionTime`](ConstructionTime) `1.00000` - required for menu inclusion
 * [`Group`](Group) [`LargePipe`](Group) - only for `LargePipe` consumable
 * [`Group`](Group) [`SmallPipe`](Group) - only for `SmallPipe` consumable
 * [`Price`](Price) `<number>` - required for menu inclusion
