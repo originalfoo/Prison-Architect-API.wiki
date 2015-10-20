@@ -1,5 +1,7 @@
 ##Overview
 
+![Log](./ui/menus/objects/consumables/Log.png)
+
 ##Modding
 
 See [Consumables - Modding](Consumables#modding) for details on how to change menu, icon, sprites and settings.
