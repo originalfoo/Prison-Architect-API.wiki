@@ -23,7 +23,7 @@ Images:
 
 **[Spritebanks](filename.spritebank):**
 
-* [`complaimts.spritebank`](complaimts.spritebank)
+* [`complaints.spritebank`](complaints.spritebank)
 * [`flags.spritebank`](flags.spritebank)
 * [`interface.spritebank`](interface.spritebank)
 * [`objects.spritebank`](objects.spritebank)
