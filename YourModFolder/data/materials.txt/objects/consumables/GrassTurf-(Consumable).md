@@ -8,16 +8,18 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 GrassTurf  
-    MaxStackSize         10  
-    Price                -5  
-    RenderDepth          1  
-    Teleportable         true  
-    Sprite               GrassTurf  
-    StackSprite          StackGrass
-    Properties           Material
-END
+`BEGIN Object`
+
+* [`Name`](Name) `GrassTurf`
+* [`MaxStackSize`](MaxStackSize) `10`
+* [`Price`](Price) `-5`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Teleportable`](Teleportable) `true`
+* [`Sprite`](Sprite) `GrassTurf`
+* [`StackSprite`](StackSprite) `StackGrass`
+* [`Properties`](Properties) [`Material`](Material)
+
+`END`
 
 ##Notes
 
