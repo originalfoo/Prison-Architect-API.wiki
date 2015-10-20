@@ -6,7 +6,7 @@ The property appears to be specific to [Objects](Objects) that the user can manu
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a `BEGIN Object ...` definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a `BEGIN Object ...` definition block. It can be used only once per definition block.
 
 
 ```
