@@ -8,16 +8,18 @@ See [Consumables - Modding](Consumables#modding) for details on how to change me
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 LicensePlate
-    MaxStackSize         20
-    RenderDepth          1  
-    Price                -20
-    Sprite               Plate
-    StackSprite          StackPlates
-    Properties           Material
-    Properties           Sellable
-END
+`BEGIN Object`
+
+* [`Name`](Name) `LicensePlate`
+* [`MaxStackSize`](MaxStackSize) `20`
+* [`RenderDepth`](RenderDepth) `1`
+* [`Price`](Price) `-20`
+* [`Sprite`](Sprite) `Plate`
+* [`StackSprite`](StackSprite) `StackPlates`
+* [`Properties`](Properties) [`Material`](Material)
+* [`Properties`](Properties) [`Sellable`](Sellable)
+
+`END`
 
 ##Notes
 
