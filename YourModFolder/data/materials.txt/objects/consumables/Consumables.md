@@ -55,7 +55,7 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
 
 **`END`**
 
-####Utility consumables
+#####Utility consumables
 
 There is a special collection of consumables relating to [Utilities](Utilities). Uniquely, this collection appears on the `Utilities` menu and can be placed in-game by the player, and as a result these specific consumables have a bunch of extra settings:
 
