@@ -11,11 +11,20 @@ This optional setting is used in `materials.txt` and must be within a `BEGIN Obj
     Properties CanPlaceOnRoad
 ```
 
+##Scripting
+
+There is currently no way for scripts to determine if an object has this property.
+
+**[`data/`](data)[`scripts/`](scripts):**
+
+* [`Object.Spawn()`](Object.Spawn\(\)) ignores all placement restrictions, so `CanPlaceOnRoad` property has no effect
+* [`Object.GetMaterial()`](Object.GetMaterial\(\)) can be used to determine the material present at a given map location
+
 ##Notes
 
 By default all objects are implicitly prohibited from being placed on roads.
 
-In [`scripts/`](scripts), the [`Object.Spawn()`](Object.Spawn\(\)) function ignores any placement restrictions and can place anything on a road, regardless of this setting.
+This property only affects manual placement of objects by the player.
 
 ##See Also
 
