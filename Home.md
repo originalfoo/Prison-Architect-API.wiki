@@ -2,11 +2,11 @@
 
 This wiki is heavily under construction. There are lots of broken links and empty/missing pages.
 
+Currently we are completing about 20-30 pages of detailed documentation per day. Help us go faster by [Contributing](Contributing)!
+
 You can search the wiki using the search box in the "Pages" sidebar.
 
 You can find the bulk of modding documentation here: [`YourModFolder/`](YourModFolder) - in that part of the wiki the sidebars are customised to have context sensitive links.
-
-Help us improve the wiki by [Contributing](Contributing)!
 
 ***
 
