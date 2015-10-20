@@ -1,5 +1,7 @@
 ##Overview
 
+![LicensePlate](./ui/menus/objects/consumables/LicensePlate.png)
+
 ##Modding
 
 See [Consumables - Modding](Consumables#modding) for details on how to change menu, icon, sprites and settings.
