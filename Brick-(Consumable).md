@@ -1,5 +1,7 @@
 ##Overview
 
+![Brick](./ui/menus/objects/consumables/Brick.png)
+
 ##Modding
 
 The following modding options are available...
