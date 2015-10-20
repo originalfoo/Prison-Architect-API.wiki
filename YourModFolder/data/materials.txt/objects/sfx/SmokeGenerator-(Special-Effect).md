@@ -26,4 +26,5 @@ Note that `Fire` special effect automatically generates smoke as the fire starts
 
 ##See Also
 
-* [`Fire` (Special Effect)](Fire \(Special Effect\))
+* [Special Effects](Special Effects):
+  * [`Fire`](Fire \(Special Effect\))
