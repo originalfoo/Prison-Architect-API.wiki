@@ -1,5 +1,7 @@
 ##Overview
 
+[![Foundations](./ui/toolbar/Foundations.png)](Materials) [![Materials](./ui/toolbar/Materials.png)](Materials)
+
 The `tileset.png` file contains the sprites for all foundations, materials (walls, floors, terrain, etc) and decals (randomly placed flowers, leaves, cracks, etc).
 
 ##Modding
