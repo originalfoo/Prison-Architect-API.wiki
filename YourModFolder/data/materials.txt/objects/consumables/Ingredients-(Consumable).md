@@ -2,10 +2,10 @@
 
 ![Ingredients](./ui/menus/objects/consumables/Ingredients.gif)
 
-![Eggs](./ui/menus/objects/consumables/Ingredients_Eggs.png)
+![Cabbage](./ui/menus/objects/consumables/Ingredients_Cabbage.png)  
 ![Potatoes](./ui/menus/objects/consumables/Ingredients_Potatoes.png)  
-![Cabbage](./ui/menus/objects/consumables/Ingredients_Cabbage.png)
-![Bacon](./ui/menus/objects/consumables/Ingredients_Bacon.png)
+![Bacon](./ui/menus/objects/consumables/Ingredients_Bacon.png)  
+![Eggs](./ui/menus/objects/consumables/Ingredients_Eggs.png)  
 
 ##Modding
 
