@@ -1,24 +1,28 @@
 ##Overview
 
+![ElectricalCable](./ui/menus/objects/consumables/ElectricalCable.png)
+
 ##Modding
 
 See [Consumables - Modding](Consumables#modding) for details on how to change menu, icon, sprites and settings.
 
 For reference here is the definition of this Consumable:
 
-BEGIN Object     
-    Name                 ElectricalCable  
-    ConstructionTime     1.00000  
-    Toughness            5.00000  
-    MaxStackSize         10  
-    Price                -10  
-    RenderDepth          2  
-    Sprite               ElectricalCable  
-    StackSprite          StackCable
-    Properties           Utility
-    Properties           Material
-    Properties           CanPlaceOnRoad
-END
+`BEGIN Object`
+
+* [`Name`](Name) `ElectricalCable`
+* [`ConstructionTime`](ConstructionTime) `1.00000`
+* [`Toughness`](Toughness) `5.00000`
+* [`MaxStackSize`](MaxStackSize) `10`
+* [`Price`](Price) `-10`
+* [`RenderDepth`](RenderDepth) `2`
+* [`Sprite`](Sprite) `ElectricalCable`
+* [`StackSprite`](StackSprite) `StackCable`
+* [`Properties`](Properties) [`Utility`](Utility)
+* [`Properties`](Properties) [`Material`](Material)
+* [`Properties`](Properties) [`CanPlaceOnRoad`](CanPlaceOnRoad)
+
+`END`
 
 ##Notes
 
