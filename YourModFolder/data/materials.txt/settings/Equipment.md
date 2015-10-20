@@ -1,4 +1,4 @@
-> Were you looking for [`.Equipment`](obj.Equipment) (scripting property)?
+> Were you looking for [`.Equipment`](obj.Equipment) (scripting property) or a list of all [Equipments](Equipments) in the base game?
 
 ##Overview
 
