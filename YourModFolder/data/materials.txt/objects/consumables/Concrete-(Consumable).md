@@ -31,8 +31,6 @@ For reference here is the definition of this Consumable:
 
 * [`materials.txt`](materials.txt):
   * [`ObjectRequired`](ObjectRequired)
-* [Foundations](Materials):
-  * [`BuildingConcrete`](BuildingConcrete \Material\))
 * [Materials](Materials):
   * [`BurntFloor`](BurntFloor \Material\))
   * [`ConcreteFloor`](ConcreteFloor \Material\))
