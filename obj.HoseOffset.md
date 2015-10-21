@@ -1,0 +1,1 @@
+seen on `Fireman` entity, has .x, .y properties
