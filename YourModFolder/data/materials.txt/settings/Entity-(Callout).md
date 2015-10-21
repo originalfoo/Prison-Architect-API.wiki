@@ -1,3 +1,5 @@
+> Were you looking for [`Properties`](Properties) [`Entity`](Entity) setting?
+
 ##Overview
 
 The `` setting
