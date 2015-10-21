@@ -1,3 +1,5 @@
+> Were you looking for [Callouts](Callouts)-related [`Entity`](Entity \(Callout\)) setting?
+
 ##Overview
 
 The `Entity` property defines an [Object](Objects) as being a person.
