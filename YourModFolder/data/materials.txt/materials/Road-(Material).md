@@ -36,6 +36,10 @@ A unique (and hard-coded) feature of this material is that [Objects](Objects) ca
 
 Each map starts with a main road down the right hand side to allow [Vehicles](Vehicles) to deliver [Objects](Objects), remove [`Garbage`](Garbage) and [sell exports](Sellable). [Callouts](Callouts) also use the road. Another source of traffic is entities such as `Visitor` who travel to and from the prison on foot.
 
+The first lane is at `x 90` and the second lane is at `x 93` on an un-extended map.
+
+Vehicles travelling down the road have a [`.Speed`](obj.Speed) and [`.State`](obj.State).
+
 ##See Also
 
 * [`Concrete` (Consumable)](Concrete \(Consumable\))
