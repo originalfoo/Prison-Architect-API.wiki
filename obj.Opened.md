@@ -1,0 +1,1 @@
+Boolean value on a `Box` consumable; indicated whether the box has been opened or not.
