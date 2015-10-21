@@ -1,0 +1,1 @@
+seen on `Fireman` entity, assume it's a boolean used to determine entity type
