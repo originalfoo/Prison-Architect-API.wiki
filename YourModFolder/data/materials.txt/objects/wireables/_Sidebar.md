@@ -11,29 +11,35 @@
 
 ***
 
-**Scripting:**
+**General:**
 
-* [`data/`](data)[`scripts/`](scripts)  
+* [`PowerSwitch`](PowerSwitch \(Wired\))
+* [`SatusLight`](SatusLight \(Wired\))
 
-* [Special Effects](Special Effects) `:)`
+**[Doors](Doors):**
 
-**Categories:**
+* [`DoorControl`](DoorControl \(Wired\))
+* [`DoorTimer`](DoorTimer \(Wired\))
+* [`Servo`](Servo \(Wired\))
 
-* [Consumables](Consumables)  
-  `Properties` `Material`
-* [Cutscene Markers](Cutscene Markers)  
-  `Properties` `CutsceneMarker`
-* [Doors](Doors)  
-  `Properties` `Door`
-* [Entities](Entities)  
-  `Properties` `Entity`
-* [Trash](Trash)  
-  `Properties` `Rubbish`
-* [Statics](Statics)  
-  `Properties` `StaticObject`
-  * [Utilities](Utilities)  
-    `Properties` `Utility`
-    * [Wireables](Wireables)  
-    `Properties` `Wired`
-* [Vehicles](Vehicles)  
-  `Properties` `Vehicle`
+**CCTV:**
+
+* [`Cctv`](Cctv \(Wired\))
+* [`CctvMonitor`](CctvMonitor \(Wired\))
+
+**Logic:**
+
+* [`LogicBridge`](LogicBridge \(Wired\))
+* [`LogicCircuit`](LogicCircuit \(Wired\))
+
+**Phones:**
+
+* [`PhoneBooth`](PhoneBooth \(Wired\))
+* [`PhoneMonitor`](PhoneMonitor \(Wired\))
+* [`PressurePad`](PressurePad \(Wired\))
+
+**Commands:**
+
+* [`Wire`](Wire \(Wired\))
+* [`TidyWires`](TidyWires \(Wired\))
+* [`ShowAllWires`](ShowAllWires \(Wired\))

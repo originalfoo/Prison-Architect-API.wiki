@@ -16,21 +16,21 @@
 
 **Categories:**
 
-* [Consumables](Consumables)
-  * `Properties` `Material`
-* [Cutscene Markers](Cutscene Markers)
-  * `Properties` `CutsceneMarker`
-* [Doors](Doors)
-  * `Properties` `Door`
-* [Entities](Entities)
-  * `Properties` `Entity`
-* [Trash](Trash)
-  * `Properties` `Rubbish`
-* [Statics](Statics)
-  * `Properties` `StaticObject`
-* [Utilities](Utilities)
-  * `Properties` `Utility`
-  * [Wireables](Wireables)
-    * `Properties` `Wired`
-* [Vehicles](Vehicles)
-  * `Properties` `Vehicle`
+* [Consumables](Consumables)  
+  `Properties` `Material`
+* [Cutscene Markers](Cutscene Markers)  
+  `Properties` `CutsceneMarker`
+* [Doors](Doors)  
+  `Properties` `Door`
+* [Entities](Entities)  
+  `Properties` `Entity`
+* [Trash](Trash)  
+  `Properties` `Rubbish`
+* [Statics](Statics)  
+  `Properties` `StaticObject`
+  * [Utilities](Utilities)  
+    `Properties` `Utility`
+    * [Wireables](Wireables)  
+    `Properties` `Wired`
+* [Vehicles](Vehicles)  
+  `Properties` `Vehicle`
