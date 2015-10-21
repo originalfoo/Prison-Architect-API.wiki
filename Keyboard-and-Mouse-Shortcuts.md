@@ -2,20 +2,40 @@
 
 Known keyboard shortcuts are listed below:
 
-* `space` - pause game (unless you have PowerStation selected in which case it turns it on/off)
-* `1`, `2`, `3` - change game speed (unless escape mode...)
-* `1`, `2` - (escape mode only) equip, un-equip items you're carrying
-* `w`, `a`, `s`, `d` - scroll the map
-* `arrow keys` - scroll the map
-* `q` and `e` - zoom in and out of the map
-* `+` and `-` - change UI scaling (make menus, etc, bigger or smaller)
-* `F3` - select a [scripted](scripts) object and press `F3` to display its [script debugger](scripts#debugging)
-* `h` - with Firemen selected, press `h` and they will hose in the direction of the mouse pointer
-* `r` - while placing an object or utility, press `r` to rotate it (some items don't support rotation)
-* `Tab` - if multiple objects are on the map tile under the mouse, pressing `Tab` cycles between them
-* `Esc` - game menu
+* `space`:
+  * if power station selected, toggles it on/off
+  * otherwise, pause game
+* `1`, `2`, `3:
+  * if sandbox mode, change game speed
+  * if escape mode, `1` equips and `2` un-equips items your carrying
+* `w`, `a`, `s`, `d`, `arrow keys`:
+  * scroll the map
+* `q` and `e`:
+  * if sandbox mode, zoom in and out on the map
+  * if escape mode, cycle through team
+* `+`, `-`:
+  * increase/decrease UI (menus, etc) scaling
+  * note: don't need to use `Shift` key, so `=` is equivalent to `+`
+* `F3`:
+  * if [scripted](scripts) object selected, displays its [script debugger](scripts#debugging)
+* `h`:
+  * if [firemen](Fireman \(Entity\)) selected, causes them to hose in the general direction of the mouse pointer
+* `r`:
+  * while placing an [object](Objects) or [utility](Utilities), rotates the item
+  * some items can't be rotated (eg. [washing machine](WashingMachine \(Static\)))
+* `Tab`:
+  * if multiple objects under the mouse pointer, cycles between them
+* `Esc`:
+  * if a menu or dialog open, closes it
+  * otherwise, displays game menu
 
 Known mouse shortcuts are listed below:
 
-* `middle` - while placing na object or utility, press `middle` button to rotate it (some items don't support rotation)
-* `right` - used to cancel jobs/tasks, can also be used to toggle some items (like power switch)
+* `middle-click`:
+  * equivalent to `r` keyboard shortcut
+* `right-click`:
+  * if controllable entity selected, orders it to move to clicked location
+  * if hovering over a door, opens or closes it
+  * if hovering over a switch, toggles it on/off
+  * if hovering over a logic circuit, changes it's mode
+  * if hovering over a construction task, cancels it
