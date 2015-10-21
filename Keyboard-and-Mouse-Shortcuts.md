@@ -3,7 +3,8 @@
 Known keyboard shortcuts are listed below:
 
 * `space` - pause game (unless you have PowerStation selected in which case it turns it on/off)
-* `1`, `2`, `3` - change game speed (does not work in escape mode as of 1.0 release)
+* `1`, `2`, `3` - change game speed (unless escape mode...)
+* `1`, `2` - (escape mode only) equip, un-equip items you're carrying
 * `w`, `a`, `s`, `d` - scroll the map
 * `arrow keys` - scroll the map
 * `q` and `e` - zoom in and out of the map
