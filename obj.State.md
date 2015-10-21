@@ -1,5 +1,7 @@
 Seen on a `FireEngine` vehicle
 
-* `Waiting` - Means the vehicle is waiting where it parked.
+* `nil` - no value indicates truck is driving down road
+* `Waiting` - Means the vehicle is waiting where it parked (seen on FireEngine)
+* `Processing` - Vehicle is un/loading (seen on SupplyTruck)
 
 Assume other values are things like `Arriving` and `Leaving`? Likely to be applicable to all vehicles.
