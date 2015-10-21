@@ -2,6 +2,8 @@
 
 ##Overview
 
+[![Staff](./ui/toolbar/Staff.png)](Entities) 
+
 The `Entity` property defines an [Object](Objects) as being a person.
 
 ##Syntax
