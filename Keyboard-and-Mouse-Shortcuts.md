@@ -12,6 +12,7 @@ Known keyboard shortcuts are listed below:
 * `F3` - select a [scripted](scripts) object and press `F3` to display its [script debugger](scripts#script-debugger)
 * `h` - with Firemen selected, press `h` and they will hose in the direction of the mouse pointer
 * `r` - while placing an object or utility, press `r` to rotate it (some items don't support rotation)
+* `Tab` - if multiple objects are on the map tile under the mouse, pressing `Tab` cycles between them
 * `Esc` - game menu
 
 Known mouse shortcuts are listed below:
