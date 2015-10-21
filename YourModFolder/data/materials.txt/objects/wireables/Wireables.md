@@ -8,8 +8,13 @@ The following modding options are available...
 
 ###Menus & Menu Icons
 
-To make something wireable, it requires the `Properties` `Wired` settting 
+Wireables appear in the [Utilities](Utilities) menu, so long as they have the following settings in the definition block (see Wireable Definitions later).
 
+* [`Name`](Name) `<wireableId>`
+* [`Price`](Price) - `0` or above
+* [`ConstructionTime`](ConstructionTime) - `0` or above (`-1` removes from menu)
+* [`Properties`](Properties) [`Wired`](Wired)
+ 
 For stuff on other menus, see [Menus](Menus). 
 
 ###Sprites
@@ -23,23 +28,28 @@ If you're using a sprite that's _already part of the base game_, use the first a
 
 If you want to use a _custom sprite_, use the second approach (`sprites.png`). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
 
-###Consumable Definitions
+###Wireable Definitions
 
-Add or replace consumables using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Material` setting to denote that the object is a consumable.
+Add or replace wireables using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Wired` setting to denote that the object is a wireable.
 
 A list of known settings is shown below. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, the others are optional.
 
 **`BEGIN Object`**
 
-* **[`Name`](Name) `<wireableId>`**
-* [`MadeOf`](MadeOf) `<id>`
-* [`MaxStackSize`](MaxStackSize) `<number>` - must also define `StackSprite` setting (see below)
+* **[`Name`](Name) `<objectId>`**
+* [`AttachToWall`](AttachToWall) `true|false`
+* [`BlockedBy *`](BlockedBy) [`<groupId>`](group)
+* [`ConstructionTime`](ConstructionTime) `<number>`
+* [`Group *`](Group) [`<groupId>`](group)
+* [`Height`](Height) `<tiles>`
+* [`MadeOf`](MadeOf) `Composite`
 * [`MoveSpeedFactor`](MoveSpeedFactor) `<number>`
+* [`NumSlots`](NumSlots) `<number>` - must also define markers (see `Sprite` settings)
 * [`Price`](Price) `<number>`
-* **[`Properties`](Properties) [`Material`](Material)** - required to identify object as a consumable
-* [`Properties`](Properties) [`Sellable`](Sellable)
-* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
-* [`RenderDepth`](RenderDepth) `1`
+* [`Properties *`](Properties) `<id>`
+*** [`Properties`](Properties) `Wireable`**
+* [`RenderDepth`](RenderDepth) `<number>` - usually `2` or `3`
+* [`Research`](Research) [`<researchId>`](Name \(research.txt\))
 * [`Sprite`](Sprite) [`<spriteId>`](objects.spritebank) - using [`objects.png`](objects.png)
 * [`Sprite ... *`](Sprite \(sprites.png\)) - using [`sprites.png`](sprites.png)
   * `x <offset> y <offset>`
@@ -47,21 +57,32 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
   * [`RotateType`](RotateType) `<mode>`
   * [`Marker ... *`](Marker)
 * [`SpriteScale`](SpriteScale) `<number>`
-* [`StackSprite`](StackSprite) [`<spriteId>`](objects.spritebank) - required if you defined `MaxStackSize`
+* [`SpriteVariants`](SpriteVariants) `<number>`
 * [`Teleportable`](Teleportable) `true|false`
+* [`ToolbarSprite`](ToolbarSprite) [`<spriteId>`](objects.spritebank)
 * [`Toughness`](Toughness) `<number>`
+* [`Width`](Width) `<tiles>`
 
 **`END`**
 
 ###Scripting
 
-Wireables will be basically useless without scripting. The key properties your script will need to interact with are:
+Wireables will be basically useless without scripting.
+
+**[`data/`](data)[`scripts/`](scripts):**
+
+The key properties your script will need to interact with are:
 
 * [`.Connections`](obj.Connections)
 * [`.Triggered`](obj.Triggered)
 * [`.TriggeredBy`](obj.TriggeredBy)
-* [`.TriggerTime`](obj.TriggerTime)
+* [`.TriggeredTime`](obj.TriggeredTime)
 * [`.Wired`](obj.Wired)
+
+Also of interest are:
+
+* [`.ExternalPower`](obj.ExternalPower)
+* [`.Powered`](obj.Powered)
 
 todo: grants.lua
 
