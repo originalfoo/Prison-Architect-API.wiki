@@ -3,6 +3,7 @@ Seen on a `FireEngine` vehicle
 * `nil` - no value indicates truck is driving down road
 * `Waiting` - Means the vehicle is waiting where it parked (seen on FireEngine)
 * `Processing` - Vehicle is un/loading (seen on SupplyTruck)
+* `Leaving` - Vehicle is leaving (seen on Ambulance)
 
 Assume other values are things like `Arriving` and `Leaving`? Likely to be applicable to all vehicles.
 
