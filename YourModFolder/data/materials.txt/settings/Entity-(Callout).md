@@ -2,6 +2,8 @@
 
 ##Overview
 
+[![Emergencies](./ui/toolbar/Emergencies.png)](Callouts)
+
 The `` setting
 
 ##Syntax
