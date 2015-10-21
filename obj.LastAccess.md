@@ -1,0 +1,1 @@
+seen on `Stack` object, time the stack was last accessed (eg. adding/removing stuff)
