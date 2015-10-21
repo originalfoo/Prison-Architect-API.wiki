@@ -22,7 +22,7 @@
 * [`Capturable`](Capturable) `true|false`
 * [`ConstructionTime`](ConstructionTime) `<time>`
 * [`Contraband ... *`](Contraband) `<eqipId>`
-* [`Entity`](Entity) [`<entityId>`](Entities)
+* [`Entity`](Entity \(Callout\)) [`<entityId>`](Entities)
 * [`Equipment`](Equipment) `<equipmentId>`
 * [`Group`](Group) [`<groupId>`](group)
 * [`Height`](Height) `<tiles>`
@@ -67,7 +67,7 @@
 * [`ToolbarSprite`](ToolbarSprite) `<spriteId>`
 * [`Toughness`](Toughness) `<number>`
 * [`TwoHanded`](TwoHanded) `true|false`
-* [`Vehicle`](Vehicle) `<vehicleId>`
+* [`Vehicle`](Vehicle \(Callout\)) `<vehicleId>`
 * [`ViewRange`](ViewRange) `<tiles>`
 * [`Width`](Width) `<tiles>`
 * [`Workers ...`](Workers)
