@@ -1,5 +1,7 @@
 > [PA MotherBug 9631](http://bugs.introversion.co.uk/view.php?id=9631) - don't use this setting on [Doors](Doors)!
 
+[![Utilities](./ui/toolbar/Utilities.png)](Utilities) 
+
 ##Overview
 
 The `Wired` setting indicates that an [Object](Objects) can have wired connections, allowing it to transmit data to other `Wired` objects.
