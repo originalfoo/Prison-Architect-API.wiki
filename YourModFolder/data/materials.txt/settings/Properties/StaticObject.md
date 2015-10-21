@@ -1,12 +1,15 @@
 > Were you looking for [`Group`](Group) [`StaticObject`](Group) or [`BlockedBy`](BlockedBy) [`StaticObject`](Group)?
 
+[![Objects](./ui/toolbar/Objects.png)](Objects) 
+[![Utilities](./ui/toolbar/Utilities.png)](Utilities) 
+
 ##Overview
 
 The `StaticObject` property defines the object to be a [static](Statics) (something that doesn't move) and adds two new options to its info panel: "Dismantle" and "Dump".
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a `BEGIN Object ...` definition block. It can be used only once per definition block.
 
 
 ```
