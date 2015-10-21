@@ -23,6 +23,9 @@ Known keyboard shortcuts are listed below:
 * `r`:
   * while placing an [object](Objects) or [utility](Utilities), rotates the item
   * some items can't be rotated (eg. [washing machine](WashingMachine \(Static\)))
+* `Shift`:
+  * if held down while adding wired connections, allows multiple connections to be placed from the same source
+  * if ordering guards, emergency services, etc., does not de-select them after issuing a movement command (right-click)
 * `Tab`:
   * if multiple objects under the mouse pointer, cycles between them
 * `Esc`:
@@ -35,6 +38,7 @@ Known mouse shortcuts are listed below:
   * equivalent to `r` keyboard shortcut
 * `right-click`:
   * if controllable entity selected, orders it to move to clicked location
+    * prevent de-selection by holding down `Shift` key when issuing command
   * if hovering over a door, opens or closes it
   * if hovering over a switch, toggles it on/off
   * if hovering over a logic circuit, changes it's mode
