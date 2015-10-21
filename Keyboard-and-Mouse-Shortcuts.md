@@ -9,7 +9,7 @@ Known keyboard shortcuts are listed below:
 * `arrow keys` - scroll the map
 * `q` and `e` - zoom in and out of the map
 * `+` and `-` - change UI scaling (make menus, etc, bigger or smaller)
-* `F3` - select a [scripted](scripts) object and press `F3` to display its [script debugger](scripts#script-debugger)
+* `F3` - select a [scripted](scripts) object and press `F3` to display its [script debugger](scripts#debugging)
 * `h` - with Firemen selected, press `h` and they will hose in the direction of the mouse pointer
 * `r` - while placing an object or utility, press `r` to rotate it (some items don't support rotation)
 * `Tab` - if multiple objects are on the map tile under the mouse, pressing `Tab` cycles between them
