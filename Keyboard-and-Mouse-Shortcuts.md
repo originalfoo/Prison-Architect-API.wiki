@@ -5,7 +5,7 @@ Known keyboard shortcuts are listed below:
 * `space`:
   * if power station selected, toggles it on/off
   * otherwise, pause game
-* `1`, `2`, `3:
+* `1`, `2`, `3`:
   * if sandbox mode, change game speed
   * if escape mode, `1` equips and `2` un-equips items your carrying
 * `w`, `a`, `s`, `d`, `arrow keys`:
