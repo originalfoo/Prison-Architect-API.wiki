@@ -47,7 +47,7 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
 * [`NumSlots`](NumSlots) `<number>` - must also define markers (see `Sprite` settings)
 * [`Price`](Price) `<number>`
 * [`Properties *`](Properties) `<id>`
-*** [`Properties`](Properties) `Wireable`**
+* **[`Properties`](Properties) [`Wireable`](Wireable)**
 * [`RenderDepth`](RenderDepth) `<number>` - usually `2` or `3`
 * [`Research`](Research) [`<researchId>`](Name \(research.txt\))
 * [`Sprite`](Sprite) [`<spriteId>`](objects.spritebank) - using [`objects.png`](objects.png)
