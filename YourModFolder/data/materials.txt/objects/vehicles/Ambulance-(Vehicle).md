@@ -7,14 +7,14 @@ See [Vehicles - Modding](Vehicles#modding) for details on how to change menu, ic
 For reference here is the definition of this Vehicle:
 
 `BEGIN Object`
-* [`Name`]() `Ambulance`
-* [`Width`]() `2`
-* [`Height`]() `5`
-* [`MaxStackSize`]() `-1`
-* [`NumSlots`]() `4`
-* [`Sprite`]() `Ambulance`
-* [`SpriteScale`]() `1.2`
-* [`Properties`]() `Vehicle`
+* [`Name`](Name) `Ambulance`
+* [`Width`](Width) `2`
+* [`Height`](Height) `5`
+* [`MaxStackSize`](MaxStackSize) `-1`
+* [`NumSlots`](NumSlots) `4`
+* [`Sprite`](Sprite) `Ambulance`
+* [`SpriteScale`](SpriteScale) `1.2`
+* [`Properties`](Properties) [`Vehicle`](Vehicle)
 
 `END`
 
