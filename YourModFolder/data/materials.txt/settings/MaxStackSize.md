@@ -55,7 +55,7 @@ If a stack is chosen, then units of the item will be removed from it as necessar
 
 Note that if the stack has available capacity, more items may be added to it at any time.
 
-**Sprites**
+**Effects on sprites**
 
 The sprites used for a stack differ depending on the type of stack:
 
@@ -73,16 +73,22 @@ The primary effect on scripting is that a stackable item can be depicted as two 
 * In the individual form, the object will have a [`.Type`](obj.Type) of whatever it's [`Name`](Name) is defined as in `materials.txt`. It will use its own sprite.
 * In the stacked form, the object will have a `.Type` of either `Stack` or `Box` (see earlier to work out which applies) and the [`.Contents`](obj.Contents) property of the stack will be the `Name` of whatever is in the stack.
 
+A `Stack` or `Box` object is an individual item containing `.Quantity` (up to a `MaxStackSize`) of `.Contents`.
+
 ##See Also
 
 * [`data/`](data)[`materials.txt`](materials.txt):
   * [`Properties`](Properties) [`ShelfObject`](ShelfObject)
-  * [`Sprite - objects.png`)](Sprite) or [`Sprite - sprites.png`](Sprite \(sprites.png\))
+  * [`Sprite - objects.png`](Sprite)
+  * [`Sprite - sprites.png`](Sprite \(sprites.png\))
   * [`StackSprite`](StackSprite)
 * [Consumables](Consumables):
   * [`Stack`](Stack \(Consumable\))
   * [`Box`](Box \(Consumable\))
 * [`data/`](data)[`scripts/`](scripts):
-  * [`.Contents`](obj.Contents)
+  * [`.Contents`](obj.Contents) - object type of items in a stack
   * [`.LastAccess`](obj.LastAccess)
+  * [`.Opened`](obj.Opened)
   * [`.Quantity`](obj.Quantity)
+  * [`.SubType`](obj.SubType)
+  * [`.Type`] - object type of individual items
