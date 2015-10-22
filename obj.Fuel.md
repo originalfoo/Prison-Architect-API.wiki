@@ -1,0 +1,1 @@
+Seen on `Fire` special effect; assume numeric and when it reaches 0 the fire goes out?
