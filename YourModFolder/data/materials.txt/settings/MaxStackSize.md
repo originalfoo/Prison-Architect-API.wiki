@@ -64,21 +64,25 @@ The sprites used for a stack differ depending on the type of stack:
   ** Boxes can be [`.Opened`](obj.Opened) which changes the sprite used for the box; but the label will remain
 * `Stack` stacks will use the [`StackSprite`](StackSprite) associated with their contents:
   * The piece of the sprite shown depends on the quantity of items in the stack
+* Both `Box` and `Stack` sprites will always be south-facing
 
 **[`data/`](data)[`scripts/`](scripts)**
 
-The primary effect on scripting is that a stackable item can be depicted as two completely different objects on the map.
+The primary effect on scripting is that a stackable item can be depicted as two completely different types of object on the map:
 
-In it's individual form, it will have a [`.Type`](obj.Type) of whatever it's [`Name`](Name) is defined as in `materials.txt`.
-
-In it's stacked form, it will have a `.Type` of either `Stack` or `Box` (see earlier to work out which applies) and the [`.Contents`](obj.Contents) property of the stack will be the `Name` of whatever is in the stack.
+* In the individual form, the object will have a [`.Type`](obj.Type) of whatever it's [`Name`](Name) is defined as in `materials.txt`. It will use its own sprite.
+* In the stacked form, the object will have a `.Type` of either `Stack` or `Box` (see earlier to work out which applies) and the [`.Contents`](obj.Contents) property of the stack will be the `Name` of whatever is in the stack.
 
 ##See Also
 
-* [`Properties`](Properties) [`ShelfObject`](ShelfObject)
-* [`StackSprite`](StackSprite)
-* [Stack (Object)]
-* [Box (Object)]
-* [Consumables](Consumables)
-* [`.Contents`](obj.Contents)
-* [`.Quantity`](obj.Quantity)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`Properties`](Properties) [`ShelfObject`](ShelfObject)
+  * [`Sprite - objects.png`)](Sprite) or [`Sprite - sprites.png`](Sprite \(sprites.png\))
+  * [`StackSprite`](StackSprite)
+* [Consumables](Consumables):
+  * [`Stack`](Stack \(Consumable\))
+  * [`Box`](Box \(Consumable\))
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.Contents`](obj.Contents)
+  * [`.LastAccess`](obj.LastAccess)
+  * [`.Quantity`](obj.Quantity)
