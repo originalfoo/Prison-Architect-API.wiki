@@ -37,7 +37,7 @@ There are two types of stack object:
   * A `Box` will also be used for anything that does not define a [`StackSprite`](StackSprite)
 * [`Stack`](Stack \(Consumable\)) - used for [Consumables](Consumables)
 
-Note: [Materials](Materials) define a [`RequiredObject`](RequiredObject) (specifically, a Consumable), and it's the Consumable that you see being delivered in stacks.
+Note: [Materials](Materials) define a [`ObjectRequired`](ObjectRequired) (specifically, a Consumable), and it's the Consumable that you see being delivered in stacks.
 
 **Effects on deliveries**
 
@@ -78,17 +78,29 @@ A `Stack` or `Box` object is an individual item containing `.Quantity` (up to a 
 ##See Also
 
 * [`data/`](data)[`materials.txt`](materials.txt):
+  * [`AutoOrder`](AutoOrder)
+  * [`AutoOrderQuantity`](AutoOrderQuantity)
+  * [`Properties`](Properties) [`MobileObject`](MobileObject)
+  * [`Properties`](Properties) [`Rubbish`](Rubbish)
+  * [`Properties`](Properties) [`Sellable`](Sellable)
   * [`Properties`](Properties) [`ShelfObject`](ShelfObject)
+  * [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
+  * [`Properties`](Properties) [`Uncloneable`](Uncloneable)
   * [`Sprite - objects.png`](Sprite)
   * [`Sprite - sprites.png`](Sprite \(sprites.png\))
   * [`StackSprite`](StackSprite)
+  * [`Teleportable`](Teleportable)
 * [Consumables](Consumables):
   * [`Stack`](Stack \(Consumable\))
   * [`Box`](Box \(Consumable\))
 * [`data/`](data)[`scripts/`](scripts):
+  * [`.Carried`](obj.Carried) - numeric, not boolean!
+  * [`.CarrierId`](obj.CarrierId)
+  * [`.Carrying`](obj.Carrying)
   * [`.Contents`](obj.Contents) - object type of items in a stack
+  * [`.Hidden`](obj.Hidden)
   * [`.LastAccess`](obj.LastAccess)
   * [`.Opened`](obj.Opened)
   * [`.Quantity`](obj.Quantity)
   * [`.SubType`](obj.SubType)
-  * [`.Type`] - object type of individual items
+  * [`.Type`](obj.Type) - object type of individual items
