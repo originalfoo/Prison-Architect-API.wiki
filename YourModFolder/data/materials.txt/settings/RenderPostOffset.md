@@ -1,6 +1,6 @@
 ##Overview
 
-The `` setting
+The `RenderPostOffset` setting
 
 ##Syntax
 
