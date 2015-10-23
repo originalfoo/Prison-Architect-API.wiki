@@ -53,7 +53,9 @@ BEGIN "[i 89]" Name DogCrateTop      x 36  y 56  w 2  h 4  RotateType 1  TopAlig
 
 What we think happens is that the game looks for the main sprite `DogCrate` and then because of `RenderPostOffset` it knows that their is a second sprite that comes after ("post") the main sprite. But that gives us `DogCrateToolbar`! What we think happens is that the game keeps searching until it finds a sprite that has the same `x`, `y` and `RotateType` as the main sprite, in which case it would find `DogCrateTop`. Alternatively it could be hard-coded in to the base game.
 
-> It's not yet known if you can use `RenderPostOffset` in conjunction with [`sprites.png`](sprites.png) format [`Sprite`](Sprite \(sprites.png\)) settings where you can define multiple sprites in the object's definition block.
+If the second sprite is defined earlier in the file, you'll notice that [`RenderPreOffset`](RenderPreOffset) is used instead.
+
+> It's not yet known if you can use `RenderPostOffset` in conjunction with [`sprites.png`](sprites.png) format [`Sprite`](Sprite \(sprites.png\)) settings which allow you to define multiple sprites in the object's definition block.
 
 ##See Also
 
