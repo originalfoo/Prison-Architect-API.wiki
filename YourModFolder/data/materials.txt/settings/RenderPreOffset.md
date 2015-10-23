@@ -44,9 +44,17 @@ The render depth is determined as follows:
 RoadGatePosts RenderDepth = RoadGate RenderDepth + RenderPreOffset
 ```
 
-This means that the `RoadGatePosts` won't block vehicle movement; their render depth is `0` and vehicles have render depth of `2` (same as the `RoadGate`).
+The z-indexes (render depths) are therefore:
+
+* `0` - `RoadGatePosts`
+* `2` - [Vehicles](Vehicles)
+* `2` - `RoadGate`
+
+Because `RoadGate` is on same z-index as the vehicles it will block their movement when closed, while the `RoadGatePosts` which are on a lower z-index will not block movement.
 
 And how is the second sprite defined to be `RenderGatePosts`? We don't know - assumption is that it's hard-coded in game.
+
+We also don't know what the difference is between `RenderPreOffset` and `RenderPostOffset`.
 
 > It's not yet known if you can use `RenderPostOffset` in conjunction with [`sprites.png`](sprites.png) format [`Sprite`](Sprite \(sprites.png\)) settings which allow you to define multiple sprites in the object's definition block.
 
