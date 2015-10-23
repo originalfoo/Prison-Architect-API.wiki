@@ -27,7 +27,7 @@ If you want to use a _custom sprite_, use the second approach (`sprites.png`). T
 
 ###Vehicle Definitions
 
-Add or replace vehicles using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Vehicle` setting to denote that the object is a consumable.
+Add or replace vehicles using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Vehicle` setting to denote that the object is a vehicle.
 
 A list of known settings is shown below. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, the others are optional.
 
