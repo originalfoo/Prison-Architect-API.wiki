@@ -45,9 +45,9 @@ ServingTableLid RenderDepth = ServingTable RenderDepth + RenderPostOffset
 
 The z-indexes (render depths) are therefore:
 
-* `0` - `ServingTable` sprite
-* `1` - food and trays
 * `2` - `ServingTableLid` sprite
+* `1` - `Meal` and `FoodTray` consumables
+* `0` - `ServingTable` sprite
 
 And how is the second sprite defined to be `ServingTableLid`? We don't know - assumption is that it's hard-coded in game.
 
