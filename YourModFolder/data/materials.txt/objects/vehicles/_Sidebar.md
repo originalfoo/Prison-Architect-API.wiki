@@ -11,17 +11,17 @@
 
 **Automated:**
 
-* [`PrisonerBus`](Ambulance \(Vehicle\))
-* [`SupplyTruck`](Ambulance \(Vehicle\))
-* [`Hearse`](Ambulance \(Vehicle\))
+* [`PrisonerBus`](PrisonerBus \(Vehicle\))
+* [`SupplyTruck`](SupplyTruck \(Vehicle\))
+* [`Hearse`](Hearse \(Vehicle\))
 
 **Callouts:**
 
 * [`Ambulance`](Ambulance \(Vehicle\))
-* [`FireEngine`](Ambulance \(Vehicle\))
-* [`RiotVan`](Ambulance \(Vehicle\))
-* [`TroopTruck`](Ambulance \(Vehicle\))
+* [`FireEngine`](FireEngine \(Vehicle\))
+* [`RiotVan`](RiotVan \(Vehicle\))
+* [`TroopTruck`](TroopTruck \(Vehicle\))
 
 **Other:**
 
-* [`Limo`](Ambulance \(Vehicle\))
+* [`Limo`](Limo \(Vehicle\))
