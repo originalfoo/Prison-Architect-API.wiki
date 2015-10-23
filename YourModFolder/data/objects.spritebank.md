@@ -8,6 +8,8 @@ It looks like they ran out of space in the `objects.png` and decided to spill ov
 
 ![CrazyShit](./YourModFolder/data/objects.spritebank.png)
 
+(Thanks to Trixi for working this out!)
+
 ###Sprites
 
 The sprites are defined as with any other [`.spritebank`](filename.spritebank) file, the main difference being:
@@ -64,3 +66,8 @@ At first glance, there is nothing in a `.spritebank` file that associates a _mar
 * If the **marker** position falls within the area of a **sprite**, then it is associated with that sprite.
 
 > This is notably different to the markers defined in `materials.txt` where, the `Marker` is defined within the `BEGIN Sprite ...` block to clearly associate it with the sprite, and the markers' `x` and `y` values are offsets from the top-left of the sprite.
+
+Thanks to Meppi, we can actually show you where all the markers are (the number on each marker is it's `i` number from `objects.spritebank`):
+
+![Markers - objects.png](marker_objects.jpg)
+![Markers - people.png](marker_people.jpg)
