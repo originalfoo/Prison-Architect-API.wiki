@@ -28,7 +28,7 @@ Values:
 local find = this.GetNearbyObjects
 
 -- delete all inactive CCTV cameras
-for cctv in next, find( 'Cctv', 1000 )
+for cctv in next, find( 'Cctv', 1000 ) do
   if not cctv.Active then
     cctv.Delete()
   end
