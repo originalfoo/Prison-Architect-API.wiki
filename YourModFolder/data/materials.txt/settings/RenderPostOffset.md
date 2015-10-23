@@ -16,7 +16,7 @@ Where `<number>` is an integer (positive or negative). This is added to the obje
 ##Example
 
 ```
-    RenderPostOffset     3
+    RenderPostOffset     2
 ```
 
 ##Scripting
@@ -24,36 +24,34 @@ Where `<number>` is an integer (positive or negative). This is added to the obje
 Scripts cannot currently access this setting.
 ##Notes
 
-To try and explain this setting, we'll refer to a base game object that uses it - the `DogCrate` static.
+To try and explain this setting, we'll refer to a base game object that uses it - the `ServingTable` static. It consists of two sprites:
 
-Here are some pertinent settings form the definition of `DogCrate` in `materials.txt`:
+* `ServingTable` - the actual table
+* `ServingTableLid` - a glass lid that sits on top
 
-* `RenderPostOffset` `3`
-* [`Sprite`](Sprite) `DogCrate` -- main sprite
+Here are some pertinent settings from the definition of `ServingTable` in `materials.txt`:
 
-You'll notice that it doesn't define a `RenderDepth` setting, so the z-index of the main sprite will default to `0`.
+* `RenderPostOffset` `2`
+* [`RenderDepth`](RenderDepth) - not defined, defaults to `0`
+* [`Sprite`](Sprite) `ServingTable` -- main sprite
 
-Now, the second sprite, which you'll notice also isn't defined (we'll discuss that later) can't use the same z-index. Why? Because a `Dog` needs to be able to get inside the crate (above the main sprite, and below the second sprite).
+You notice two things - the `ServingTableLid` and its render depth aren't defined.
 
-To define the z-index of the second sprite, the `DogCrateTop` (it's lid), `RenderPostOffset` is used. Think of it as '_an offset from the RenderDepth of main sprite_'. You get this:
-
-```
-Second Sprite RenderDepth = Main Sprite RenderDepth + RenderPostOffset
-```
-
-Our main sprite has a render depth of `0`, so that means that the second sprite has a render depth of `3`. The `Dog` has a render depth of `2`, so it appears above the `DogCrate` and below the `DogCrateTop`.
-
-We should probably talk about how that second sprite is defined, yes? Well, truth is we're not really sure. We can see the definitions in [`objects.spritebank`](objects.spritebank) are:
+The render depth is determined as follows:
 
 ```
-BEGIN "[i 87]" Name DogCrate         x 36  y 52  w 2  h 4  RotateType 1  TopAligned false  END
-BEGIN "[i 88]" Name DogCrateToolbar  x 36  y 57  w 2  h 2  RotateType 0  TopAligned false  END
-BEGIN "[i 89]" Name DogCrateTop      x 36  y 56  w 2  h 4  RotateType 1  TopAligned false  END
+ServingTableLid RenderDepth = ServingTable RenderDepth + RenderPostOffset
 ```
 
-What we think happens is that the game looks for the main sprite `DogCrate` and then because of `RenderPostOffset` it knows that their is a second sprite that comes after ("post") the main sprite. But that gives us `DogCrateToolbar`! What we think happens is that the game keeps searching until it finds a sprite that has the same `x`, `y` and `RotateType` as the main sprite, in which case it would find `DogCrateTop`. Alternatively it could be hard-coded in to the base game.
+The z-indexes (render depths) are therefore:
 
-If the second sprite is defined earlier in the file, you'll notice that [`RenderPreOffset`](RenderPreOffset) is used instead.
+* `0` - `ServingTable` sprite
+* `1` - food and trays
+* `2` - `ServingTableLid` sprite
+
+And how is the second sprite defined to be `ServingTableLid`? We don't know - assumption is that it's hard-coded in game.
+
+Also, we don't really know what the difference is between `RenderPostOffset` and `RenderPreOffset`.
 
 > It's not yet known if you can use `RenderPostOffset` in conjunction with [`sprites.png`](sprites.png) format [`Sprite`](Sprite \(sprites.png\)) settings which allow you to define multiple sprites in the object's definition block.
 
