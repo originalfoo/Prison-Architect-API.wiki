@@ -46,9 +46,8 @@ RoadGatePosts RenderDepth = RoadGate RenderDepth + RenderPreOffset
 
 The z-indexes (render depths) are therefore:
 
+* `2` - `RoadGate` and [Vehicles](Vehicles)
 * `0` - `RoadGatePosts`
-* `2` - [Vehicles](Vehicles)
-* `2` - `RoadGate`
 
 Because `RoadGate` is on same z-index as the vehicles it will block their movement when closed, while the `RoadGatePosts` which are on a lower z-index will not block movement.
 
