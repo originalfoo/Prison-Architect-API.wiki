@@ -27,10 +27,10 @@ Scripts cannot currently access this setting.
 
 To try and explain this setting, we'll refer to a base game object that uses it - the `RoadGate ` door. It consists of two sprites:
 
-* `RoadGate` - the big that slides sideways when the door opens
+* `RoadGate` - the big door that slides sideways when the door opens
 * `RoadGatePosts` - the pillars either side of the gate that don't move
 
-Here are some pertinent settings form the definition of `RoadGate` in `materials.txt`:
+Here are some pertinent settings from the definition of `RoadGate` in `materials.txt`:
 
 * `RenderPreOffset` `-2`
 * [`RenderDepth`](RenderDepth) `2`
