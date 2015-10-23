@@ -2,25 +2,42 @@
 
 ![Staff](./ui/toolbar/Staff.png)
 
-Entity objects define all the people in your prison, including staff, prisoners, contractors and call-in services.
+Entities are a category of [Objects](Objects) that define people - including staff, prisoners, visitors and any other person you see on the map.
 
-Standard game entities are listed in the sidebar.
+##Modding
 
-##Notes
+The following modding options are available...
 
-In order for an entity to appear on the "Staff" menu a [`Price`](Price) must be defined (even if it is `0`), and the [`ConstructionTime`](ConstructionTime) must be greater than or equal to `0`.
+###Menus & Menu Icons
 
-While the three `BlockedBy` settings are optional, they are always specified otherwise entities would start walking through walls, etc.
+Entities will appear on the "Staff" menu, but only if they have the following settings:
 
-The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity layer, anything above it appears in front of the entity layer. A notable mod that uses a different value is the Aviation mod (see scripted examples below).
+* [`Name`](Name) `<entityId>`
+* [`Price`](Price) - if `0`, `-1`, or not defined, the entity will _not_ appear on menu
+* [`Properties`](Properties) [`Entity`](Entity)
 
-[`Administrator`](Administrator) staff, who crave [`Equipment`](Equipment) `Clipboard`, each require an [`Office` (Room)](Office \(Room\)) before they become active or can carry out any assigned research tasks defined in [`research.txt`](research.txt) (see [`Admin`](Admin \(research.txt\)) setting).
+Things on other menus require different settings. For more information see [Menus](Menus).
 
-## [`data/`](data)[`materials.txt`](materials.txt)
+The menu icon is defined either by [`ToolbarSprite`](ToolbarSprite) setting or the first defined `Sprite`...
 
-All entities are defined in [`materials.txt`](materials.txt).
+###Sprites
 
-A list of applicable settings (and common values, where applicable) is shown below in alphabetical order. **Bold** settings are mandatory, all other settings are optional.
+The `Sprite` of an entity defines what it looks like on the map. There are two approaches to defining sprites (keep reading before choosing one):
+
+* [`Sprite` (using `objects.png`)](Sprite)
+* [`Sprite` (using `sprites.png`)](Sprite \(sprites.png\))
+
+If you're using a sprite that's _already part of the base game_, use the first approach (`objects.png`). All you'll need to do is refer to the existing sprite by its name.
+
+_Note: Entity sprites in the base game are actually in `people.png`, which is silently merged with `objects.png` when the game loads. For more information on that weirdness, see [`objects.spritebank`](objects.spritebank)._
+
+If you want to use a _custom sprite_, use the second approach (`sprites.png`). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
+
+###Entity Definitions
+
+Add or replace entities using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Entity` setting to denote that the object is an entity.
+
+A list of known settings is shown below. Bullet points are just for aesthetics (don't include them in your definition). **Bold settings are mandatory**, the others are optional.
 
 **`BEGIN Object`**
 
@@ -45,6 +62,28 @@ A list of applicable settings (and common values, where applicable) is shown bel
 * [`ViewRange`](ViewRange)
 
 **`END`**
+
+###Scripting
+
+The entities themselves can be scripted, or you can interact with them via the script of some other object.
+
+**[`data/`](data)[`scripts/`](scripts):**
+
+The following [Object properties](Object properties) are common to all entities:
+
+* list
+
+Depending on the entity, there will be additional properties, especially in the case of `Prisoner`. For more details, see the links in the sidebar.
+
+todo: grants.lua
+
+todo: campaign scripting
+
+##Notes
+
+While the three `BlockedBy` settings are optional, they are always specified otherwise entities would start walking through walls, etc.
+
+The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity layer, anything above it appears in front of the entity layer. A notable mod that uses a different value is the Aviation mod (see Mod Examples below).
 
 ##Example Mods
 
