@@ -15,7 +15,7 @@ This property defines the personal bank balance of a [`Prisoner` entity](Prisone
 local money = somePrisoner.AvailableMoney -- <number>
 
 -- set
-somePrisoner.AvailableMoney = <number> (not tested yet)
+somePrisoner.AvailableMoney = <number> -- (not tested yet)
 ```
 
 Where `<number>` is a number representing the non-country-specific dollar amount of money the prisoner has.
@@ -31,6 +31,8 @@ Where `<number>` is a number representing the non-country-specific dollar amount
 This property is not available on other types of entity.
 
 Not yet tested to see if setting the value works.
+
+It's not currently possible to alter the prison bank balance directly, but you can kludge it by spawning an object with either a positive or negative price.
 
 ##See Also
 
