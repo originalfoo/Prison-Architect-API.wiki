@@ -31,7 +31,7 @@ It is advisable to have `Deliveries`, `Garbage` and `Exports` rooms spaced apart
 
 Note: The trucks will park parallel to the southern-most end of the room.
 
-Any [`RoadGate` doors](RoadGate \(Door\)) should also be 1.5 or more tuck lengths away from those rooms other wise a parked truck will cause the gates to remain open, allowing prisoners to escape.
+Any [`RoadGate` doors](RoadGate \(Door\)) should also be 1.5 or more tuck lengths away from those rooms otherwise a parked truck will cause the gates to remain open, allowing prisoners to escape.
 
 ##See Also
 
