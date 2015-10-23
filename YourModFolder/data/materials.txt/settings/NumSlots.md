@@ -44,8 +44,10 @@ If the object is rotated (its orientation changed) then the game will update the
 
 Defining markers is different on where your sprites are coming from:
 
-* Using base game sprites from `objects.png` or `people.png`? _See [`objects.spritebank - Markers`](objects.spritebank#markers)_
-* Using custom `sprites.png`? _See [`Marker`](Marker)_
+* Using base game sprites from `objects.png` or `people.png`?  
+_See [`objects.spritebank - Markers`](objects.spritebank#markers)_
+* Using custom `sprites.png`?  
+_See [`Marker`](Marker)_
 
 ##See Also
 
