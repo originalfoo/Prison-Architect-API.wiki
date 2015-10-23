@@ -67,7 +67,7 @@ At first glance, there is nothing in a `.spritebank` file that associates a _mar
 
 > This is notably different to the markers defined in `materials.txt` where, the `Marker` is defined within the `BEGIN Sprite ...` block to clearly associate it with the sprite, and the markers' `x` and `y` values are offsets from the top-left of the sprite.
 
-Thanks to Meppi, we can actually show you where all the markers are (the number on each marker is it's `i` number from `objects.spritebank`):
+Thanks to Meppi, we can actually show you where all the markers are (the number on each marker is it's `i` number from `objects.spritebank`) - click images for full size:
 
-![Markers - objects.png](./YourModFolder/data/marker_objects.jpg)
-![Markers - people.png](./YourModFolder/data/marker_people.jpg)
+[![Markers - objects.png](./YourModFolder/data/marker_objects.jpg)](./YourModFolder/data/marker_objects.jpg)
+[![Markers - people.png](./YourModFolder/data/marker_people.jpg)](./YourModFolder/data/marker_people.jpg)
