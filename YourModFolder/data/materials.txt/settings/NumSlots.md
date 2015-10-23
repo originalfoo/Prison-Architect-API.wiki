@@ -1,6 +1,6 @@
 ##Overview
 
-The `NumSlots` setting tells the game how many slots it can use on your object (all slots remain accessible to scripts).
+The `NumSlots` setting tells the base game how many slots it can use on your object.
 
 ##Syntax
 
@@ -21,8 +21,14 @@ Where `<number>` is an integer between `0` and `8`.
 
 ##Scripting
 
-* [.Slot0..7](obj.Slot0..7)
-* [.CarrierId](obj.CarrierId)
+It's not possible to access the setting from scripts, but you can access slots (and if you get the object within them you can determine the position and orientation of the slot).
+
+**[`data/`](data)[`scripts/`](scripts):**
+
+Scripts ignore the `NumSlots` setting and can use all 8 slots. Using slots on [Entities](Entities) is unreliable and may crash the game.
+
+* [`.Slot0..7`](obj.Slot0..7)
+* [`.CarrierId`](obj.CarrierId)
 
 ##Notes
 
@@ -38,8 +44,8 @@ If the object is rotated (its orientation changed) then the game will update the
 
 Defining markers is different on where your sprites are coming from:
 
-* Using base game sprites from `objects.png` or `people.png`? See [`objects.spritebank - Markers`](objects.spritebank#markers)
-* Using custom `sprites.png`? See [`Marker`](Marker)
+* Using base game sprites from `objects.png` or `people.png`? _See [`objects.spritebank - Markers`](objects.spritebank#markers)_
+* Using custom `sprites.png`? _See [`Marker`](Marker)_
 
 ##See Also
 
