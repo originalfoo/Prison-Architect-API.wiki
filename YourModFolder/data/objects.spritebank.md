@@ -69,5 +69,5 @@ At first glance, there is nothing in a `.spritebank` file that associates a _mar
 
 Thanks to Meppi, we can actually show you where all the markers are (the number on each marker is it's `i` number from `objects.spritebank`):
 
-![Markers - objects.png](marker_objects.jpg)
-![Markers - people.png](marker_people.jpg)
+![Markers - objects.png](./YourModFolder/data/marker_objects.jpg)
+![Markers - people.png](./YourModFolder/data/marker_people.jpg)
