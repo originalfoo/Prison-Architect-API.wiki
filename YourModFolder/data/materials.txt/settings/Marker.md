@@ -6,7 +6,7 @@ The `Marker` setting determines the position of a slot in relation to the object
 
 ##Syntax
 
-This optional setting is used in `materials.txt` and must be within a `BEGIN Sprite ...` block which in turn must be within a `BEGIN Object ...` definition block. It can be used multiple times, once for each slot marker required.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Sprite ...`](Sprite \(sprites.png\)) block which in turn must be within a [`BEGIN Object ...`](Objects) definition block. It can be used multiple times, once for each slot marker required.
 
 ```
         BEGIN Marker
@@ -28,6 +28,10 @@ Where:
 ##Example
 
 ```
+    BEGIN Sprite
+
+        ...sprite settings...
+
         BEGIN Marker
             Index           0
             x               2.140625
@@ -56,6 +60,7 @@ Where:
             orientation.x   0
             orientation.y   0
         END
+    END
 ```
 
 ##Notes
