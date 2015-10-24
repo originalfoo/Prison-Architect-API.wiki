@@ -19,7 +19,7 @@ Where:
 ##Example
 
 ```lua
-someOnj.ApplyVelocity( 2.0, 5.0, false )
+someObj.ApplyVelocity( 2.0, 5.0, false )
 ```
 
 ##Notes
