@@ -72,6 +72,7 @@ Where:
 
 * [`data/`](data)[`materials.txt`](materials.txt):
   * [`NumSlots`](NumSlots)
+  * [`RotateType`](RotateType)
   * [`Sprite`](Sprite \(sprites.png\))
 * [`data/`](data)[`scripts/`](scripts):
   * [`.Slot0..7`](obj.Slot0..7)
