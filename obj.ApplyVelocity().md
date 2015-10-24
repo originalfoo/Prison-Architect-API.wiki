@@ -31,8 +31,16 @@ The velocity values are applied from a south-facing perspective (ie. ignoring an
 ##See Also
 
 * [`data/`](data)[`scripts/`](scripts):
+  * [`.AiWalkSpeed`](obj.AiWalkSpeed)
   * [`.AnimateRotation`](obj.AnimateRotation)
   * [`.AnimateVelocity`](obj.AnimateVelocity)
   * [`.Or`](obj.Or)
   * [`.Pos`](obj.Pos)
   * [`.Vel`](obj.Vel)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`Height`](Height) - negative value flips vertically
+  * [`MoveCost`](MoveCost)
+  * [`MoveSpeedFactor`](MoveSpeedFactor)
+  * [`Rotatable`](Rotatable)
+  * [`RotateType`](RotateType)
+  * [`Width`](Width) - negative value flips horizontally
