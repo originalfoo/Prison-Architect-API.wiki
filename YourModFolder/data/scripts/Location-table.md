@@ -20,7 +20,7 @@ local x, y = this.Pos.x, this.Pos.y
 
 ##Notes
 
-The default map is 90 tiles wide by 100 tiles high:
+The default map is 100 tiles wide by 80 tiles high:
 
 ![MapSize](./YourModFolder/data/scripts/MapSize.png)
 
