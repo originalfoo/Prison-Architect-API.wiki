@@ -15,10 +15,12 @@ This optional setting is used in `materials.txt` and must be within a definition
 
 Where `<number>` defines the width in units of map tiles.
 
+Defaults to `1`.
+
 ##Example
 
 ```
-todo
+    Width 2
 ```
 
 ##Notes
