@@ -4,7 +4,7 @@ The `Pos` property is available on all [Objects](Objects) and defines their map 
 
 ##Syntax
 
-The property is a [Local table](Location table) with `.x` and `.y` properties.
+The property is a [Location table](Location table) with `.x` and `.y` properties.
 
 ```lua
 -- get:
