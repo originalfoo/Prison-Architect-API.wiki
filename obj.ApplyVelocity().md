@@ -1,17 +1,38 @@
-Object.ApplyVelocity
-    Format:
-    (1) Object.ApplyVelocity( ObjectTable, X, Y[, Rotate] )
-    (2) Object.ApplyVelocity( ObjectName, X, Y[, Rotate] )
-            - Use to get the "ObjectName" table
-    (3) Object.ApplyVelocity( X, Y[, Rotate] )
-            - Used to on the "me" table
-    (4) objectTable.ApplyVelocity( X, Y[, Rotate] )
-             
-    Applies an animation velocity to the named WorldObject
-    In format 4, objectTable can refer to a return object's table or the "this" table (for the object the script is running 
-        on). For example, this.ApplyVelocity( 2.0, 5.0, false )
-    
-    ObjectTable/ObjectName:     Optional. The table/name of an Object. Defaults to the object the script is running on.
-    X:                          Required. The x-velocity of the object.
-    Y:                          Required. The y-velocity of the object.
-    Rotate:                     Optional. Should the velocity cause some mild rotation? Defaults to true.
+##Overview
+
+The `.ApplyVelocity()` method can be used to create a shunt of movement (and optionally some rotation) in a specific direction.
+
+##Syntax
+
+```lua
+someObj.ApplyVelocity( <velX>, <velY> [, <rotate>] )
+```
+
+Where:
+
+* `<velX>` and `<velY>` are numbers defining the velocity along the `x` and `y` axes respectively
+  * Positive `<velX>` is North, negative is South
+  * Positive `<velY>` is East, negative is West
+* `<rotate>` is an optional parameter; if `true` then it will apply some mild rotation
+  * defaults to `false`
+
+##Example
+
+```lua
+someOnj.ApplyVelocity( 2.0, 5.0, false )
+```
+
+##Notes
+
+Rotation, if used, will be applied around the centre of your object. If you update the rotation whilst the animation is active, the animation will stop instantly.
+
+The velocity values are applied from a south-facing perspective (ie. ignoring any rotation of the object). If you update the velocity whilst it is being animated, it will continue to be animated but the rotational animation (if applied) may be lost.
+
+##See Also
+
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.AnimateRotation`](obj.AnimateRotation)
+  * [`.AnimateVelocity`](obj.AnimateVelocity)
+  * [`.Or`](obj.Or)
+  * [`.Pos`](obj.Pos)
+  * [`.Vel`](obj.Vel)
