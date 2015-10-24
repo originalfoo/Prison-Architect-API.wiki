@@ -24,7 +24,7 @@ The default map is 100 tiles wide by 80 tiles high:
 
 ![MapSize](./YourModFolder/data/scripts/MapSize.png)
 
-The left-lane of the road has `x` of 90, the right-lane is `93`.
+The left-lane of the road has `x` of `90`, the right-lane is `93`.
 
 ##See Also
 
