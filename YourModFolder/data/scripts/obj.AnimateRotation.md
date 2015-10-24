@@ -12,3 +12,8 @@ If you find out what this property is, or how it works, of which objects it rela
   * [`.AnimateVelocity`](obj.AnimateVelocity)
   * [`.ApplyVelocity()`](obj.ApplyVelocity\(\))
   * [`.Or`](obj.Or)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`Height`](Height) - negative value flips vertically
+  * [`Rotatable`](Rotatable)
+  * [`RotateType`](RotateType)
+  * [`Width`](Width) - negative value flips horizontally
