@@ -31,8 +31,8 @@ Items in [.Slot0..7](obj.Slot0..7) will be rotated automatically if the object t
 ##See Also
 
 * [Pseudo-Types](Pseudo-Types):
-  * [Location type](Direction type)
-  * [Velocity type](Velocity type)
+  * [Location table](Direction table)
+  * [Velocity table](Velocity table)
 * [`data/`](data)[`scripts/`](scripts):
   * [`.AnimateRotation`](obj.AnimateRotation)
   * [`.ApplyVelocity()`](obj.ApplyVelocity\(\))
