@@ -9,7 +9,11 @@ If you find out what this property is, or how it works, of which objects it rela
 ##See Also
 
 * [`data/`](data)[`scripts/`](scripts):
+  * [`.AiWalkSpeed`](obj.AiWalkSpeed)
   * [`.AnimateRotation`](obj.AnimateRotation)
   * [`.ApplyVelocity()`](obj.ApplyVelocity\(\))
-  * [`.Or`](obj.Or)
+  * [`.Pos`](obj.Pos)
   * [`.Vel`](obj.Vel)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`MoveCost`](MoveCost)
+  * [`MoveSpeedFactor`](MoveSpeedFactor)
