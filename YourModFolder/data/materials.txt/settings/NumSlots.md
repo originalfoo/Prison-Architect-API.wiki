@@ -11,7 +11,7 @@ This optional setting is used in `materials.txt` and must be within a `BEGIN Obj
     NumSlots <number>
 ```
 
-Where `<number>` is an integer between `0` and `8`.
+Where `<number>` is an integer between `0` (no slots) and `8` (8 slots, with indexes from 0 to 7).
 
 ##Example
 
@@ -25,7 +25,9 @@ It's not possible to access the setting from scripts, but you can access slots (
 
 **[`data/`](data)[`scripts/`](scripts):**
 
-Scripts ignore the `NumSlots` setting and can use all 8 slots. Using slots on [Entities](Entities) is unreliable and may crash the game.
+Scripts ignore the `NumSlots` setting and can use all 8 slots.
+
+Note: Using slots on [Entities](Entities) is unreliable and may crash the game.
 
 * [`.Slot0..7`](obj.Slot0..7)
 * [`.CarrierId`](obj.CarrierId)
@@ -51,4 +53,5 @@ _See [`Marker`](Marker)_
 
 ##See Also
 
-* 
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.Slot0..7`](obj.Slot0..7)
