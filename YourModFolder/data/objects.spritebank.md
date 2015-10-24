@@ -69,7 +69,7 @@ As if all this isn't complicated enough, you also need to define the markers for
 
 > This is notably different to markers defined in `materials.txt`: The `BEGIN Marker ... *` block is defined within the `BEGIN Sprite ... *` block to clearly associate it with the sprite, and the markers' `x` and `y` values are offsets from the sprite origin. Also, the game will automatically move and re-orient the markers in accordance to [`RotateType`](RotateType) if the sprite is rotated.
 
-Thanks to Meppi, we can actually show you where all the markers are (the number on each marker is it's `i` number from `objects.spritebank`) - click images for full size:
+Thanks to [Meppi](http://forums.introversion.co.uk/viewtopic.php?f=88&t=55643), we can actually show you where all the markers are (the number on each marker is it's `i` number from `objects.spritebank`) - click images for full size:
 
 [![Markers - objects.png](./YourModFolder/data/marker_objects.jpg)](./YourModFolder/data/marker_objects.jpg)
 [![Markers - people.png](./YourModFolder/data/marker_people.jpg)](./YourModFolder/data/marker_people.jpg)
