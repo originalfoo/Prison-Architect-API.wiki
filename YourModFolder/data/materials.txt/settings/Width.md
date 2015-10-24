@@ -2,22 +2,24 @@
 
 [![Objects](./ui/toolbar/Objects.png)](Objects)
 
-The `` setting
+The `Width` setting defines the width of your object from a south-facing perspective.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
 
 
 ```
-    ...
+    Width <number>
 ```
 
-Where:
-
-* 
+Where `<number>` defines the width in units of map tiles.
 
 ##Example
+
+```
+todo
+```
 
 ##Notes
 
@@ -27,4 +29,5 @@ A negative value will flip the sprite horizontally. For example, if your sprite 
 
 ##See Also
 
-* 
+* [`Height`](Height)
+* [`SpriteScale`](SpriteScale)
