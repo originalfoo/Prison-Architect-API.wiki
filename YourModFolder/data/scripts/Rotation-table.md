@@ -1,6 +1,6 @@
 ##Overview
 
-Defines direction (or orientation, a.k.a rotation) of an object, etc.
+Defines rotation (a.k.a. orientation) of an object so you know which way it is facing.
 
 ##Syntax
 
@@ -20,7 +20,25 @@ local ox, oy = this.Or.x, this.Or.y
 
 ##Notes
 
+By default all objects face south when first placed on the map.
+
+Some objects, such as [Entities](Entities) and anything they carry, and often [Consumables](Consumables), will sometimes update their rotation if moved or while moving.
+
+Some things, such as [Materials](Materials), cannot be rotated.
+
+Items in [.Slot0..7](obj.Slot0..7) will be rotated automatically if the object they are in is rotated.
+
 ##See Also
 
-* [Location type](Direction type)
-* [Velocity type](Velocity type)
+* [Pseudo-Types](Pseudo-Types):
+  * [Location type](Direction type)
+  * [Velocity type](Velocity type)
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.AnimateRotation`](obj.AnimateRotation)
+  * [`.ApplyVelocity()`](obj.ApplyVelocity\(\))
+  * [`.Or`](obj.Or)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`Height`](Height) - negative value flips vertically
+  * [`Rotatable`](Rotatable)
+  * [`RotateType`](RotateType)
+  * [`Width`](Width) - negative value flips horizontally
