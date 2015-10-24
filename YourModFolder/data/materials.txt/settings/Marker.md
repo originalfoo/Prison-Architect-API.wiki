@@ -6,7 +6,7 @@ The `Marker` setting determines the position of a slot in relation to the object
 
 ##Syntax
 
-This optional setting is used in `materials.txt` and must be within a `BEGIN Sprite ...` block which in turn must be within a `BEGIN Object ...` definition block.
+This optional setting is used in `materials.txt` and must be within a `BEGIN Sprite ...` block which in turn must be within a `BEGIN Object ...` definition block. It can be used multiple times, once for each slot marker required.
 
 ```
         BEGIN Marker
@@ -24,6 +24,39 @@ Where:
   * The position is relative to your sprite origin
 * `<oX>` and `<oY>` determine which way something will face when it's in the slot
   * http://chadsmods.rdkf.net/how-to-use-marker-orientation/
+
+##Example
+
+```
+        BEGIN Marker
+            Index           0
+            x               2.140625
+            y               2.9375
+            orientation.x   0
+            orientation.y   -1
+        END
+        BEGIN Marker
+            Index           1
+            x               1.050000
+            y               1.00000
+            orientation.x   0
+            orientation.y   0
+        END
+        BEGIN Marker
+            Index           2
+            x               2.550000
+            y               1.00000
+            orientation.x   0
+            orientation.y   0
+        END
+        BEGIN Marker
+            Index           3
+            x               3.480000
+            y               1.00000
+            orientation.x   0
+            orientation.y   0
+        END
+```
 
 ##Notes
 
