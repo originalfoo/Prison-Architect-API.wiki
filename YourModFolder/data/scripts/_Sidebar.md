@@ -28,7 +28,7 @@
 
 **[Psuedo-Types](Pseudo-Types):**
 
-* [Direction table](Direction table)
+* [Rotation table](Rotation table)
 * [Id table](Id table)
 * [Location table](Location table)
 * [Velocity table](Velocity table)
