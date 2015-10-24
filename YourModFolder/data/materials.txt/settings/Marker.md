@@ -24,6 +24,9 @@ Where:
   * The position is relative to your sprite origin
 * `<oX>` and `<oY>` determine which way something will face when it's in the slot
   * http://chadsmods.rdkf.net/how-to-use-marker-orientation/
+* All of this is in relation to the south-facing sprite segment
+  * You don't need to re-define markers for each rotation segment
+  * The game will automatically translate the markers based on [`RotateType`](RotateType) setting
 
 ##Example
 
