@@ -28,5 +28,11 @@ The left-lane of the road has `x` of `90`, the right-lane is `93`.
 
 ##See Also
 
-* [Direction table](Direction table)
-* [Velocity table](Velocity table)
+* [`data/`](data)[`scripts/`](scripts):
+  * [Direction table](Direction table)
+  * [Velocity table](Velocity table)
+  * [`.Dest`](obj.Dest)
+  * [`.Patrol.LastPos`](`obj.Patrol`)
+  * [`.Patrol.ThisPos`](`obj.Patrol`)
+  * [`.PlayerOrderPos`](obj.PlayerOrderPos)
+  * [`.Pos`](obj.Pos)
