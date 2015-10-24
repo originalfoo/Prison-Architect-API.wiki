@@ -18,7 +18,15 @@ Where `<x>` and `<y>` are numbers specifying the map co-ordinates.
 local x, y = this.Pos.x, this.Pos.y
 ```
 
+##Notes
+
+The default map is 90 tiles wide by 100 tiles high:
+
+![MapSize](./YourModFolder/data/scripts/MapSize.png)
+
+The left-lane of the road has `x` of 90, the right-lane is `93`.
+
 ##See Also
 
-* [Direction type](Direction type)
-* [Velocity type](Velocity type)
+* [Direction table](Direction table)
+* [Velocity table](Velocity table)
