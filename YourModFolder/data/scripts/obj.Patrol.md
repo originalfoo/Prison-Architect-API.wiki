@@ -4,6 +4,12 @@ Applicable to `ArmedGuard`, `Dog` and `Guard` entities, this property defines wh
 
 ##Syntax
 
+The `.Patrol` property is a table with the following properties:
+
+* `Patrol.Active` – Boolean (true or false or nil); is the entity assigned to a patrol?
+* `Patrol.LastPos` – Table (with x and y properties); the previous position on their patrol path
+* `Patrol.ThisPos` – Table (with x and y properties); the current position on their patrol path
+
 ##Example
 
 ##Mods:
