@@ -2,7 +2,7 @@
 
 ##Overview
 
-The `Marker` setting determines the position of a slot in relation to the object you're defining, and also which way something will face when placed in the slot. 
+The `Marker` setting determines the position of a slot or hand in relation to the object or equipment you're defining, and, in the case of a slot, which way items will face when in the slot. 
 
 ##Syntax
 
