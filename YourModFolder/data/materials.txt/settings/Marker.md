@@ -68,7 +68,7 @@ Where:
 
 ##Notes
 
-When defining markers for [Equipments](Equipments) you should define a single marker if the equipment is one-handed, or two markers if the equipment is [`TwoHanded`](TwoHanded). The marker(s) define where hands will be placed when the equipment is held.
+When defining markers for [Equipments](Equipments), the marker(s) define where hands will be placed when the equipment is held. Define two markers if the equipment is [`TwoHanded`](TwoHanded), otherwise define one marker.
 
 ##See Also
 
