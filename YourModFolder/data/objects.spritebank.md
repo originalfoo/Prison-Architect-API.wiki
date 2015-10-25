@@ -65,9 +65,9 @@ At first glance, there is nothing in a `.spritebank` file that associates a _mar
 * Each **marker** defines as specific `x` and `y` coordinate in the merged image file - not an offset from the sprite, but an offset from the top-left of the _`objects.png`_ file.
 * If the **marker** position falls within the area of a **sprite**, then it is associated with that sprite.
 
-As if all this isn't complicated enough, you also need to define the markers for each rotation sprite segment within the file; the game won't reposition slots automatically.
+As if all this isn't complicated enough, you also need to define the markers for each rotation segment of the sprite; the game won't automatically reposition slot markers for the different sprite segments. The only time it will automatically reposition is when it automatically flips or rotates a sprite segment (this depends on the [`RotateType`](RotateType) used.
 
-> This is notably different to markers defined in `materials.txt`: The `BEGIN Marker ... *` block is defined within the `BEGIN Sprite ... *` block to clearly associate it with the sprite, and the markers' `x` and `y` values are offsets from the sprite origin. Also, the game will automatically move and re-orient the markers in accordance to [`RotateType`](RotateType) if the sprite is rotated.
+> This is notably different to markers defined in `materials.txt`: The `BEGIN Marker ... *` block is defined within the `BEGIN Sprite ... *` block to clearly associate it with the sprite, and the markers' `x` and `y` values are offsets from the top-left corner of the sprite (except in the case of `RotateType` `5` or `6` in which case I have no fucking clue how it works).
 
 Thanks to [Meppi](http://forums.introversion.co.uk/viewtopic.php?f=88&t=55643), we can actually show you where all the markers are (the number on each marker is it's `i` number from `objects.spritebank`) - click images for full size:
 
