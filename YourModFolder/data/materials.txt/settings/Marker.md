@@ -6,7 +6,7 @@ The `Marker` setting determines the position of a slot or hand in relation to th
 
 ##Syntax
 
-This optional setting is used in `materials.txt` and must be within a [`BEGIN Sprite ... *`](Sprite \(sprites.png\)) block which in turn must be within a [`BEGIN Object ...`](Objects) or [BEGIN Equipment](Equipments) definition block. It can be used multiple times, once for each slot marker required.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Sprite ... *`](Sprite \(sprites.png\)) block which in turn must be within a [`BEGIN Object ...`](Objects) or [BEGIN Equipment ...`](Equipments) definition block. It can be used multiple times, once for each slot marker required.
 
 ```
         BEGIN Marker
