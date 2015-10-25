@@ -6,7 +6,7 @@ The `Marker` setting determines the position of a slot in relation to the object
 
 ##Syntax
 
-This optional setting is used in `materials.txt` and must be within a [`BEGIN Sprite ... *`](Sprite \(sprites.png\)) block which in turn must be within a [`BEGIN Object ...`](Objects) definition block. It can be used multiple times, once for each slot marker required.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Sprite ... *`](Sprite \(sprites.png\)) block which in turn must be within a [`BEGIN Object ...`](Objects) or [BEGIN Equipment](Equipments) definition block. It can be used multiple times, once for each slot marker required.
 
 ```
         BEGIN Marker
@@ -68,11 +68,14 @@ Where:
 
 ##Notes
 
+When defining markers for [Equipments](Equipments) you should define a single marker if the equipment is one-handed, or two markers if the equipment is [`TwoHanded`](TwoHanded). The marker(s) define where hands will be placed when the equipment is held.
+
 ##See Also
 
 * [`data/`](data)[`materials.txt`](materials.txt):
   * [`NumSlots`](NumSlots)
   * [`RotateType`](RotateType)
   * [`Sprite`](Sprite \(sprites.png\))
+  * [`TwoHanded`](TwoHanded)
 * [`data/`](data)[`scripts/`](scripts):
   * [`.Slot0..7`](obj.Slot0..7)
