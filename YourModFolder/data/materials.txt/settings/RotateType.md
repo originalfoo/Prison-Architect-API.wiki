@@ -103,7 +103,7 @@ The south-facing sprite is also used as the default `ToolbarSprite`, except when
 ##See Also
 
 * [`data/`](data)[`materials.txt`](materials.txt):
-  * [`Sprite ... *`](Sprite)
+  * [`Sprite ... *`](Sprite \(sprites.png\))
     * [`Marker ... *`](Marker)
   * [`SpriteScale`](SpriteScale)
   * [`SpriteVariants`](Sprite)
