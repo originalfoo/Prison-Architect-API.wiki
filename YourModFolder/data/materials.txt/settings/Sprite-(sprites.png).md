@@ -1,4 +1,4 @@
-> This page relates to the `sprites.png`-related setting.
+> This page relates to the [`sprites.png`](sprites.png)-related setting.
 >
 > If you were looking for the [`.spritebank`](filename.spritebank)-related setting, see [Sprite](Sprite).
 
