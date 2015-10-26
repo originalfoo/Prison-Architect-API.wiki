@@ -11,7 +11,7 @@ The conditionally-optional setting is used in `materials.txt` and must be within
     AutoOrder <objectId>
 ```
 
-Where `<objectId>` is the value of the [`Name` setting](Name) for the object you want to regularly order, most commonly a [Consumable](Consumables). 
+Where `<objectId>` is the value of the [`Name` setting](Name) for the object you want to regularly order, usually a [Consumable](Consumables). 
 
 Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) setting.
 
