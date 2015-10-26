@@ -20,13 +20,13 @@ Where:
 
 * `<slotNum>` defines which slot the marker relates to
   * `0` is the first slot, `1` is the second, etc...
+  * There are a maximum of eight slots, meaning a maximum `<slotNum>` of `7`.
 * `<x>` and `<y>` define the position of the marker
   * The position is relative to your sprite origin
 * `<oX>` and `<oY>` determine which way something will face when it's in the slot
   * http://chadsmods.rdkf.net/how-to-use-marker-orientation/
-* All of this is in relation to the south-facing sprite segment
-  * You don't need to re-define markers for each rotation segment
-  * The game will automatically translate the markers based on [`RotateType`](RotateType) setting
+* You need to define the marker for each orientation (rotation) segment of your sprite
+  * See Notes section below for an explanation
 
 ##Example
 
@@ -68,7 +68,17 @@ Where:
 
 ##Notes
 
-When defining markers for [Equipments](Equipments), the marker(s) define where hands will be placed when the equipment is held. Define two markers if the equipment is [`TwoHanded`](TwoHanded), otherwise define one marker.
+Sprites will often consist of multiple segments, one for each applicable rotation in relation to their [`RotateType`](RotateType) setting. When this is the case, you must define the markers for each of the segments as illustrated on the image below:
+
+![MarkerSegments](./YourModFolder/data/materials.txt/MarkerSegments.png)
+
+> Note: Ignore the numbers on the image above; it's taken from a different part of the guide ([`objects.spritebank`](objects.spritebank)) which defines markers in a different way.
+
+As you can see, each of the segments (parts of sprite for different rotations) has three markers (for slots `0`, `1` and `2`). When the object is rotated on the map, only the applicable markers will be used; those which are on the sprite segment used for that rotation.
+
+Depending on the `RotateType` sprite segments for some rotations will be automatically generated from other sprite segments. In this case, the game will take the markers for the source sprite segment and automatically calculate the positions and orientations of the markers on the automatically generated sprite segment.
+
+When defining markers for [Equipments](Equipments), the marker(s) define where hands will be placed when the equipment is held. Define two markers if the equipment is [`TwoHanded`](TwoHanded), otherwise define one marker. If no marker is defined for equipment, it will be held at the east/west (as applicable) edges of the sprite.
 
 ##See Also
 
