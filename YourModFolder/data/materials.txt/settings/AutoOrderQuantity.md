@@ -1,19 +1,19 @@
 ##Overview
 
-The `AutoOrderQuantity` setting defines the number of units you want the object being defined to regularly order.
+The `AutoOrderQuantity` setting defines the quantity of objects to order when used in combination with [`AutoOrder`](AutoOrder).
 
 ##Syntax
 
-The conditionally-optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The conditionally-optional setting is used in `materials.txt` and must be within a [`BEGIN Object ...`](Objects) definition block. It can be used only once per definition block.
 
 
 ```
-    AutoOrderQuantity <number>
+    AutoOrderQuantity <quantity>
 ```
 
-Where `<number>` is the number of units to order.
+Where `<quantity>` is the (integer) number of units to order.
 
-Must be used in conjunction with [`AutoOrder'](AutoOrder) setting.
+Must be used in conjunction with the [`AutoOrder'](AutoOrder) setting.
 
 ##Example
 
@@ -22,19 +22,22 @@ Must be used in conjunction with [`AutoOrder'](AutoOrder) setting.
     AutoOrderQuantity 10
 ```
 
-##Example Mods
+##Scripting
 
-* [Improved Workshop Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=514236957) - spawns a dummy object that has these settings in order to bulk-purchase trees whenever more trees are needed.
+The scripting API doesn't expose either setting, however you can define a dummy object with the setting and then spawn it to order items; deleting the dummy item will stop further orders being made. This is useful as it provides a way to bring in supplies in a controllable manner.
+
+**[`data/`](data)[`scripts/`](scripts):**
+
+* [`Object.Spawn()`](Object.Spawn\(\))
 
 ##Notes
 
-The item being defined will automatically order the specified quantity of the specified item type once per day. It will also place an order as soon as it's first spawned on the map.
-
-###[`data/`](data)[`scripts/`](scripts)
-
-The scripting API doesn't expose either setting, however you can define a dummy object and then spawn it if you want to programmatically order items.
+The item being defined will automatically order `<quantity>` of the object specified by `AutoOrder` once per day. It will also place an order as soon as it's first spawned on the map.
 
 ##See Also
 
-* [`AutoOrder`](AutoOrder)
-* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
+* [`data/`](data)[`materials.txt`]:
+  * [`AutoOrder`](AutoOrder)
+  * [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
+* Example Mods:
+  * [Improved Workshop Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=514236957) - spawns a dummy object that has these settings in order to bulk-purchase trees whenever more trees are needed.
