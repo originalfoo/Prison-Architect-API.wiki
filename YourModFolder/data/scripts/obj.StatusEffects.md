@@ -1,6 +1,6 @@
 ##Overview
 
-This property is only available on `Prisoner` entities and stores data about all their status effects.
+This property is only available on `Prisoner` entities and stores data about all their [status effects (wikia)](http://prison-architect.wikia.com/wiki/Status_Effects).
 
 ##Syntax
 
