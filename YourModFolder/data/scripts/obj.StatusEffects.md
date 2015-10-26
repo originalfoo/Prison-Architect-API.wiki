@@ -22,16 +22,16 @@ Where:
 
 Here is a list of the available status effects as of PA 1.0:
 
-* `angst` – caused by prisoners ready for parole not getting a hearing, increases threat level (Angry)
-* `calming` – caused by prisoner having completed a Spiritual Guidance reform program, will spread calm to nearby prisoners.
-* `drunk` – caused by alcohol use, prisoner stumbles around and can be punished for intoxication
-* `goodfood` – caused by eating good quantity/variety meals, decreases threat level (Well Fed)
-* `high` – caused by drug use, prisoner is woozy and can be punished for intoxication
-* `overdosed` – sometimes caused by drug use, prisoner is unconscious and dies when the effect ends if not cured by a doctor, guards will rush the prisoner to an infirmary
-* `suppressed` – caused by armed guards and solitary, unhappy prisoners have less effect on threat level
-* `surrendered` – caused by nearby gunfire from armed guards/soldiers, prisoner raises hands and will not move for the duration of the effect (armed guards never attack surrendered prisoners, soldiers do if the prisoner has been spotted before they surrender)
-* `tazed` – caused by tazers, prisoner is unable to move for the duration of the effect
-* `virus` – caused by random event or proximity to infected prisoners, prisoner turns green and shows symptoms of a disease (Sick)
-* `virusdeadly` – same as above, but symptoms will be fatal if not treated (Sick)
-* `withdrawal` – caused by critical drug or alcohol needs, prisoner vomits and desperately seeks out the drug/alcohol they are addicted to
-* `wounded` – caused by the workshop accident random event, prisoner loses health over time and may die if not treated (Bleeding)
+* **`angst`** – caused by prisoners ready for parole not getting a hearing, increases threat level (Angry)
+* **`calming`** – caused by prisoner having completed a Spiritual Guidance reform program, will spread calm to nearby prisoners.
+* **`drunk`** – caused by alcohol use, prisoner stumbles around and can be punished for intoxication
+* **`goodfood`** – caused by eating good quantity/variety meals, decreases threat level (Well Fed)
+* **`high`** – caused by drug use, prisoner is woozy and can be punished for intoxication
+* **`overdosed`** – sometimes caused by drug use, prisoner is unconscious and dies when the effect ends if not cured by a doctor, guards will rush the prisoner to an infirmary
+* **`suppressed`** – caused by armed guards and solitary, unhappy prisoners have less effect on threat level
+* **`surrendered`** – caused by nearby gunfire from armed guards/soldiers, prisoner raises hands and will not move for the duration of the effect (armed guards never attack surrendered prisoners, soldiers do if the prisoner has been spotted before they surrender)
+* **`tazed`** – caused by tazers, prisoner is unable to move for the duration of the effect
+* **`virus`** – caused by random event or proximity to infected prisoners, prisoner turns green and shows symptoms of a disease (Sick)
+* **`virusdeadly`** – similar to `virus`, but symptoms will be fatal if not treated (Sick)
+* **`withdrawal`** – caused by critical drug or alcohol needs, prisoner vomits and desperately seeks out the drug/alcohol they are addicted to
+* **`wounded`** – caused by the workshop accident random event, prisoner loses health over time and may die if not treated (Bleeding)
