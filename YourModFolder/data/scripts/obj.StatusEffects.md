@@ -8,15 +8,21 @@ There are many status effects which will be discussed later, but the general syn
 
 ```lua
 -- get:
-local effect = somePrisoner.StatusEffect.<effect> -- <number>
+local effect = somePrisoner.StatusEffects.<effect> -- <number>
 
 -- set:
-somePrisoner.StatusEffect.<effect> = <number>
+somePrisoner.StatusEffects.<effect> = <number>
 ```
 
 Where:
   * `<effect>` is the name of a status effect (in lowercase)
   * `<number>` is an integer of `0` or above
+
+##Example
+
+```lua
+somePrisoner.StatusEffects.surrendered = 100
+```
 
 ##Status Effects
 
