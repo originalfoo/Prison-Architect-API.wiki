@@ -1,17 +1,17 @@
 ##Overview
 
-The `AutoOrder` setting defines the id of whatever it is you want the object being defined to regularly order.
+The `AutoOrder` setting defines the [`<objectId>`](Objects) to automatically order whenever an object of the type being defined is on the map.
 
 ##Syntax
 
-The conditionally-optional setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The conditionally-optional setting is used in `materials.txt` and must be within a [`BEGIN Object ...`](Objects) definition block. It can be used only once per definition block.
 
 
 ```
-    AutoOrder <id>
+    AutoOrder <objectId>
 ```
 
-Where `<id>` is the value of the `Name` setting for the object you want to regularly order. 
+Where `<objectId>` is the value of the [`Name` setting](Name) for the object you want to regularly order. 
 
 Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) setting.
 
@@ -28,11 +28,11 @@ Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) settin
 
 ##Notes
 
-The item being defined will automatically order the specified quantity of the specified item type once per day. It will also place an order as soon as it's first spawned on the map.
+The item being defined will automatically order the specified quantity of `<objectId>` once per day. It will also place an order as soon as it's first spawned on the map.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
-The scripting API doesn't expose either setting, however you can define a dummy object and then spawn it if you want to programmatically order items.
+The scripting API doesn't expose either setting, however you can define a dummy object with the setting and then spawn it to order items; deleting the dummy item will stop further orders being made. This is useful as it provides a way to bring in supplies in a controllable manner.
 
 ##See Also
 
