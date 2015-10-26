@@ -36,7 +36,7 @@ The item being defined will automatically order the specified quantity of `<obje
 
 ##See Also
 
-* [`data/`](data)[`materials.txt`]:
+* [`data/`](data)[`materials.txt`](materials.txt):
   * [`AutoOrder`](AutoOrder)
   * [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
 * Example Mods:
