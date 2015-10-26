@@ -70,7 +70,7 @@ Where:
 
 Sprites will often consist of multiple segments, one for each applicable rotation in relation to their [`RotateType`](RotateType) setting. When this is the case, you must define the markers for each of the segments as illustrated on the image below:
 
-![MarkerSegments](./YourModFolder/data/materials.txt/MarkerSegments.png)
+![MarkerSegments](./YourModFolder/data/materials.txt/settings/MarkerSegments.png)
 
 > Note: Ignore the numbers on the image above; it's taken from a different part of the guide ([`objects.spritebank`](objects.spritebank)) which defines markers in a different way.
 
