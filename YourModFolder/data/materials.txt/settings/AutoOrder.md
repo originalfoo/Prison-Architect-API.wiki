@@ -22,19 +22,22 @@ Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) settin
     AutoOrderQuantity 10
 ```
 
-##Example Mods
+##Scripting
 
-* [Improved Workshop Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=514236957) - spawns a dummy object that has these settings in order to bulk-purchase trees whenever more trees are needed.
+The scripting API doesn't expose either setting, however you can define a dummy object with the setting and then spawn it to order items; deleting the dummy item will stop further orders being made. This is useful as it provides a way to bring in supplies in a controllable manner.
+
+**[`data/`](data)[`scripts/`](scripts):**
+
+* [`Object.Spawn()`](Object.Spawn\(\))
 
 ##Notes
 
 The item being defined will automatically order the specified quantity of `<objectId>` once per day. It will also place an order as soon as it's first spawned on the map.
 
-###[`data/`](data)[`scripts/`](scripts)
-
-The scripting API doesn't expose either setting, however you can define a dummy object with the setting and then spawn it to order items; deleting the dummy item will stop further orders being made. This is useful as it provides a way to bring in supplies in a controllable manner.
-
 ##See Also
 
-* [`AutoOrderQuantity`](AutoOrderQuantity)
-* [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
+* [`data/`](data)[`materials.txt`]:
+  * [`AutoOrder`](AutoOrder)
+  * [`Properties`](Properties) [`SlowDelivery`](SlowDelivery)
+* Example Mods:
+  * [Improved Workshop Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=514236957) - spawns a dummy object that has these settings in order to bulk-purchase trees whenever more trees are needed.
