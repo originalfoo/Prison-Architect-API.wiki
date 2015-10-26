@@ -62,9 +62,12 @@ Tip: Scripts can search for certain collections of object (see [`.GetNearbyObjec
 
 ##See Also
 
-* [`Group`](Group)
-* [Materials](Materials):
-  * [`Properties`](Properties) [`BlockMovement`](BlockMovement)
-* [Rooms](Rooms):
-  * [`Requirement`](Requirement) [`Indoor`](Indoor)
-  * [`Requirement`](Requirement) [`Outdoor`](Outdoor)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`Group`](Group)
+  * [Objects](Objects):
+    * [`Properties`](Properties) [`BlockMovement`](BlockMovement)
+  * [Materials](Materials):
+    * [`BlockMovement`](BlockMovement)
+  * [Rooms](Rooms):
+    * [`Requirement`](Requirement) [`Indoor`](Indoor)
+    * [`Requirement`](Requirement) [`Outdoor`](Outdoor)
