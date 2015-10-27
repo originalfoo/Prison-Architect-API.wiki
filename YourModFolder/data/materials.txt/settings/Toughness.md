@@ -33,4 +33,15 @@ Items with a low `Toughness` are easier to destroy/kill. The list below should g
 
 ##See Also
 
-* 
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`AttackPower`](AttackPower)
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.Attacker`](obj.Attacker)
+  * [`.AttackTimer`](obj.AttackTimer)
+  * [`.BodyArmour`](obj.BodyArmour)
+  * [`.Damage`](obj.Damage)
+  * [`.Equipment`](obj.Equipment)
+  * [`.Misbehaviour`](obj.Misbehaviour)
+  * [`.ReloadTimer`](obj.ReloadTimer)
+  * [`.StatusEffects`](obj.StatusEffects)
+  * [`.WatchingFight`](obj.WatchingFight)
