@@ -33,7 +33,7 @@ Defaults to `false`.
 
 In the base game, the [`Security room`](Security \(Room\)) is hard-coded to be capturable and being initially owned by the `Guard` gang (white).
 
-**Capturable rooms in base game:**
+The following rooms are defined as being `Capturable` in the base game:
 
 * [`Cell`](Cell \(Room\))
 * [`SuperiorCell`](SuperiorCell \(Room\))
