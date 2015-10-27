@@ -49,6 +49,7 @@ end
   * [`.BodyArmour`](obj.BodyArmour)
   * [`.Damage`](obj.Damage)
   * [`.Equipment`](obj.Equipment)
+  * [`.Hostage`](obj.Hostage)
   * [`.TimeOfLastMisconduct`](obj.TimeOfLastMisconduct)
   * [`.ReloadTimer`](obj.ReloadTimer)
   * [`.StatusEffects`](obj.StatusEffects)
