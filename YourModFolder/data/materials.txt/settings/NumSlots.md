@@ -11,7 +11,7 @@ This optional setting is used in `materials.txt` and must be within a `BEGIN Obj
     NumSlots <number>
 ```
 
-Where `<number>` is an integer between `0` (no slots) and `8` (8 slots, with indexes from 0 to 7).
+Where `<number>` is an integer between `0` (no slots) and `8` (eight slots, with indexes from `0` to `7`).
 
 ##Example
 
