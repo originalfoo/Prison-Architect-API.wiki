@@ -10,7 +10,8 @@ Known keyboard shortcuts are listed below:
   * if sandbox mode, change game speed
   * if escape mode, `1` and `2` switches between inventory slots
 * `w`, `a`, `s`, `d`, `arrow keys`:
-  * scroll the map
+  * if escape mode, moves avatar around map
+  * if sandbox mode, scroll the map
 * `q` and `e`:
   * if sandbox mode, zoom in and out on the map
   * if escape mode, cycle through team
