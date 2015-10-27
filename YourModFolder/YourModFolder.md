@@ -8,6 +8,12 @@ Your mods' main folder should only contain:
 
 Anything else in there will be ignored by the game, but will still uploaded to Steam if you share your mod to the Steam Workshop.
 
+###Before you mod...
+
+Please bear in mind that PA is, architecturally speaking, an unmitigated disaster suitable for case studies in how not to develop software. It is literally heaving with bugs and incomplete features. At the time of writing, there are literally [over 9000](http://bugs.introversion.co.uk/view_all_bug_page.php) outstanding bugs, omissions and other blocker issues.
+
+If you mod PA, you will experience pain. Lots of pain. Lots and lots and lots of pain. You have been warned.
+
 ###Files
 
 The two files provide the information shown on the "Mods" screen in-game, and also the Steam Workshop page should you share your mod online. For reference, here's what the end results could look like (click for bigger images):
