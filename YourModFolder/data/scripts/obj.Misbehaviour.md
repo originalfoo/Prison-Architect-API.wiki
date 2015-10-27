@@ -29,7 +29,14 @@ When getting the value, a string will be returned (needs more testing to find al
 ##Example
 
 ```lua
--- todo
+-- start a riot
+
+local find  = this.GetNearbyObjects
+local range = 10
+
+for prisoner in next, find( 'Prisoner', range ) do
+  prisoner.Misbehaviour = 6
+end
 ```
 
 ##Notes
