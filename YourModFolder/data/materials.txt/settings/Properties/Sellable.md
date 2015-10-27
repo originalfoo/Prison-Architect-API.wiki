@@ -19,7 +19,7 @@ Where:
 
 ##Notes
 
-When being sold, the [`Price`](Price) of the object is multiplied by `-1` (so if `Price` was `-100` it will now be `100`) and then the resulting value is added to the prisons' bank account.
+When being sold, the [`Price`](Price) of the object is multiplied by `-0.5` (so if `Price` was `-100` it will now be `50`) and then the resulting value is added to the prisons' bank account.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
