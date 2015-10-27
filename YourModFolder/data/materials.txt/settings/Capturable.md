@@ -31,7 +31,13 @@ Defaults to `false`.
 
 ##Notes
 
-It's not possible to define if a room is owned by a specific gang when created. For example, the [`Security room`](Security \(Room\)) starts out being owned by the `Guard` gang (white) - that seems to be hard-coded in to the base game for that room.
+In the base game, the [`Security room`](Security \(Room\)) is hard-coded to be capturable and being initially owned by the `Guard` gang (white).
+
+**Capturable rooms in base game:**
+
+* [`Cell`](Cell \(Room\))
+* [`SuperiorCell`](SuperiorCell \(Room\))
+* [`HoldingCell`](HoldingCell \(Room\))
 
 ##See Also
 
