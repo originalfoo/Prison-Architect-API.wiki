@@ -44,7 +44,7 @@ Through scripting, you can set the `.SubType` property of an object at runtime t
 
 ##See Also
 
-* [`data/`](data)[`materials.txt`]:
+* [`data/`](data)[`materials.txt`](materials.txt):
   * [`Sprite` (`sprites.png`)](Sprite \(sprites.png\))
   * [`Sprite` (`objects.spritebank`)](Sprite)
 * [`data/`](data)[`objects.spritebank`](objects.spritebank)
