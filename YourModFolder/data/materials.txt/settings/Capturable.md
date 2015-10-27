@@ -41,4 +41,4 @@ The following rooms are defined as being `Capturable` in the base game:
 
 ##See Also
 
-* 
+***Are you sure that capturable isn't whether the room is a cell type?***
