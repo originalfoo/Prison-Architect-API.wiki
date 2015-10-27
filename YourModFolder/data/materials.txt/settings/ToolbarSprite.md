@@ -33,8 +33,8 @@ This setting is useful if you want to quickly reuse a sprite that's already defi
 
 Some definition blocks are hard-coded to use sprites from other files:
 
-* [Rooms](Rooms) take their toolbar sprites from [`interface.spritebank`](interface.spritebank) which describes [`ui.png`].
-* [Materials](Materials) take their toolbar sprites from [`tileset.png`] by defining their locations directly within the [`BEGIN Material ... *`](Materials) definition block.
+* [Rooms](Rooms) take their toolbar sprites from [`interface.spritebank`](interface.spritebank) which describes [`ui.png`](ui.png).
+* [Materials](Materials) take their toolbar sprites from [`tileset.png`](tileset.png) by defining their locations directly within the [`BEGIN Material ... *`](Materials) definition block.
 
 _It is not currently possible set `ToolbarSprite` to use a sprite from [`sprites.png`](sprites.png)._
 
