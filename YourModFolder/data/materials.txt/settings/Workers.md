@@ -2,11 +2,11 @@
 
 ##Overview
 
-The `Workers` block is used to define one or more [`Worker`](Worker) entity type idss for a `Processor`.
+The `Workers` block is used to define one or more [`Worker`](Worker) entity type IDs for a `Processor`.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Object ...`](Objects) definition block. It can be used only once per definition block.
 
 
 ```
