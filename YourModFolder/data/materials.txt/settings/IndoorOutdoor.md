@@ -38,4 +38,7 @@ The only material in the base game that can be built both indoor and outdoor is 
 
 ##See Also
 
-* [`MoveCost`](MoveCost)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`MoveCost`](MoveCost)
+  * [`Requirement`](Requirement) [`Indoor`](Indoor) - rooms
+  * [`Requirement`](Requirement) [`Outdoor`](Outdoor) - rooms
