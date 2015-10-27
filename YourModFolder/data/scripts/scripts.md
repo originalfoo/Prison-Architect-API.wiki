@@ -98,7 +98,7 @@ There's a little drop-down at the bottom left of each console with three options
 
 The "Explore" option lets you inspect the local scripting environment (each scripted object on the map gets its own scripting environment). Starting from `_G` (the global scope) it let's you see all non-`local` variables and their properties.
 
-You'll also notice that all three modes of the debugger (it's not a debugger, it's a console..ish) have a text box near the bottom of the window. You can type Lua script directly in to that and hit `Enter` to run it in the scope of your script. It is, however, very limited and - as with all things Introversion - heaving with bugs. For example, you can call a function but try giving it parameters and it breaks.
+You'll also notice that all three modes of the debugger (it's not a debugger, it's a console..ish) have a text box near the bottom of the window. You can type Lua script directly in to that and hit `Enter` to run it in the scope of your script. It is, however, very limited and - as with all things Introversion - [heaving with bugs](http://bugs.introversion.co.uk/view.php?id=10241). For example, you can call a function but try giving it parameters and it breaks.
 
 **Test cycle**
 
