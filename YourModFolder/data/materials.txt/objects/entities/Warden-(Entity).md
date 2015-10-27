@@ -1,6 +1,6 @@
 ##Overview
 
-[![Entities](./ui/toolbar/Staff.png)](Entities) ![Warden](./ui/toolbar/menus/staff/Warden.gif)
+[![Entities](./ui/toolbar/Staff.png)](Entities) ![Warden](./ui/menus/staff/Warden.gif)
 
 The Warden entity is vital in sandbox games as it enables other key staff entities to be hired. Depending on the Warden chosen, a status effect will be applied to the whole prison (see Notes below).
 
