@@ -49,7 +49,7 @@ The following modding options are available...
 
 All rooms defined in `materials.txt` are automatically added to the "Rooms" menu.
 
-If a room requires [`Research`](Research) to unlock, it will be hidden from the menu until that research is completed.
+If a room requires [`Research`](Research) to unlock, it will be disabled (not usable) until that research is completed (Execution room is completely hidden until "Death Row" is completed).
 
 Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 
