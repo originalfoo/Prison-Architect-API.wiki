@@ -2,26 +2,34 @@
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms)
 
-The `` setting
+The `Contraband` setting indicates which types of contraband (luxuries, weapons, etc) prisoners might find in the room.
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Room ...`](Rooms) definition block. It can be used only once per definition block.
 
 
 ```
-    ...
+    BEGIN Contraband Id <equipmentId> END
 ```
 
-Where:
-
-* 
+Where `<equipmentId>` is defines the [Equipment](Equipment) that may appear in the room.
 
 ##Example
 
+```
+    BEGIN Contraband Id Knife END
+    BEGIN Contraband Id Fork  END
+    BEGIN Contraband Id Spoon END
+```
+
+##Scripting
+
+**[`data/`](data)[`scripts/`](scripts):**
+
 ##Notes
 
-###[`data/`](data)[`scripts/`](scripts)
+For this setting to work, the referenced `<contrabandId>` must be defined prior to the `BEGIN Room ...` definition block; otherwise, when the room definition is parsed, the game won't recognise the `<equipmentId>` and will ignore it.
 
 ##See Also
 
