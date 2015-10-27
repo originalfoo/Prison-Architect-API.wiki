@@ -76,6 +76,11 @@ If a prisoner is on "Lockdown" then [`Guard` entities](Guard \(Entity\)) will de
 
 If the `Prisoner` is determined to escape, they may start digging an escape `Tunnel` underneath the `Toilet` in their `Cell`. To detect the `Tunnel`, `Guard` entities will need to search the room, and ideally specifically search the `Toilet`, or alternatively a [`Dog`](Dog \(Entity\)) will need to detect it while on [`.Patrol`](obj.Patrol). The exposed `Tunnel` can then be removed using the [`RemoveTunnels` command](RemoveTunnels \(Material\)).
 
+If a cell looks properly enclosed but displays an error about not being enclosed:
+
+* Make sure the cell 'room' covers all tiles in the room (but not under the door)
+* Make sure there isn't a tunnel under the cell
+
 ##See Also
 
 * [Rooms](Rooms):
