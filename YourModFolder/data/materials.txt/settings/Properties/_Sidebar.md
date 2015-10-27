@@ -33,7 +33,7 @@
 * [`RequiresSector`](RequiresSector)
 * [`RoomSpecific`](RoomSpecific)
 * [`Rubbish`](Rubbish)
-* [`Scriptable`](Scriptable)
+* [`Scripted`](Scripted)
 * [`Sellable`](Sellable)
 * [`ShelfObject`](ShelfObject)
 * [`SlowDelivery`](SlowDelivery)

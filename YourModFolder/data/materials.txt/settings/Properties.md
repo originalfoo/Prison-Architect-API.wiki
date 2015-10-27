@@ -37,7 +37,7 @@ Where `<property>` can be one (per use of the `Properties` setting) of the follo
 * [`RequiresSector`](RequiresSector) - Rooms only: ...
 * [`RoomSpecific`](RoomSpecific) - [Objects only](Objects): Auto-hide on "Objects" menu until suitable room in view
 * [`Rubbish`](Rubbish) - [Objects only](Objects): The item will be taken to [`Garbage` (Room)](Garbage \(Room\))
-* [`Scriptable`](Scriptable) - [Objects only](Objects): The object is [scriptable](scripts))
+* [`Scripted`](Scripted) - [Objects only](Objects): The object is [scriptable](scripts))
 * [`Sellable`](Sellable) - [Objects only](Objects): Automatically export the object to Profit $$$
 * [`ShelfObject`](ShelfObject) 
 * [`SlowDelivery`](SlowDelivery) - The item must be delivered by truck (it won't magically appear in storage)
