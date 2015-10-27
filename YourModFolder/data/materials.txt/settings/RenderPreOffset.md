@@ -4,7 +4,7 @@ The `RenderPreOffset` setting determines the z-index of the second sprite associ
 
 ##Syntax
 
-This optional setting is used in `materials.txt` and must be within a `BEGIN Object ...` definition block. It can be used only once per definition block.
+This optional setting is used in `materials.txt` and must be within a [`BEGIN Object ...`](Objects) definition block. It can be used only once per definition block.
 
 
 ```
