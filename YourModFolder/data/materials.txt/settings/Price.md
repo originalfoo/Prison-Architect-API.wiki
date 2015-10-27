@@ -32,6 +32,8 @@ Earn $5 when spawned:
 
 In the case of [Entities](Entities), setting a `Price` causes them to appear on the "Staff" menu which in turn allows users to place them in-game.
 
+In the case of [Materials](Materials), the `RequiredObject` of a material may also have a price; thus the price to the player for placing the material is the material cost plus the required object cost. An example is `PerimeterWall` which costs $150 per-tile with it's `RequiredObject` of `Brick` that costs $50 per unit; the total cost to the player is $200 per-tile.
+
 ##See Also
 
 * 
