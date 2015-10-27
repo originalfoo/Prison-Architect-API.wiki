@@ -6,7 +6,7 @@ The `Worker` setting defines which types of entity can use a particular [`Proces
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be used in a [`Workers`](Workers) block within a definition block. It can be used multiple times within each `Workers` block.
+The setting is used in `materials.txt` and must be used in a [`Workers ...`](Workers) block which itself must be within a [`BEGIN Object ...`](Objects) definition block. It can be used multiple times within each `Workers` block.
 
 ```
     BEGIN Workers
