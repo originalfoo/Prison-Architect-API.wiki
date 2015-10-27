@@ -1,3 +1,5 @@
+***Are you sure that capturable isn't whether the room is a cell type?***
+
 ##Overview
 
 [![Rooms](./ui/toolbar/Rooms.png)](Rooms)
@@ -40,5 +42,3 @@ The following rooms are defined as being `Capturable` in the base game:
 * [`HoldingCell`](HoldingCell \(Room\))
 
 ##See Also
-
-***Are you sure that capturable isn't whether the room is a cell type?***
