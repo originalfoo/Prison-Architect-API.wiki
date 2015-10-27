@@ -30,6 +30,8 @@ Defaults to not needing a consumable resource.
 
 Before the material is constructed by a worker, the specified consumable resource will have to be delivered and brought to the construction site. Only then will the construction of the material begin, consuming the resource in the process (if it's a stack then it will reduce the quantity first, and eventually consume the whole stack).
 
+The required object (consumable) may have costs associated with it which will be added to the cost of the material being placed. This is why, for example, a `PerimeterWall` which costs $150 per-tile will actually cost the player $200 per-tile ...because `Brick` is the `RequiredObject` and costs `$50` per unit.
+
 If no consumable resource is specified the construction will start immediately without requiring a delivery.
 
 ##See Also
