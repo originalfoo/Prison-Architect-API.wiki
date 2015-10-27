@@ -4,10 +4,11 @@ Known keyboard shortcuts are listed below:
 
 * `space`:
   * if power station selected, toggles it on/off
+  * if escape mode and fighting, surrender or end fight
   * otherwise, pause game
 * `1`, `2`, `3`:
   * if sandbox mode, change game speed
-  * if escape mode, `1` equips and `2` un-equips items your carrying
+  * if escape mode, `1` and `2` switches between inventory slots
 * `w`, `a`, `s`, `d`, `arrow keys`:
   * scroll the map
 * `q` and `e`:
@@ -26,6 +27,7 @@ Known keyboard shortcuts are listed below:
 * `Shift`:
   * if held down while adding wired connections, allows multiple connections to be placed from the same source
   * if ordering guards, emergency services, etc., does not de-select them after issuing a movement command (right-click)
+  * if escape mode, sprint (while moving) or lunge (whilst fighting)
 * `Tab`:
   * if multiple objects under the mouse pointer, cycles between them
 * `Esc`:
