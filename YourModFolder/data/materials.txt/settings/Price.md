@@ -34,6 +34,9 @@ In the case of [Entities](Entities), setting a `Price` causes them to appear on 
 
 In the case of [Materials](Materials), the `RequiredObject` of a material may also have a price; thus the price to the player for placing the material is the material cost plus the required object cost. An example is `PerimeterWall` which costs $150 per-tile with it's `RequiredObject` of `Brick` that costs $50 per unit; the total cost to the player is $200 per-tile.
 
+When items are sold (via [`Exports` room](Exports \(Room\))) they generate a revenue equal to half their `Price`. For example, if something has a `Price` of `-50`$, then selling it would earn you `25`$.
+
 ##See Also
 
-* 
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`Properties`](Properties) [`Sellable`](Sellable)
