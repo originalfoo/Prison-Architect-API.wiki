@@ -6,7 +6,7 @@ The `LikelyObject` setting block is used to indicate which optional [Objects](Ob
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used multiple times per definition block, once for each `<objectId>`.
+The setting is used in `materials.txt` and must be within a [`BEGIN Room ... * `](Rooms) definition block. It can be used multiple times per definition block, once for each `<objectId>`.
 
 ```
     BEGIN LikelyObject Id <objectId> END
