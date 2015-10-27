@@ -4,7 +4,7 @@ The `ConstructionTime` setting, amazingly, defines the construction time of the 
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+This setting is used in `materials.txt` and must be within a [`BEGIN Object ...`](Objects) or [`BEGIN Material ...`](Materials) definition block. It can be used only once per definition block.
 
 
 ```
