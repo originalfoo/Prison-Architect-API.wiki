@@ -72,8 +72,6 @@ Sprites will often consist of multiple segments, one for each applicable rotatio
 
 ![MarkerSegments](./YourModFolder/data/materials.txt/settings/MarkerSegments.png)
 
-> Note: Ignore the numbers on the image above; it's taken from a different part of the guide ([`objects.spritebank`](objects.spritebank)) which defines markers in a different way.
-
 As you can see, each of the segments (parts of sprite for different rotations) has three markers (for slots `0`, `1` and `2`). When the object is rotated on the map, only the applicable markers will be used; those which are on the sprite segment used for that rotation.
 
 Depending on the `RotateType` sprite segments for some rotations will be automatically generated from other sprite segments. In this case, the game will take the markers for the source sprite segment and automatically calculate the positions and orientations of the markers on the automatically generated sprite segment.
