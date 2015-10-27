@@ -47,6 +47,7 @@ end
   * [`.Attacker`](obj.Attacker)
   * [`.AttackTimer`](obj.AttackTimer)
   * [`.BodyArmour`](obj.BodyArmour)
+  * [`.BoilingPoint`](obj.BoilingPoint)
   * [`.Damage`](obj.Damage)
   * [`.Equipment`](obj.Equipment)
   * [`.Hostage`](obj.Hostage)
