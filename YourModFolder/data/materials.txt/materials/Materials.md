@@ -125,6 +125,8 @@ The fire damage materials are automatically placed by the game in areas that hav
 
 The non-placeable materials listed in the sidebar are mostly used in the campaign. There are numerous mods available to make them available in normal prisons.
 
+The total cost of placing a material is the material cost plus the cost of the `RequiredObject`. For example, `PerimeterWall` costs $200 per tile ($150 for `PerimeterWall`, $50 for its `RequiredObject` of `Brick`).
+
 ##See Also
 
 * [`materials.txt`](materials.txt):
