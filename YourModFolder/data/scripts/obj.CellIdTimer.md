@@ -1,1 +1,1 @@
-stub
+When the timer reaches 0, the object will refresh it's .CellId property
