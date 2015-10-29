@@ -1,4 +1,4 @@
-***Are you sure that capturable isn't whether the room is a cell type?***
+> Possible errata: `Capturable` might be defining a room to be a cell, rather than anything to do with gangs.
 
 ##Overview
 
