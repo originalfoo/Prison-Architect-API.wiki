@@ -5,7 +5,7 @@ This property exists on all objects and defines how damaged they are.
 ##Syntax
 
 ```lua
-local damage = obj.Damage
+local damage = obj.Damage -- <number>
 
 obj.Damage = <number>
 ```
