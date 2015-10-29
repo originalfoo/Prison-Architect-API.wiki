@@ -8,7 +8,7 @@ To find out which properties are available on standard game objects, see [Script
 
 ## Local object properties
 
-You can access the properties of the object your script is associated with via [`this`](this), for example:
+You can access the properties of the object your script is associated with via [`this`](this \(Global\)), for example:
 
 ```lua
 local x, y = this.Pos.x, this.Pos.y
@@ -20,7 +20,7 @@ this.Pos.x = x + 2 -- move two tiles to the right
 
 To access the properties of any other object, you must first obtain a reference to that object.
 
-To do this use the [`.GetNearbyObjects()`](this.GetNearbyObjects\(\)) method; it returns a table where the _keys are objects_ and the _values are distances_ from the search origin to that object.
+To do this use the [`.GetNearbyObjects()`](obj.GetNearbyObjects\(\)) method; it returns a table where the _keys are objects_ and the _values are distances_ from the search origin to that object.
 
 For example, if you wanted to shift the position of all nearby Prisoners two tiles to the right, you could do:
 
