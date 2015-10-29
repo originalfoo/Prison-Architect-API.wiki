@@ -4,7 +4,7 @@ Each [Scriptable Object](Scriptable Objects) exposes multiple properties, some o
 
 All kown properties are listed in the sidebar.
 
-To find out which properties are available on standard game objects, see [Scriptable Objects](Scriptable Objects).
+To find out which properties are available on standard game objects, see [Objects](Objects).
 
 ## Local object properties
 

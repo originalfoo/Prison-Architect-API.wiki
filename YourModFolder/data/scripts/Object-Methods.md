@@ -1,6 +1,6 @@
 ## Overview
 
-All [Scriptable Objects](Scriptable Objects) expose the following methods:
+All [Objects](Objects) expose the following methods:
 
 * [`.ApplyVelocity()`](obj.ApplyVelocity\(\))
 * [`.ClearRouting()`](obj.ClearRouting\(\))
