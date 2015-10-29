@@ -9,7 +9,7 @@ Choose your menu from the icons below:
 [![Objects](./ui/toolbar/Objects.png)](Statics#menus)
 [![Staff](./ui/toolbar/Staff.png)](Entities#menus)
 [![Utilities](./ui/toolbar/Utilities.png)](Utilities#menus)
-[![Emergencies](./ui/toolbar/Emergencies.png)](Callout#menus)
+[![Emergencies](./ui/toolbar/Emergencies.png)](Callouts#menus)
 
 ##Notes
 
