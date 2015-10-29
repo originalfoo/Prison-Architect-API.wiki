@@ -54,7 +54,7 @@ Where:
 
 ##Notes
 
-> If you define sprites as shown above, but don't have a [`sprites.png`](sprites.png) file in your mod, the game will use `objects.png` (or `people.png` for `y` values over `63`). This helps avoid the need to ever touch the [`objects.spritebank`](objects.spritebank) file should you wish to use sprites from the base game. Just remember that when doing this the `x`,`y` co-ordinates are offset by `1` compared to positions defined in the `objects.spritebank`.
+> If you define sprites as shown above, but don't have a [`sprites.png`](sprites.png) file in your mod, the game will use `objects.png` (or `people.png` for `y` values over `63`). This helps avoid the need to ever touch the [`objects.spritebank`](objects.spritebank) file should you wish to use sprites from the base game. When doing this the `x`,`y` co-ordinates are offset by `1` compared to positions defined in the `objects.spritebank`.
 
 Depending on the type of thing you are defining, there may be restrictions on which format of sprite definition you can use. For example, `Room` definitions can only use the `.spritebank` format.
 
