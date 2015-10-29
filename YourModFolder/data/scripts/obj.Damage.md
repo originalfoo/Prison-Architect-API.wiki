@@ -33,11 +33,11 @@ Damage is primarily caused by `Prisoner` entities during attacks, fights and rio
 
 ###[Entities](Entities)
 
-* Dead: >= 1
-* Unconscious: >= 0.7
+* Dead: >= `1`
+* Unconscious: >= `0.7`
 * Severely injured: ?
-* Injured: > 0
-* Healthy: <= 0
+* Injured: > `0`
+* Healthy: <= `0`
 
 During attacks, the [weapon](Weapon) and traits will determine the amount of damage inflicted.
 
@@ -53,10 +53,10 @@ It is not currently possible to get the `.Damage` of materials.
 
 ###All other [Objects](Objects)
 
-* Destroyed: >= 1 (object remains on map and must be dumped)
-* Broken: >= 0.7 (object should stop working)
-* Damaged: > 0
-* Undamaged: <= 0
+* Destroyed: >= `1` (object remains on map and must be dumped)
+* Broken: >= `0.7` (object should stop working)
+* Damaged: > `0`
+* Undamaged: <= `0`
 
 ##See Also
 
