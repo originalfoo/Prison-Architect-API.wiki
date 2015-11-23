@@ -13,10 +13,12 @@ This optional setting is used in `materials.txt` and must be within a definition
 Where `<property>` can be one (per use of the `Properties` setting) of the following:
 
 * [`Administrator`](Administrator) - [Entities only](Entities): Require an `Office` (Room) to work from
+* [`AutoCharge`](AutoCharge) - [`needs.txt`](needs.txt): The need automatically increases
 * [`BlockMovement`](BlockMovement) 
 * [`BuiltOnWall`](BuiltOnWall) 
 * [`CanPlaceOnRoad`](CanPlaceOnRoad) - [Objects only](Objects): Can be built on top of roads (eg. `RoadGate`)
 * [`CutsceneMarker`](CutsceneMarker) 
+* [`DiningArea`](DiningArea) - [Rooms](Rooms): Used as a dining area during "Eat" regime slots (eg. Canteen or Nursery)
 * [`DoesNotTire`](DoesNotTire) - [Entities only](Entities): Never get [tired](obj.Energy), never need [rest](obj.RestState)
 * [`DontAvoid`](DontAvoid) 
 * [`Door`](Door) - Objects only: The object is a door
