@@ -1,16 +1,18 @@
 ##Overview
 
-The `Properties` setting applies to most types of definition and is used to define some of the more important properties (some of which are only applicable to certain types of definition).
+The `Properties` setting sets flags on items in materials.txt (and sometimes also needs.txt). It must appear in a definition block and can be used multiple times, once per flag being added.
 
 ##Syntax
 
-This optional setting is used in `materials.txt` and must be within a definition block. It can be used multiple times per definition block, once per each applicable `<property>`.
+This optional setting is used in `materials.txt` (and sometimes `needs.txt`) and must be within a definition block. It can be used multiple times per definition block, once per `<flag>`.
 
 ```
-    Properties <property>
+    Properties <flag>
 ```
 
-Where `<property>` can be one (per use of the `Properties` setting) of the following:
+Where `<flag>` defines the flag to associate with the item being defined.
+
+##Flags
 
 * [`Administrator`](Administrator) - [Entities only](Entities): Require an `Office` (Room) to work from
 * [`AutoCharge`](AutoCharge) - [`needs.txt`](needs.txt): The need automatically increases
