@@ -23,22 +23,25 @@ Where `<property>` can be one (per use of the `Properties` setting) of the follo
 * [`Electrical`](Electrical) 
 * [`Entity`](Entity) - The object is an [Entity](Entities) (person)
 * [`ExplodeWhenWet`](ExplodeWhenWet) 
-* [`Guard`](Guard) - [Entities only](Entities): The entity is prison security (gives them Prison Keys)
+* [`Guard`](Guard) - [Entities](Entities): A prison guard (also gives them Prison Keys)
+* [`Housing`](Housing) - [Rooms](Rooms): Housing for prisoners (eg. a cell, dormitory, etc)
 * [`Improvised`](Improvised) - Equipment only: 
 * [`Luxuries`](Luxuries) - Equipment only: 
 * [`Material`](Material) 
 * [`Metal`](Metal) - Equipment only(?): sets of metal detectors
 * [`MobileObject`](MobileObject) - laundry basket
+* [`MothersOnly`](MothersOnly) - [Rooms](Rooms): Only mothers allowed
 * [`Narcotics`](Narcotics) - Equipment only:
 * [`NoImport`](NoImport) - Equipment only: 
 * [`PrisonersCanWork`](PrisonersCanWork) - Rooms only: ...
 * [`Processor`](Processor) 
+* [`QualityGraded`](QualityGraded) - [Rooms](Rooms): Room quality is graded (see also: [`Grading ... *`](Grading) and `Properties` [`Housing`](Housing))
 * [`RangedWeapon`](RangedWeapon) - Equipment only: 
 * [`RequiresSector`](RequiresSector) - Rooms only: ...
-* [`RoomSpecific`](RoomSpecific) - [Objects only](Objects): Auto-hide on "Objects" menu until suitable room in view
+* [`RoomSpecific`](RoomSpecific) - [Objects](Objects): Auto-hide on "Objects" menu until suitable room in view
 * [`Rubbish`](Rubbish) - [Objects only](Objects): The item will be taken to [`Garbage` (Room)](Garbage \(Room\))
-* [`Scripted`](Scripted) - [Objects only](Objects): The object is [scriptable](scripts))
-* [`Sellable`](Sellable) - [Objects only](Objects): Automatically export the object to Profit $$$
+* [`Scripted`](Scripted) - [Objects](Objects): The object is [scriptable](scripts))
+* [`Sellable`](Sellable) - [Objects](Objects): Automatically export the object to Profit $$$
 * [`ShelfObject`](ShelfObject) 
 * [`SlowDelivery`](SlowDelivery) - The item must be delivered by truck (it won't magically appear in storage)
 * [`Smelly`](Smelly) - Equipment only(?): Dogs can smell it
@@ -46,10 +49,11 @@ Where `<property>` can be one (per use of the `Properties` setting) of the follo
 * [`StaticObject`](StaticObject) - [Objects only](Objects): The item can be dismantled or dumped
 * [`Tools`](Tools) - Equipment only: ?
 * [`Uncloneable`](Uncloneable) - prevents the item from being cloned with clone tool
-* [`Utility`](Utility) - [Objects only](Objects): The item is a vehicle (can be used by [Callouts](Callouts))
-* [`Vehicle`](Vehicle) - [Objects only](Objects)
-* [`Weapons`](Weapons) - Equipment only: 
-* [`Wired`](Wired) - [Objects only](Objects)
+* [`Utility`](Utility) - [Objects](Objects): Move from objects menu to utilities menu, also visible in utilities view
+* [`Vehicle`](Vehicle) - [Objects](Objects): A vehicle that can drive down the road (can also be used by [Callouts](Callouts))
+* [`Weapons`](Weapons) - [Equipments](Equipments): Can be used as a weapon
+* [`Wired`](Wired) - [Objects](Objects): Enables wired connections
+* [`WomenOnly`](WomenOnly) - [Rooms](Rooms): Only female prisoners allowed
 
 ##Example
 
