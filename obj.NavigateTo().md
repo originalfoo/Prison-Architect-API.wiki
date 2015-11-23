@@ -4,7 +4,7 @@ Make an entity travel to a given location.
 
 ##Syntax
 
-```
+```lua
 --set:
 someEntity.NavigateTo( <x>, <y> )
 
