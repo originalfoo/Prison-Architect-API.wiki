@@ -12,7 +12,7 @@ This optional setting is used in `materials.txt` (and sometimes `needs.txt`) and
 
 Where `<flag>` defines the flag to associate with the item being defined.
 
-##Flags
+###`<flag>`
 
 * [`Administrator`](Administrator) - [Entities only](Entities): Require an `Office` (Room) to work from
 * [`AutoCharge`](AutoCharge) - [`needs.txt`](needs.txt): The need automatically increases
