@@ -1,1 +1,1 @@
-stub
+Found on DoorServo objects and defines which door the servo is associated with. .i and .u sub-properties identify the door.
