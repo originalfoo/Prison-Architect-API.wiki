@@ -1,6 +1,6 @@
 ##Overview
 
-Make an entity travel to a given location.
+Make an [Entity](Entities) travel to a given location.
 
 ##Syntax
 
