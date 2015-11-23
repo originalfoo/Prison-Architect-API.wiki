@@ -24,7 +24,7 @@ Where `<x>` and `<y>` are numbers defining a map location.
 The destination specified must be accessible to the entity:
 
 * It must be valid location on the map (ie. not outside the map)
- * _see [Location table](Location table) for details_
+ * _see [Location table](Location table) for details on map dimensions_
 * The map tile must not contain a blocking object or material
  * _see [`BlockedBy`](BlockedBy) and [`BlockMovement`](BlockMovement) for details_
 
