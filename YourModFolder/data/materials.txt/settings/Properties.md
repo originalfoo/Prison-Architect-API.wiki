@@ -15,16 +15,16 @@ Where `<flag>` defines the flag to associate with the item being defined:
 * [`Administrator`](Administrator) - [Entities only](Entities): Require an `Office` (Room) to work from
 * [`AutoCharge`](AutoCharge) - [`needs.txt`](needs.txt): The need automatically increases
 * [`BlockMovement`](BlockMovement) 
-* [`BuiltOnWall`](BuiltOnWall) 
-* [`CanPlaceOnRoad`](CanPlaceOnRoad) - [Objects only](Objects): Can be built on top of roads (eg. `RoadGate`)
+* [`BuiltOnWall`](BuiltOnWall) - [Objects](Objects): Must be built on a wall (eg. `ShopFront`)
+* [`CanPlaceOnRoad`](CanPlaceOnRoad) - [Objects](Objects): Can be built on top of roads (eg. `RoadGate`)
 * [`CutsceneMarker`](CutsceneMarker) 
 * [`DiningArea`](DiningArea) - [Rooms](Rooms): Used as a dining area during "Eat" regime slots (eg. Canteen or Nursery)
-* [`DoesNotTire`](DoesNotTire) - [Entities only](Entities): Never get [tired](obj.Energy), never need [rest](obj.RestState)
-* [`DontAvoid`](DontAvoid) 
+* [`DoesNotTire`](DoesNotTire) - [Entities](Entities): Never get [tired](obj.Energy), never need [rest](obj.RestState)
+* [`DontAvoid`](DontAvoid) - [Objects](Objects): Pathfinder will not avoid the object (eg. `MetalDetector`)
 * [`Door`](Door) - Objects only: The object is a door
-* [`Electrical`](Electrical) 
-* [`Entity`](Entity) - The object is an [Entity](Entities) (person)
-* [`ExplodeWhenWet`](ExplodeWhenWet) 
+* [`Electrical`](Electrical) - [Objects](Objects): Requires direct connection to `ElectricalCable` in order to function
+* [`Entity`](Entity) - [Objects](Objects): An [Entity](Entities) (person) which can navigate around the map, perform jobs, etc.
+* [`ExplodeWhenWet`](ExplodeWhenWet) - [Objects](Objects): Explodes if it comes in to contact with water (eg. from a shower, broken sink, sprinkler, etc) resulting in a [`Fire`](Fire \(Special Effect\))
 * [`Guard`](Guard) - [Entities](Entities): A prison guard (also gives them Prison Keys)
 * [`Housing`](Housing) - [Rooms](Rooms): Housing for prisoners (eg. a cell, dormitory, etc)
 * [`Improvised`](Improvised) - Equipment only: 
