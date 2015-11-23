@@ -21,4 +21,5 @@ Where `<number>` is a number representing the number of game seconds until the d
 ##See Also
 
 * [`data/`](data)[`scripts/`](scripts):
+ * [`.Door`](obj.Door)
  * [`.OpenTimer`](obj.OpenTimer)
