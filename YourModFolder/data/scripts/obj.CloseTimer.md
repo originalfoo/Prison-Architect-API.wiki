@@ -22,6 +22,7 @@ Where `<number>` is a number representing the number of game seconds until the d
 
 * [`data/`](data)[`scripts/`](scripts):
  * [`.CellId`](obj.CellId)
+ * [`.CellIdTimer`](obj.CellIdTimer)
  * [`.Door`](obj.Door)
  * [`.Mode`](obj.Mode)
  * [`.OpenTimer`](obj.OpenTimer)
