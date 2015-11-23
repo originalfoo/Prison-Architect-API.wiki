@@ -23,4 +23,4 @@ Added in PA 1.1.
 
 * [Rooms](Rooms):
  * [`Canteen`](Canteen \(Room\))
- * [`Nursery`](Nursery \(Room\)))
+ * [`Nursery`](Nursery \(Room\))
