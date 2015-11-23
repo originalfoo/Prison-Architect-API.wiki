@@ -1,0 +1,1 @@
+Defines a velocity as cartesian x,y pair.
