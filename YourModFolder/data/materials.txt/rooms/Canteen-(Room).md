@@ -13,6 +13,13 @@ For reference here is the definition of this Room:
 `BEGIN Room`
 
 * [`Name`](Name) `Canteen`
+* [`Properties`](Properties) [`RequiresSector`](RequiresSector)
+* [`Properties`](Properties) [`DiningArea`](DiningArea)
+* `BEGIN` [`Requirement`](Requirement) `Type` `Indoor` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` `Object` `Id` `ServingTable` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` `Object` `Id` `Table` `END`
+* `BEGIN` [`Requirement`](Requirement) `Type` `Object` `Id` `Bench` `END`
+* `BEGIN` [`LikelyObject`](LikelyObject) `Id` `Bin` `END`
 
 `END`
 
