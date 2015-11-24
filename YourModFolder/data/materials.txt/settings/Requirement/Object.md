@@ -16,6 +16,14 @@ The setting is used in `materials.txt` and must be within a `BEGIN Room ...` def
 
 Where `<objectId>` specifies an [Object](Objects) that the room requires.
 
+It is also possible to specify an alternate object using the `Alt` setting:
+
+```
+    BEGIN Requirement Type Object Id <objectId> Alt <altObjectId> END
+```
+
+Where `<altObjectId>` specifies an alternate object that can be used instead of `<objectId>`.
+
 ##Example
 
 Taken from the [`Library` room](Library \(Room\)):
@@ -25,9 +33,15 @@ Taken from the [`Library` room](Library \(Room\)):
     BEGIN Requirement Type Object Id SortingTable     END
 ```
 
+Taken from the [`Cell` room](Cell \(Room\)), an example of the `Alt` setting:
+
+```
+    BEGIN Requirement Type Object  Id Bed Alt BunkBed END
+```
+
 ##Notes
 
-The room will not become active unless all specified objects have been fully constructed within it.
+The room will not become active unless all specified objects (or, optionally, their alternatives, where applicable) have been fully constructed within it.
 
 A red warning indicator will appear over any rooms not meeting the requirement.
 
