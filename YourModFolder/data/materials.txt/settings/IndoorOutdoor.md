@@ -1,4 +1,4 @@
-> Were you looking for [Room](Rooms) [`Requirement`](Requirement) [`Indoor`](Indoor)?
+> Were you looking for [Room](Rooms) [`Requirement`](Requirement) [`Indoor`](Indoor) or [`Outdoor`](Outdoor)?
 
 ##Overview
 
