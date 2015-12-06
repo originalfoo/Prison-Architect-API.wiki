@@ -28,8 +28,7 @@ Note that the `.Needs.Alcohol` and `.Needs.Drugs` needs will be `nil` if the pri
 local alcoholNeed = somePrisoner.Needs.Alcohol or 0 -- default to 0 if nil
 
 -- setting:
-if somePrisoner.Needs.Alcohol then
-  -- need exists so we can get/set it
+if somePrisoner.Needs.Alcohol then -- need exists so we can get/set it
   somePrisoner.Needs.Alcohol = 100
 end
 ```
