@@ -16,7 +16,7 @@ Where:
 * `<revenueStart>` (mandatory?) is a number - the money earned when the user starts the grant (a negative value indicates a cost, `0` indicates no revenue change)
 * `<revenueEnd>` (mandatory?) is a number - the money earned when the grant is completed (a negative value indicates a cost, `0` indicates no revenue change)
 
-> When defining sub-tasks, the `<revenueStart>` and `<revenueEnd>` are usually both set to `0`. It's not yet tested what happens if you use other values.
+> When defining sub-tasks, the `<revenueStart>` and `<revenueEnd>` are usually both set to `0`. It's not yet tested what happens if you use other values in that context.
 
 ##Example
 
