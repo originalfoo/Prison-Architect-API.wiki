@@ -12,9 +12,9 @@ This optional setting is used in `materials.txt` (and sometimes `needs.txt`) and
 
 Where `<flag>` defines the flag to associate with the item being defined:
 
-* [`Administrator`](Administrator) - [Entities only](Entities): Require an `Office` (Room) to work from
-* [`AutoCharge`](AutoCharge) - [`needs.txt`](needs.txt): The need automatically increases
-* [`BlockMovement`](BlockMovement) 
+* [`Administrator`](Administrator) - [Entities](Entities): Require an [`Office` room](Office \(Room\)) to work from, can do [research](research.txt)
+* [`AutoCharge`](AutoCharge) - **[`needs.txt`](needs.txt)**: The need automatically increases
+* [`BlockMovement`](BlockMovement) - [Materials](Materials) or [Objects](Objects): Entities can't move through the item
 * [`BuiltOnWall`](BuiltOnWall) - [Objects](Objects): Must be built on a wall (eg. `ShopFront`)
 * [`CanPlaceOnRoad`](CanPlaceOnRoad) - [Objects](Objects): Can be built on top of roads (eg. `RoadGate`)
 * [`CutsceneMarker`](CutsceneMarker) 
