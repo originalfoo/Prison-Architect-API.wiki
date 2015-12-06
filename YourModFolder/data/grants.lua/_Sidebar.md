@@ -11,14 +11,29 @@
 
 * [Lua Basics](Lua Basics Guide)
 
-**Globals:**
-
-* [`Objective`](Objective \(Global\))
-
 **Events:**
 
 * [`CreateGrants()`](CreateGrants\(\))
 
-**[Objectives](Objective \(Global\)):**
+**Globals:**
 
-* todo
+* [`Objective`](Objective \(Global\))
+
+**Methods:**
+
+* [`.CreateGrant()`](Objective.CreateGrant\(\))
+
+* [`.HiddenWhileLocked()`](Objective.HiddenWhileLocked\(\))
+
+* [`.RequireManufactured()`](Objective.RequireManufactured\(\))
+* [`.RequireObjects()`](Objective.RequireObjects\(\))
+* [`.RequirePrisonerCapacity()`](Objective.RequirePrisonerCapacity\(\))
+* [`.RequireResearched()`](Objective.RequireResearched\(\))
+* [`.RequireRoom()`](Objective.RequireRoom\(\))
+* [`.RequireRoomsAvailable()`](Objective.RequireRoomsAvailable\(\))
+* [`.Requires()`](Objective.Requires\(\))
+* [`.RequireSetMeals()`](Objective.RequireSetMeals\(\))
+* [`.RequireTimePassed()`](Objective.RequireTimePassed\(\))
+
+* [`.SetParent()`](Objective.SetParent\(\))
+* [`.SetPreRequisite()`](Objective.SetPreRequisite\(\))
