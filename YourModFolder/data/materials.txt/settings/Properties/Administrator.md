@@ -52,7 +52,7 @@ They are able to perform research, if specified in [`research.txt`](research.txt
     * [`Psychologist`](Psychologist \(Entity\))
     * [`Warden`](Warden \(Entity\))
   * [Rooms](Rooms):
-    * [`Office` (Room)](Office \(Room\))
+    * [`Office`](Office \(Room\))
   * [Equipments](Equipments):
     * Clipboard
 * [`data/`][`research.txt`](research.txt):
