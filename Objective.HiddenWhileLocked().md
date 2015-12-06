@@ -22,6 +22,6 @@ Objective.CreateGrant( 'Grant_ShortTermInvestment', -5000, 16000 )
 
 ##See Also
 
-* [Objective](Objective \(Global\)):
+* [`Objective`](Objective \(Global\)):
   * [`.CreateGrant()`](Objective.CreateGrant\(\))
   * [`.SetPreRequisite()`](Objective.SetPreRequisite\(\))
