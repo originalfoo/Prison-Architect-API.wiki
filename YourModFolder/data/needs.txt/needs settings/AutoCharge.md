@@ -4,7 +4,7 @@ The `` setting
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a definition block. It can be used only once per definition block.
+The setting is used in `needs.txt` and must be within a definition block. It can be used only once per definition block.
 
 
 ```
