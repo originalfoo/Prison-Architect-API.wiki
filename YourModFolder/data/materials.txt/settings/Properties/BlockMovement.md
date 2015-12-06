@@ -9,7 +9,7 @@ The `BlockMovement` property/setting prevents entities from walking across the m
 
 ##Syntax
 
-The setting is used in `materials.txt` and must be within a `BEGIN Material ...` definition block (for [Materials](Materials)) or a `BEGIN Object ...` definition block (for [Objects](Objects)). It can be used only once per definition block.
+The setting is used in `materials.txt` and must be within a [`BEGIN Material ...`](Materials) or a [`BEGIN Object ...`](Objects) definition block. It can be used only once per definition block.
 
 For [Materials](Materials) (`BEGIN Material` definition block) use:
 
@@ -23,7 +23,7 @@ For [Objects](Objects) (`BEGIN Object` definition block) use:
     Properties BlockMovement
 ```
 
-It would be nice if material definitions used the [same approach](http://bugs.introversion.co.uk/view.php?id=10193) for consistency, but meh.
+It would be nice if material definitions used a [consistent approach](http://bugs.introversion.co.uk/view.php?id=10193), but obviously that would make too much sense.
 
 ##Example Mods
 
@@ -31,7 +31,7 @@ It would be nice if material definitions used the [same approach](http://bugs.in
 
 When used on [Materials](Materials), the property automatically adds the material to [`Group Wall`](Group).
 
-When used on [Objects](Objects) can sometimes make it impossible for workers to dismantle or dump a [`StaticObject`](StaticObject).
+When used on [Objects](Objects) can sometimes make it impossible for workers to dismantle or dump a [`StaticObject`](StaticObject) because the worker won't be able to reach the location from which dismantling takes place.
 
 ###[`data/`](data)[`scripts/`](scripts)
 
