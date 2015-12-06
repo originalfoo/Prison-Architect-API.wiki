@@ -15,6 +15,18 @@ The setting is used in `materials.txt` and must be within a [`BEGIN Object ...`]
     Properties Administrator
 ```
 
+##Scripting
+
+There is currently no way for scripts to directly determine if an object has this property, however there are some workarounds...
+
+**[`data/`](data)[`scripts/`](scripts):**
+
+Administrators will have an [`.Office`](obj.Office) property, which contains the `i` and `u` id's of the office they are assigned to.
+
+Administrators also usually have a `Clipboard` which can be found via the [`.Equipment`](obj.Equipment) property, or maybe the [`.Carrying`](obj.Carrying) property (not sure which).
+
+You might be able to work out if they are researching by looking at their [`.Tooltip`](obj.Tooltip) property, which might be something like `nameplate_researching`.
+
 ##Example Mods
 
 ##Notes
@@ -27,26 +39,24 @@ The setting is used in `materials.txt` and must be within a [`BEGIN Object ...`]
 
 They are able to perform research, if specified in [`research.txt`](research.txt): [`Admin`](Admin \(research.txt\)), but only if they have their own [`Office` (Room)](Office \(Room\)).
 
-###[`data/`](data)[`scripts/`](scripts)
-
-You can determine whether an `Administrator` is assigned an office via the [`.Office`](obj.Office) property. Unfortunately, that's about all you can do because the scripting API doesn't provide access to rooms yet :(
-
-You can determine whether they have a `Clipboard` via the [`.Equipment`](obj.Equipment) property, or maybe the [`.Carrying`](obj.Carrying) property.
-
-You might be able to work out if they are researching by looking at their [`.Tooltip`](obj.Tooltip) property.
-
 ##See Also
 
-* [`Properties`](Properties) [`Entity`](Entity)
-* [`Properties`](Properties) [`Staff`](Staff)
-* [Entities](Entities):
-  * [`Accountant`](Accountant \(Entity\))
-  * [`Chief`](Chief \(Entity\))
-  * [`Foreman`](Foreman \(Entity\))
-  * [`Lawyer`](Lawyer \(Entity\))
-  * [`Psychologist`](Psychologist \(Entity\))
-  * [`Warden`](Warden \(Entity\))
-* [`Office` (Room)](Office \(Room\))
-* Clipboard
-* [`research.txt`](research.txt): [`Admin`](Admin \(research.txt\))
-* [`.Office`](obj.Office)
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`Properties`](Properties) [`Entity`](Entity)
+  * [`Properties`](Properties) [`Staff`](Staff)
+  * [Entities](Entities):
+    * [`Accountant`](Accountant \(Entity\))
+    * [`Chief`](Chief \(Entity\))
+    * [`Foreman`](Foreman \(Entity\))
+    * [`Lawyer`](Lawyer \(Entity\))
+    * [`Psychologist`](Psychologist \(Entity\))
+    * [`Warden`](Warden \(Entity\))
+  * [Rooms](Rooms):
+    * [`Office` (Room)](Office \(Room\))
+  * [Equipments](Equipments):
+    * Clipboard
+* [`data/`][`research.txt`](research.txt):
+  * [`Admin`](Admin \(research.txt\))
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.Office`](obj.Office)
+  * [`.Equipment`](obj.Equipment)
