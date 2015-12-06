@@ -1,1 +1,34 @@
-stub
+##Overview
+
+The `Objective.CreateGrant()` method defines a new top-level grant, and can also be used to define sub-tasks within grants.
+
+This page will focus on the top-level grants, for details about sub-tasks see [`Objective.SetParent()`](Objective.SetParent\(\)).
+
+##Syntax
+
+```lua
+Objective.CreateGrant( 'Grant_<name>', <revenueStart>, <revenueEnd> )
+```
+
+Where:
+
+* `<name>` (mandatory) is a string - the name of your grant (should always be prefixed with `Grant_`, eg. `Grant_WorldPeace`)
+* `<revenueStart>` (mandatory?) is a number - the money earned when the user starts the grant (a negative value indicates a cost, `0` indicates no revenue change)
+* `<revenueEnd>` (mandatory?) is a number - the money earned when the grant is completed (a negative value indicates a cost, `0` indicates no revenue change)
+
+> When defining sub-tasks, the `<revenueStart>` and `<revenueEnd>` are usually both set to `0`. It's not yet tested what happens if you use other values.
+
+##Example
+
+```lua
+Objective.CreateGrant( 'Grant_WorldPeace', 0, 1000 ) -- earn $1000 when world peace is achieved
+```
+
+##Notes
+
+##See Also
+
+* [`Objective`](Objective \(Global\)):
+  * [`.HiddenWhileLocked()`](Objective.HiddenWhileLocked\(\))
+  * [`.SetParent()`](Objective.SetParent\(\))
+  * [`.SetPreRequisite()`](Objective.SetPreRequisite\(\))
