@@ -45,14 +45,16 @@ For a south-facing object, the `.Pos.x` gets offset by and the `.Pos.y` gets off
 
 ##See Also
 
-* [`BlockedBy`](BlockedBy) [`Wall`](Group#wall)
-* [`Group`](Group) [`Wall`](Group#wall)
-* [`Marker`](Marker)
-* [`NumSlots`](NumSlots)
-* [`Properties`](Properties) [`BuiltOnWall`](BuiltOnWall)
-* [`RotateType`](RotateType)
-* [`.Or`](obj.Or)
-* [`.Pos`](obj.Pos)
-* [`.Slot0..7`](obj.Slot0..7)
-* [`.Walls`](obj.Walls)
-* [`Object.GetMaterial()`](Object.GetMaterial\(\))
+* [`data/`](data)[`materials.txt`](materials.txt):
+  * [`BlockedBy`](BlockedBy) [`Wall`](Group#wall)
+  * [`Group`](Group) [`Wall`](Group#wall)
+  * [`Marker`](Marker)
+  * [`NumSlots`](NumSlots)
+  * [`Properties`](Properties) [`BuiltOnWall`](BuiltOnWall)
+  * [`RotateType`](RotateType)
+* [`data/`](data)[`scripts/`](scripts):
+  * [`.Or`](obj.Or)
+  * [`.Pos`](obj.Pos)
+  * [`.Slot0..7`](obj.Slot0..7)
+  * [`.Walls`](obj.Walls)
+  * [`Object.GetMaterial()`](Object.GetMaterial\(\))
