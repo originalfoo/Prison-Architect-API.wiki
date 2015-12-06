@@ -30,6 +30,19 @@ Objective.CreateGrant( 'Grant_WorldPeace', 0, 1000 )
 
 Grants are usually defined in custom global functions, for more details see [`grants.lua`](grants.lua#script-structure).
 
+`Objective.CreateGrant()` appears to be a wrapper function for three other (possibly deprecated) methods:
+
+```lua
+-- this...
+Objective.CreateGrant( 'Grant_<name>', <revenueStart>, <revenueEnd> )
+
+-- is equivalent to this (as far as we can tell)...
+Objective.Create( 'Grant_<name>' )
+Objective.SetPayment( <revenueStart>, <revenueEnd> )
+```
+
+It's certainly better to use `Objective.CreateGrant()` approach.
+
 ##See Also
 
 * [`Objective`](Objective \(Global\)):
