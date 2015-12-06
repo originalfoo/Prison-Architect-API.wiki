@@ -54,7 +54,7 @@ The age of a tree is used to determine which [SubType](obj.SubType) (sprite) is 
 * [`data/`](data)[`materials.txt`](materials.txt):
   * [Entities](Entities):
     * [`Prisoner`](Prisoner \(Entity\))
-  * [Trash]:
+  * [Trash](Trash):
     * [`Garbage`](Garbage \(Trash\))
     * [`Rubble`](Rubble \(Trash\))
   * ?:
