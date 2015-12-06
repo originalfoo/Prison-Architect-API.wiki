@@ -68,6 +68,8 @@ A `Guard` should (must?) be a member of `Staff` and all people must (should?) be
     Properties DoesNotTire
 ```
 
+You'll be glad to know that if you try defining a custom Guard in your mod, the game will crash.
+
 ##Notes
 
 Technically, any type of definition block in `materials.txt` that supports the `Properties` setting can use any of the values listed above. However, you're likely to get very odd results (maybe even game crashes) if you abuse it. That being said, please do experiment and let us know what you find!
