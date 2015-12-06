@@ -21,7 +21,9 @@ Where:
 ##Example
 
 ```lua
-Objective.CreateGrant( 'Grant_WorldPeace', 0, 1000 ) -- earn $1000 when world peace is achieved
+-- create a top-level grant 'Grant_WorldPeace'
+-- earn $1000 when world peace is achieved
+Objective.CreateGrant( 'Grant_WorldPeace', 0, 1000 )
 ```
 
 ##Notes
