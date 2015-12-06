@@ -33,7 +33,7 @@ _Note: Entity sprites in the base game are actually in `people.png`, which is si
 
 If you want to use a _custom sprite_, use the second approach (`sprites.png`). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
 
-###Entity Gender
+####Entity Gender
 
 The gender of most entities is defined by their sprite, which can be accessed via scripting [`.SubType`](obj.SubType) property; as most sprite indexes depict males, _only the female indexes are listed below_:
 
