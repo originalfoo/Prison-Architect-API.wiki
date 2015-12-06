@@ -1,1 +1,1 @@
-[Contributing](Contributing) | [Report Fuckups](https://github.com/aubergine10/PrisonArchitectAPI/issues) | [Other Sites](Other Sites)
+[Contributing](Contributing) | [Report Fuckups](https://github.com/aubergine10/PrisonArchitectAPI/issues) | [Other Sites](Other Sites) | [Keyboard & Mouse Shortcuts](Keyboard and Mouse Shortcuts)
