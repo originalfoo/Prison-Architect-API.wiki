@@ -28,6 +28,8 @@ Objective.CreateGrant( 'Grant_WorldPeace', 0, 1000 )
 
 ##Notes
 
+Grants are usually defined in custom global functions, for more details see [`grants.lua`](grants.lua#script-structure).
+
 ##See Also
 
 * [`Objective`](Objective \(Global\)):
