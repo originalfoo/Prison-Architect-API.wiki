@@ -4,7 +4,7 @@
 
 ##Overview
 
-The `Administrator` setting is only applicable to [Entities](Entities) and indicates that they require an [`Office` (Room)](Office \(Room\)) to work from, and are capable of performing [research](research.txt).
+The `Administrator` property is only applicable to [Entities](Entities) and indicates that they require an [`Office` (Room)](Office \(Room\)) to work from, and are capable of performing [research](research.txt).
 
 ##Syntax
 
