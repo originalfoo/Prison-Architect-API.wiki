@@ -27,10 +27,10 @@ These files will _replace_ their `main.dat` counterparts:
 
 * `biographies.txt`
 * `dsp-effects.txt`
-* `.png` files (except `sprites.png`)
+* `.png` files (except [`sprites.png`](sprites.png))
 * `.bmp` files
 * [`.spritebank`](filename.spritebank) files
 * `.prison` files
-* [`.lua` files](lua)
+* [`.lua` files](lua) (except [`grants.lua`](grants.lua))
 
 Any files that don't have a main.dat counterpart will be added (but it might be ignored if it's something that the game isn't expecting).
