@@ -16,10 +16,23 @@ somePrisoner.Needs.<someNeed> = <number>
 
 Where:
 
-* `<someNeed>` = string name for a Need (see "Needs" section below for a list)
+* `<someNeed>` is the string name for a Need (see "Needs" section below for a list)
 * `<number>` is an integer >= `0`
   * `0` means the need is fully satisfied
   * any higher value means the need is outstanding
+
+Note that the `.Needs.Alcohol` and `.Needs.Drugs` needs will be `nil` if the prisoner does not have the required traits. Trying to set the values of the needs in such a scenario will cause an error so you need to check that the property exists before doing anything with it:
+
+```lua
+-- getting:
+local alcoholNeed = somePrisoner.Needs.Alcohol or 0 -- default to 0 if nil
+
+-- setting:
+if somePrisoner.Needs.Alcohol then
+  -- need exists so we can get/set it
+  somePrisoner.Needs.Alcohol = 100
+end
+```
 
 ###Needs
 
@@ -43,19 +56,6 @@ A list of common needs is shown below (based on PA 1.0, does not yet include som
 * **`.Needs.Safety`**
 * **`.Needs.Sleep`**
 * **`.Needs.Spirituality`**
-
-Note that the `.Needs.Alcohol` and `.Needs.Drugs` needs will be `nil` if the prisoner does not have the required traits. Trying to set the values of the needs in such a scenario will cause an error. To work round this you can do something like:
-
-```lua
-if somePrisoner.Needs.Alcohol then
-  -- need exists so we can get/set it
-end
-
--- it's equivalent to doing this (nil equates to false)
-if somePrisoner.Needs.Alcohol ~= nil then
-  -- ...
-end
-```
 
 It's also possible to add custom Needs via [`data/`](data)[`needs.txt`](needs.txt).
 
