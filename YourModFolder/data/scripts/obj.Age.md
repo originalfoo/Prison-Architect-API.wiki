@@ -7,8 +7,10 @@ This property, which is found on Garbage, Tree and Prisoner objects, defines the
 ##Syntax
 
 ```lua
-local age = obj.Age -- number or nil
+-- get:
+local age = obj.Age -- <number> or nil
 
+-- set:
 obj.Age = <number> -- not tested
 ```
 
