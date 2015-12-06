@@ -10,9 +10,9 @@ Anything else in there will be ignored by the game, but will still uploaded to S
 
 ###Before you mod...
 
-Please bear in mind that PA is, architecturally speaking, an unmitigated disaster suitable for case studies in how not to develop software. It is literally heaving with bugs and incomplete features. At the time of writing, there are literally [over 9000](http://bugs.introversion.co.uk/view_all_bug_page.php) outstanding bugs, omissions and other blocker issues.
+At the time of writing, there are literally [over 9000](http://bugs.introversion.co.uk/view_all_bug_page.php) outstanding bugs, omissions and other blocker issues in Prison Architect base game and numerous blocker issues with the modding API.
 
-If you mod PA, you will experience pain. Lots of pain. Lots and lots and lots of pain. You have been warned.
+If you mod PA, you will experience pain. Lots of pain. It's not like other games you may have modded, and you could end up wasting huge amounts of time with nothing to show for it. You have been warned.
 
 ###Files
 
