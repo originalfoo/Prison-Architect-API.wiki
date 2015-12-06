@@ -10,6 +10,7 @@
 **Settings:**
 
 * [`materials.txt`](materials.txt)
+* [`needs.txt`](needs.txt)
 * [`research.txt`](research.txt)
 
 Images:
