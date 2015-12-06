@@ -68,7 +68,7 @@ A `Guard` should (must?) be a member of `Staff` and all people must (should?) be
     Properties DoesNotTire
 ```
 
-You'll be glad to know that if you try defining a custom Guard in your mod, the game will crash.
+You'll be glad to know that if you try defining a custom Guard in your mod, the game will likely crash (guaranteed to crash when using the `Guard` and `Scripted` properties together).
 
 ##Notes
 
