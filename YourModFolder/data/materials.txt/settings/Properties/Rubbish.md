@@ -18,6 +18,7 @@ The setting is used in `materials.txt` and must be within a [`BEGIN Object ...`]
 Rubbish objects generally have the following additional properties:
 
 * [`.Age`](obj.Age)
+* [`.Garbage`](obj.Garbage)
 * [`.Weight`](obj.Weight)
 
 ##Notes
