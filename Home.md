@@ -65,13 +65,3 @@ If you want to do more than just tinker with existing images, you'll need to lea
 * research.txt
 * sounds.txt - 
 * base-language.txt - language localisation
-
-## Scripting (Lua)
-
-All scripting is done in a language called [Lua](http://www.lua.org/), which is very easy to learn and use. Here's some useful links to get you started:
-
-Currently you can script objects (most things that appear on the map), grants and campaign scenarios:
-
-* [`data/`](data)[`scripts/`](scripts)[`<objectId>`](Objects)[`.lua`](lua) - scripting of [Objects](Objects) defined in `materials.txt`
-* Grants Scripting Guide
-* Scenario Scripting Guide
