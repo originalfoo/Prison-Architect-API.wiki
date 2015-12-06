@@ -22,9 +22,7 @@
 **Methods:**
 
 * [`.CreateGrant()`](Objective.CreateGrant\(\))
-
 * [`.HiddenWhileLocked()`](Objective.HiddenWhileLocked\(\))
-
 * [`.RequireManufactured()`](Objective.RequireManufactured\(\))
 * [`.RequireObjects()`](Objective.RequireObjects\(\))
 * [`.RequirePrisonerCapacity()`](Objective.RequirePrisonerCapacity\(\))
@@ -34,6 +32,5 @@
 * [`.Requires()`](Objective.Requires\(\))
 * [`.RequireSetMeals()`](Objective.RequireSetMeals\(\))
 * [`.RequireTimePassed()`](Objective.RequireTimePassed\(\))
-
 * [`.SetParent()`](Objective.SetParent\(\))
 * [`.SetPreRequisite()`](Objective.SetPreRequisite\(\))
