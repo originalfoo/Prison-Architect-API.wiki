@@ -21,7 +21,7 @@ Where:
   * `0` means the need is fully satisfied
   * any higher value means the need is outstanding
 
-Note that the `.Needs.Alcohol` and `.Needs.Drugs` needs will be `nil` if the prisoner does not have the required traits. Trying to set the values of the needs in such a scenario will cause an error so you need to check that the property exists before doing anything with it:
+Note that the `.Needs.Alcohol` and `.Needs.Drugs` needs will be `nil` if the prisoner does not have the required traits. Trying to set the values of the needs in such a scenario will cause an error so you need to check that these specific needs exist before doing anything with them, for example:
 
 ```lua
 -- getting:
