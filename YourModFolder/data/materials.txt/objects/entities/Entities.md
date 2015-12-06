@@ -33,6 +33,22 @@ _Note: Entity sprites in the base game are actually in `people.png`, which is si
 
 If you want to use a _custom sprite_, use the second approach (`sprites.png`). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
 
+###Entity Gender
+
+The gender of most entities is defined by their sprite, which can be accessed via scripting [`.SubType`](obj.SubType) property; as most sprite indexes depict males, _only the female indexes are listed below_:
+
+* Guard: 3
+* DogHandler: 3
+* Cook: 3
+* Janitor: 3
+* Gardener: 3
+* Doctor: 0, 2
+* Workman: 3
+* ArmedGuard: 0
+* Accountant: 0
+
+Note: This list is incomplete.
+
 ###Entity Definitions
 
 Add or replace entities using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Entity` setting to denote that the object is an entity.
