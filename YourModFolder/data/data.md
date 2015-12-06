@@ -18,7 +18,7 @@ When you put a file in the `data/` folder, or one of its subfolders, it will eit
 
 _Note: You can view the base game's [`main.dat/data/`](https://github.com/aubergine10/Prison-Architect-API/tree/master/main/data) for reference._
 
-These files will _update_ their `main.dat` counterparts:
+These files will _update_ their `main.dat` counterparts (and also any files of same name added by other mods loaded prior to your mod):
 
 * most `.txt` files
 * [`sprites.png`](sprites.png)
