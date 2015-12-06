@@ -55,7 +55,7 @@ They are able to perform research, if specified in [`research.txt`](research.txt
     * [`Office`](Office \(Room\))
   * [Equipments](Equipments):
     * Clipboard
-* [`data/`][`research.txt`](research.txt):
+* [`data/`](data)[`research.txt`](research.txt):
   * [`Admin`](Admin \(research.txt\))
 * [`data/`](data)[`scripts/`](scripts):
   * [`.Office`](obj.Office)
