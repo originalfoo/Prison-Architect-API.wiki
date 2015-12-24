@@ -36,7 +36,7 @@ Where `<substance>` can be one of the following:
 
 [`Fire` special effect](Fire \(Special Effect\)) is more likely to spread to objects that are `MadeOf` `Wood` or `Composite`.
 
-Not really sure what effect `HollowMetal` and `SolidMetal` have, other than possibly setting of metal detectors.
+Not really sure what effect `HollowMetal` and `SolidMetal` have, other than possibly setting off metal detectors.
 
 ##See Also
 
