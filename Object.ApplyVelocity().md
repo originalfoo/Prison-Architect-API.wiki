@@ -10,7 +10,7 @@ Object.ApplyVelocity([<someObj>,] <velX>, <velY> [, <rotate>] )
 
 Where:
 
-* '<someObj>' is an optional parameter; if an object reference is specified, this function will behave identically to [`someObj.ApplyVelocity()`](obj.ApplyVelocity\(\))
+* `<someObj>` is an optional parameter; if an object reference is specified, this function will behave identically to [`someObj.ApplyVelocity()`](obj.ApplyVelocity\(\))
   * defaults to [`this`](https://github.com/aubergine10/Prison-Architect-API/wiki/this%20(Global))
 * `<velX>` and `<velY>` are numbers defining the velocity along the `x` and `y` axes respectively
   * Positive `<velX>` is North, negative is South
