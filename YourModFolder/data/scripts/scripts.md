@@ -27,22 +27,56 @@ Each time a scripted object is placed on the map, a new instance of it's script 
 A brief outline of the structure of a script file is shown below:
 
 ```lua
--- Code outside of functions runs immediately after script loaded
+-- Code outside of functions will run immediately when the script is loaded
+-- This is useful for defining local variables
 
--- This is useful for defining local variables:
-local foo = 'bar' -- Create local variable 'foo', set it's value to "bar"
+local foo = "bar" -- Creates a local variable 'foo' and set it's value to "bar"
 
-function Create() -- event
-   -- Code here runs after object is fully constructed on map
+function Create()
+   -- The game will run code here when your object has been fully constructed on the map
 end
 
-function Update( elapsedTime ) -- event
-    -- Code here will be run every 'update' (dozens of times per second)
-    -- It's strongly recommended to 'despam' this function
+function Update( elapsedTime )
+    -- Code here will be run every update (very, very regularly)
+    -- It's strongly recommended to 'despam' this function (see later)
 end
+
+-- Helper functions are usually defined at the bottom of the script
+
+function Boo()
+  -- Some stuff
+end
+
+-- Note that such functions won't be available until the whole script has been compiled;
+-- if you tried to access the function Boo() at top of script (outside of a function)
+-- you'd get an error (function doesn't exist yet). This doesn't affect Create() and
+-- Update() as they won't get called until after the whole script has been compiled.
 ```
 
 All top-level code (such as variable and function declarations) will be run straight away, but to do anything meaningful on an ongoing basis you'll have to use [Object Events](Object Events).
+
+##Despamming Update
+
+A script's Update function gets called many times per second, and if it regularly does computationally expensive operations, then your game will begin to slow down and lag. The easiest way to improve the speed at which a script runs through it's Update function, is to have it do nothing unless a certain amount of time has passed since the last time it did something.
+
+```lua
+--The timer variable keeps track of how long its been since the last time we did something in the Update function
+local timer = 0
+--The delay variable indicates how long we should wait before doing something again inside the Update function
+local delay = 10
+
+function Update( elapsedTime )
+    --Add the time elapsed since the last time this function was called, to the total time elapsed since we last did something
+    timer = timer + elapsedTime
+
+    --Check how long its been since we last did something
+    if timer >= delay then
+        --Reset the amount of time elapsed since we last did something
+        timer = 0
+        --Do something important here
+    end
+end
+```
 
 ##Debugging
 
