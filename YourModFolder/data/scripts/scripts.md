@@ -60,13 +60,16 @@ All top-level code (such as variable and function declarations) will be run stra
 A script's Update function gets called many times per second, and if it regularly does computationally expensive operations, then your game will begin to slow down and lag. The easiest way to improve the speed at which a script runs through it's Update function, is to have it do nothing unless a certain amount of time has passed since the last time it did something.
 
 ```lua
---The timer variable keeps track of how long its been since the last time we did something in the Update function
+--The timer variable keeps track of how long its been since the last time we did
+--something in the Update function
 local timer = 0
---The delay variable indicates how long we should wait before doing something again inside the Update function
+--The delay variable indicates how long we should wait before doing something again
+--inside the Update function
 local delay = 10
 
 function Update( elapsedTime )
-    --Add the time elapsed since the last time this function was called, to the total time elapsed since we last did something
+    --Add the time elapsed since the last time this function was called, to the total
+    --time elapsed since we last did something
     timer = timer + elapsedTime
 
     --Check how long its been since we last did something
