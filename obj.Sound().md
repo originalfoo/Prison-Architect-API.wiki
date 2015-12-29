@@ -1,6 +1,6 @@
 ##Overview
 
-The `.Sound()` method can be used to play a sound, centered on the object.
+The `.Sound()` function can be used to play a sound, centered on the object.
 
 ##Syntax
 
