@@ -14,7 +14,7 @@ Each need is defined within a `BEGIN Need ...` definition block; an example is s
 * [`StartingActionPoints`](StartingActionPoints \(needs.txt\)) `<number>`
 * [`RandomActionPoints`](RandomActionPoints \(needs.txt\)) `<number>`
 * [`Chance`](Chance \(needs.txt\)) `<number>`
-* [`Visibility`](Visibility \(needs.txt\)) `Visible|Hidden|AutoHide`
+* [`Visibility`](Visibility \(needs.txt\)) `<Visible|Hidden|AutoHide>`
 * [`Properties`](Properties \(needs.txt\)) `<propertyId>`
 * [`GenerationRules`](GenerationRules \(needs.txt\)) `<generationRuleId>`
 
@@ -25,7 +25,7 @@ Each provider is defined within a `BEGIN Provider ...` definition block; an exam
 **`BEGIN Provider`**
 
 * [`Action`](Action \(needs.txt\)) `<actionId>`
-* [`ProviderType`](ProviderType \(needs.txt\)) `Object|Room`
+* [`ProviderType`](ProviderType \(needs.txt\)) `<Object|Room>`
 * [`Object`](Object \(needs.txt\)) `<objectId>`
 * [`Slot`](Slot \(needs.txt\)) `<number>`
 * [`Room`](Room \(needs.txt\)) `<roomId>`
@@ -42,4 +42,4 @@ Each provider is defined within a `BEGIN Provider ...` definition block; an exam
 
 ##Modding
 
-To change needs and providers, simply create a new needs.txt file in your mod's [data](data) folder and insert data only for those needs and providers which you wish to modify.
+To change needs and providers, simply create a new `needs.txt` file in your mod's [data](data) folder and insert data only for those needs and providers which you wish to modify.
