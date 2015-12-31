@@ -2,6 +2,6 @@
 
 ##Overview
 
-The property has been seen on entities. It's value is numeric, but the purpose is unknown. Possibly something to do with a cool-down effect after each attack?
+This property seems specific to Prisoner objects and defines how mad they are. Value is a number, seems to be in range 0..100?
 
 If you find more information, please let us know!
