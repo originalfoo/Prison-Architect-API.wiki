@@ -1,1 +1,1 @@
-When the timer reaches 0, the object will refresh it's .CellId property
+When the timer reaches 0, the object will refresh it's [`.CellId`](obj.CellId) property
