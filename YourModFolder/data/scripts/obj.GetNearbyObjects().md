@@ -19,6 +19,7 @@ Where:
 Returns:
 
 * A `table` where keys are objects and their values are the range from `someObj`
+* If the object conducting the search matches the search criteria, it will also be returned
 * If no results found, the table will be empty
 
 ##Examples
