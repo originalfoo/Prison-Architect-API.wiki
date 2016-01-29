@@ -28,6 +28,14 @@ It's essential that you have both of these files, otherwise you will look like a
 
 There should ideally only be one subfolder, [`data/`](data) - this folder contains all the sprites, sounds, settings, scripts and anything else required by your mod for it to work its magic. This wiki contains extensive information about the stuff that goes in that folder; just click the folder link for more information.
 
+###Activating and reloading your mod
+
+Go to Main Menu > Extras > Mods and you will find your mod under Available mods. Click on the empty box and the Apply button to activate the mod.
+
+If your mod does not show up in the list, you created it while Prison Architect was running and you will need to restart it.
+
+After making changes to your mod, you can quickly reload it by navigating to the Mods menu and clicking on Apply. This will reload all mods.
+
 ##Publishing your mod
 
 Once you've developed and tested your mod, you can optionally share it to the Steam Workshop. For more information see [Publishing Your Mod](Publishing Your Mod).
