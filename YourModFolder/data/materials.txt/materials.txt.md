@@ -36,7 +36,7 @@ A full list of all known settings is listed in the sidebar. Which ones you can o
 
 
 ## Modding Example
-### Editing materials.txt changes the default properties of in-game Objects and Entities
+##### Editing materials.txt changes the default properties of in-game Objects and Entities
 ```lua
 -- Give all guards guns (a revolver)
 
