@@ -38,7 +38,7 @@ A full list of all known settings is listed in the sidebar. Which ones you can o
 ### Modding Example
 ###### Editing materials.txt changes the default properties of in-game Objects and Entities
 ```lua
--- Give all guards guns (a revolver)
+-- Give all guards shotguns
 
 -- Original Guard materials.txt Entry
 BEGIN Object     
@@ -59,7 +59,7 @@ BEGIN Object
     Equipment            Baton
 END
 
--- Guards with Guns materials.txt Entry
+-- Guards with Shotguns materials.txt Entry
 BEGIN Object     
     Name                 Guard  
     MoveSpeedFactor      0.500000  
@@ -75,6 +75,6 @@ BEGIN Object
     Properties           Entity
     Properties           Staff
     Properties           Guard
-    Equipment            Gun
+    Equipment            Shotgun
 END
 ```
