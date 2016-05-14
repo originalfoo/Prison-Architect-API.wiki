@@ -6,6 +6,6 @@ The following lists other sites that might have useful information:
 * [Steam Guides](http://steamcommunity.com/app/233450/guides/) - the precursor to this wiki!
 * [Prison Architect Wikia](http://prison-architect.wikia.com/wiki/Prison_Architect_Wiki) - lots of good infos
 * [/r/prisonarchitect](https://www.reddit.com/r/prisonarchitect/)
-* [The Prison Exchange](http://prison-exchange.com/) - where some models post mods outside of the Steam Workshop
+* [The Prison Exchange](http://prison-exchange.com/) - where some modders post mods outside of the Steam Workshop
 
 Please [contribute](Contributing) additional links if you have them. Anything with modding guides or detailed game information will be of use. Every update is tracked; blatant self-promotion will be put in the electric chair and subsequently toasted good and proper.
