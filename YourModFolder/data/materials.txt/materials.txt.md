@@ -35,8 +35,8 @@ Within each definition block you'll add one or more settings. The `Name` setting
 A full list of all known settings is listed in the sidebar. Which ones you can or should use depends on the type of definition block you're using (see the links in section above for more information).
 
 
-## Modding Example
-##### Editing materials.txt changes the default properties of in-game Objects and Entities
+### Modding Example
+###### Editing materials.txt changes the default properties of in-game Objects and Entities
 ```lua
 -- Give all guards guns (a revolver)
 
