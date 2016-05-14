@@ -33,3 +33,48 @@ Each definition has a [`Name`](Name) setting. If your definition has the same `N
 Within each definition block you'll add one or more settings. The `Name` setting mentioned above is mandatory and must always be included, but most of the others are optional.
 
 A full list of all known settings is listed in the sidebar. Which ones you can or should use depends on the type of definition block you're using (see the links in section above for more information).
+
+
+## Modding Example
+### Editing materials.txt changes the default properties of in-game Objects and Entities
+```lua
+-- Give all guards guns (a revolver)
+
+-- Original Guard materials.txt Entry
+BEGIN Object     
+    Name                 Guard  
+    MoveSpeedFactor      0.500000  
+    Toughness            20.0000  
+    Price                -500  
+    RenderDepth          2  
+    ViewRange            12
+    BlockedBy            Wall  
+    BlockedBy            StaticObject  
+    BlockedBy            UtilityStation  
+    Sprite               Guard
+    SpriteVariants       4  
+    Properties           Entity
+    Properties           Staff
+    Properties           Guard
+    Equipment            Baton
+END
+
+-- Guards with Guns materials.txt Entry
+BEGIN Object     
+    Name                 Guard  
+    MoveSpeedFactor      0.500000  
+    Toughness            20.0000  
+    Price                -500  
+    RenderDepth          2  
+    ViewRange            12
+    BlockedBy            Wall  
+    BlockedBy            StaticObject  
+    BlockedBy            UtilityStation  
+    Sprite               Guard
+    SpriteVariants       4  
+    Properties           Entity
+    Properties           Staff
+    Properties           Guard
+    Equipment            Gun
+END
+```
