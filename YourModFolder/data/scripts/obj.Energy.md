@@ -53,3 +53,12 @@ This property appears to exist on all [Entities](Entities):
   * [`.Patrol`](obj.Patrol)
   * [`.RestState`](obj.RestState)
   * [`.StatusEffects`](obj.StatusEffects)
+
+---
+
+The value of Energy can be below 0 and thus make the entity exhausted and unable to move.
+
+The prisoners' Sleep need is just a need and has nothing to do with Energy.
+
+-- Contributor: GrandSong
+
