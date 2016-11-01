@@ -13,7 +13,7 @@ local isHidden = someObject.Hidden -- <boolean>
 someObject.Hidden = <boolean>
 ```
 
-If set `true`, the object will be hidden. But it is still there. When outdoors, you can see its shadow and tooltips.
+If set `true`, the object will be hidden. But it is still there. You can see its tooltips and, when outdoors, its shadow.
 
 ##See Also
 
