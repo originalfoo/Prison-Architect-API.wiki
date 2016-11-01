@@ -15,5 +15,7 @@ It is a bug about image display. If you spawn a new object of the same .Pos, .Or
 
 A workaround is to set y bigger than 1 or less than -1. Very tricky.
 
+I [have reported the bug at forum](http://forums.introversion.co.uk/viewtopic.php?f=88&t=60305).
+
 -- Contributor: GrandSong
 
