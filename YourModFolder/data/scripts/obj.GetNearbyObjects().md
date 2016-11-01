@@ -82,3 +82,62 @@ If using a `Properties`-based search, you should first consider the performance 
 * [`Name`](Name)
 * [`Properties`](Properties)
 * [Objects](Objects)
+
+##Useful Practice
+
+```lua
+function lookAround(types, cb, range, justOne)
+    local count = 0
+    if range == "max" then range = 9999 end
+    for k, v in pairs(types) do
+        local os = this.GetNearbyObjects(v, range)
+        for o, distance in pairs( os ) do
+            -- print(o.Type)
+            count = count + 1
+            if cb then
+                cb(o)
+            end
+            if justOne then return o end
+        end
+    end
+    if justOne then
+        return nil
+    else
+        return count
+    end
+end
+
+```
+
+
+```lua
+local types_guard = {"Guard", "ArmedGuard", "DogHandler", "Sniper"}
+
+local prisoner = lookAround({'Prisoner'}, nil, 5, true)
+local guard = lookAround(types_guard, nil, 5, true)
+if prisoner and guard then
+    prisoner.TargetObject.u = guard.Id.u
+    prisoner.TargetObject.i = guard.Id.i
+    prisoner.Misbehavior = 5
+end
+
+function comeHereG(g)
+    if dist(g, this) < range_min then
+        -- Already very near
+    else
+        if g.Damage < 0.5 and g.TargetObject.u <= 0 and g.Carrying.u <= 0 then
+            g.PlayerOrderPos.x, g.PlayerOrderPos.y = this.Pos.x, this.Pos.y
+        end
+    end
+end
+lookAround(types_guard, comeHereG, 20)
+
+
+function makeEscape(p)
+    if (p.Id.u ~= this.target_id) and not (p.Shackled) and not (p.Damage >= 0.7) then
+        p.Misbehavior = 2
+    end
+end
+lookAround({'Prisoner'}, makeEscape, 'max')
+```
+
