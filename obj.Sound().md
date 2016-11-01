@@ -62,7 +62,7 @@ this.Sound("__EpilogueOutro", "Music6") --
 this.Sound("__EpilogueOutro", "Music8") -- 
 this.Sound("__ConvictionHeist", "HeistMusic5") -- Warning Horn
 this.Sound("__ConvictionHeist", "HeistMusic12") -- Warm/Welcoming/Victorious Horn
-this.Sound("__ConvictionHeist", "HeistSFX7") -- Siren (Looping)
+-- this.Sound("__ConvictionHeist", "HeistSFX7") -- Siren (Never stop! Don't use it!)
 this.Sound("__ConvictionMorgan", "MorganMusic3") -- Astonishing
 this.Sound("__ConvictionMorgan", "MorganMusic4") -- Big Whoops
 this.Sound("__ConvictionMorgan", "MorganMusic5") -- Big Whoops
@@ -80,6 +80,9 @@ this.Sound("__FoodFamily", "Coughing") -- Cough very badly
 this.Sound("__FoodFamily", "InfirmaryMusic2") -- Western/Marfia Theme
 this.Sound("__FoodFamily", "InfirmaryMusic8") -- Good Thing Leaving
 this.Sound("__FoodFeud", "Feud1s") -- Stab and Ahhh
+
+this.Sound("__RiotAssault", "Breach2") -- Action Film!
+
 ```
 -- Contributor: GrandSong
 
