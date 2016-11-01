@@ -85,7 +85,7 @@ The standard equipment available in the game includes:
 55. `'Soap'`
 56. `'Photo'`
 
-The numeric values may change if `materials.txt` is edited (it's not clear what will happen in this scenario). A value of `0` seems to remove any equipment (is it dropped? - not tested) and a value of `57` or above seems to leave the entity with their arms out holding some imaginary invisible object.
+The numeric values may change if `materials.txt` is edited (it's not clear what will happen in this scenario). A value of `0` will remove any equipment (just remove, not drop) and a value of `57` or above seems to leave the entity with their arms out holding some imaginary invisible object. Setting an invalid value will cause the game crash.
 
 ##See Also
 
