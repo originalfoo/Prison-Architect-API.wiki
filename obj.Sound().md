@@ -58,7 +58,7 @@ this.Sound("_World", "Death") --
 this.Sound("_Tools", "HitBy_Fists") -- Pong
 this.Sound("__EpilogueOutro", "Music2") -- Calming
 this.Sound("__EpilogueOutro", "Music3") -- News
-this.Sound("__EpilogueOutro", "Music6") -- 
+this.Sound("__EpilogueOutro", "Music7") -- 
 this.Sound("__EpilogueOutro", "Music8") -- 
 this.Sound("__ConvictionHeist", "HeistMusic5") -- Warning Horn
 this.Sound("__ConvictionHeist", "HeistMusic12") -- Warm/Welcoming/Victorious Horn
