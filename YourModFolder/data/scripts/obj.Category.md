@@ -1,4 +1,4 @@
-> This property needs further investigation
+[![Prisoner](./ui/menus/staff/Prisoner.png)](Prisoner \(Entity\))
 
 ## Overview
 
