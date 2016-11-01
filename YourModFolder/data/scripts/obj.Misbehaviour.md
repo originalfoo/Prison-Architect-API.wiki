@@ -17,13 +17,13 @@ somePrisoner.Misbehaviour = <number>
 When getting the value, a string will be returned (needs more testing to find all applicable values), but when setting you have to use a number instead:
 
 * `0` = `'None'` - No misbehaviour
-* `1` = `'Spoiling'`
-* `2` = `'Escaping'`
-* `3` = `'Destroying'`
-* `4` = ? A mix of fighting, spoiling, and destroying
-* `5` = ? Same as 4?
+* `1` = `'Misbehaving'` Start fighting, spoiling, or destroying randomly.
+* `2` = `'Escaping'` Run for freedom.
+* `3` = `'Destroying'` Attack objects nearby.
+* `4` = `'Spoiling'` Be hostile to random target, either entity or not, therefore soon becomes destroying or fighting.
+* `5` = `'Fighting'` Set TargetObject.u and .i to make the prisoner attack specific target. Or they will attack someone nearby randomly.
 * `6` = `'Rioting'`
-* `7` = ? Hostage taking, but they don't actually do anything
+* `7` = `'HostageTaking'`, but they don't actually do anything. TargetObject won't help it work.
 * `8` = ? Prisoner puts hands up like fighting, but doesn't actually fight; Guards will attack them
 
 ##Example
@@ -58,3 +58,4 @@ end
 * [`data/`](data)[`materials.txt`](materials.txt):
   * [`AttackPower`](AttackPower)
   * [`Toughness`](Toughness)
+
