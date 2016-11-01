@@ -32,12 +32,10 @@ This property is not available on other types of entity.
 
 Not yet tested to see if setting the value works.
 
-It's not currently possible to alter the prison bank balance directly, but you can kludge it by spawning an object with either a positive or negative price.
-
 ##See Also
 
 * [`data/`](data) [`scripts/`](scripts):
-  * [.`Needs.Recreation`](obj.Needs)
+  * [`Needs`](obj.Needs)
 * [Statics](Statics):
   * [`ShopFront`](ShopFront \(Static\))
 * [Rooms](Rooms):
