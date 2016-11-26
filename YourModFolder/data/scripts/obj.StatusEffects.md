@@ -43,5 +43,15 @@ The list below shows the available status effects as of PA 1.0. Numbers indicate
 * **`tazed`** (`60`) – caused by tazers, prisoner is unable to move for the duration of the effect
 * **`virus`** – caused by random event or proximity to infected prisoners, prisoner turns green and shows symptoms of a disease (Sick)
 * **`virusdeadly`** – similar to `virus`, but symptoms will be fatal if not treated (Sick)
-* **`withdrawal`** – caused by critical drug or alcohol needs, prisoner vomits and desperately seeks out the drug/alcohol they are addicted to
+* **`withdrawal`** – caused by critical drug or alcohol needs, prisoner vomits and desperately seeks out the drug/alcohol they are addicted to. 
 * **`wounded`** – caused by the workshop accident random event, prisoner loses health over time and may die if not treated (Bleeding)
+* **`foodpoisoning`** – caused by an event of such at canteen if you enable Events for a new game. Prisoners will run for toilet and vomit. Doctors won't help them though.
+* **`riledup`** – caused by an agitating radio program if you enable Events for a new game. [It is said](https://www.reddit.com/r/prisonarchitect/comments/4uuxz9/new_events_spoilers/) that there is a 5% chance of an extreme effect. Very difficult to verify.
+* **`overheated`** – caused by anything hot such as fire, cooker, boiler.
+
+And these below are obsolete:
+
+* **`exposure`** – caused by harsh whether outdoors long time, will lead to death. Such death happens so often that the dev team decided to disable it for good.
+* **`frigid`** – caused by cold shower in winter. No longer exists.
+
+
