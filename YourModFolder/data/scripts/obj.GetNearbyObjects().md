@@ -1,8 +1,8 @@
-##Overview
+## Overview
 
 This method is available on all [Objects](Objects) and can be used to search for external objects within a defined range of the object that initiates the search.
 
-##Syntax
+## Syntax
 
 ```lua
 local results = someObj.GetNearbyObjects( 'cirteria', range )
@@ -22,7 +22,7 @@ Returns:
 * If `someObj` matches the search criteria, it will be included in the `table`
 * If no results found, the table will be empty
 
-##Examples
+## Examples
 
 Find nearby `Prisoner` entities:
 
@@ -65,7 +65,7 @@ local entities = find( 'Entity', nearby )
 -- etc...
 ```
 
-##Notes
+## Notes
 
 > Prior to Alpha 36, the `range` values returned by this function would be of type `string` instead of `number`. This bug is now fixed so you do not need to wrap ranges in `tonumber()` calls any more :)
 
@@ -75,7 +75,7 @@ Note: The global variables mentioned above seem transient in nature, and usually
 
 If using a `Properties`-based search, you should first consider the performance impacts. Even if you want to find multiple object types, it's often best to do multiple searches simply because fewer objects will be returned overall (and thus fewer globals created). If you do use the `Properties`-based approach, consider limiting your search range to just a few tiles. Note also that the `Properties`-based approach will potentially return unknown object types, for example objects defined by other mods and maybe even hitherto unknown vanilla objects.
 
-##See Also
+## See Also
 
 * [`Object.GetNearbyObjects()`](Object.GetNearbyObjects\(\))
 * [`Object.GetMaterial()`](Object.GetMaterial\(\))
@@ -83,7 +83,7 @@ If using a `Properties`-based search, you should first consider the performance 
 * [`Properties`](Properties)
 * [Objects](Objects)
 
-##Useful Practice
+## Useful Practice
 
 ```lua
 function lookAround(types, cb, range, justOne)
