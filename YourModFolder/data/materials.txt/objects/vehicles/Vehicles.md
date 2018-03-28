@@ -1,18 +1,18 @@
-##Overview
+## Overview
 
 Vehicles are a category of [Objects](Objects) that define road vehicles. You would never have guessed that if it weren't for Captain Obvious stating the obvious, right?
 
-##Modding
+## Modding
 
 The following modding options are available...
 
-###Menus & Menu Icons
+### Menus & Menu Icons
 
 Vehicles don't appear on menus in the base game, however with some fiddling you can get them on the menus.
 
 For more details on the required settings for various menus, see [Menus](Menus). 
 
-###Sprites
+### Sprites
 
 The `Sprite` of a vehicle defines what it looks like on the map. There are two approaches to defining sprites (keep reading before choosing one):
 
@@ -25,7 +25,7 @@ _Note: Vehicle sprites in the base game are actually in `people.png`, which is s
 
 If you want to use a _custom sprite_, use the second approach (`sprites.png`). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
 
-###Vehicle Definitions
+### Vehicle Definitions
 
 Add or replace vehicles using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Vehicle` setting to denote that the object is a vehicle.
 
@@ -50,7 +50,7 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
 
 **`END`**
 
-###Scripting
+### Scripting
 
 The vehicles themselves can be scripted, or you can interact with them via the script of some other object.
 
@@ -69,12 +69,12 @@ todo: grants.lua
 
 todo: campaign scripting
 
-##Notes
+## Notes
 
 By default, vehicles will start at the northern most end of the road, drive down it until they are adjacent to the room they are processing, then wait until some process is complete, then drive off via the southern end of the road.
 
 On an un-expanded map, the first (left) lane is at `x = 90` and the second (right) lane is at `x = 93`.
 
-##See Also
+## See Also
 
 * 
