@@ -7,4 +7,4 @@ If tweenMode is true then the Camera will continue moving to the new view-port.
 If set to false then the Camera will move for the duration of a following Game.Pause(int Seconds) command or until it reaches its destination, whichever comes first. 
 A cameras view-port can only be modified if the game is paused.
 
-(Setting tweenMode to true automaticly pauses the game)
+(Setting tweenMode to true automatically pauses the game)
