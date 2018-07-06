@@ -24,6 +24,7 @@ Defaults to `0`.
 
 SoftEdged -1
 ![SoftEdged -1](https://i.imgur.com/SLX4mRw.png)
+
 SoftEdged 0
 ![SoftEdged 0](https://i.imgur.com/TJa6Zev.png)
 
