@@ -22,13 +22,10 @@ Defaults to `0`.
 
 ##Example
 
-> Could do with some pics to illustrate
-
-Sharp edges...
-
-```
-    SoftEdged -1
-```
+SoftEdged -1
+![SoftEdged -1](https://i.imgur.com/SLX4mRw.png)
+SoftEdged 0
+![SoftEdged 0](https://i.imgur.com/TJa6Zev.png)
 
 ##Example Mods
 
