@@ -1,14 +1,15 @@
-##Overview
+## Overview
 
 The `manifest.txt` is the first file the game looks at when loading your mod. It also contains all the information that other users will look at if they use your mod or view it's page in Steam Workshop. As files go, this one is pretty important. Vital, actually... your mod won't work without it.
 
-###Use a proper text editor!
+### Use a proper text editor!
 
 Most text editors add all sorts of crap to the files they create, because they are document editors not plain-text editors. A list of decent editors to use is shown below (please add to the list!):
 
 * [Sublime Text](http://www.sublimetext.com/) - $70, but infinite free trial period
+* [Notepad++](https://notepad-plus-plus.org/)
 
-##Syntax
+## Syntax
 
 The `manifest.txt` file has a very specific syntax as follows:
 
@@ -49,7 +50,7 @@ Where:
   * it's _not_ the same as `<username>`
   * don't change it once set
 
-##Example
+## Example
 
 ```
 Name            "Circuit Isolator"  
@@ -61,7 +62,7 @@ URL             true
 IsTranslation   false  
 ```
 
-##Notes
+## Notes
 
 If your game crashes with `out_of_range` error on stat-up, your `Description` text is way too long. Make it shorter (you can always add a long description on the Steam Workshop page after [publishing your mod](Publishing Your Mod).
 
