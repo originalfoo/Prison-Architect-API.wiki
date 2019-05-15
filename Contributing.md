@@ -1,4 +1,4 @@
-##Help us document PA!
+## Help us document PA!
 
 Documenting the modding API is a major task, and we could sure use your help.
 
