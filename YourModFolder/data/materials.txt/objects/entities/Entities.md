@@ -1,14 +1,14 @@
-##Overview
+## Overview
 
 ![Staff](./ui/toolbar/Staff.png)
 
 Entities are a category of [Objects](Objects) that define people - including staff, prisoners, visitors and any other person you see on the map.
 
-##Modding
+## Modding
 
 The following modding options are available...
 
-###Menus & Menu Icons
+### Menus & Menu Icons
 
 Entities will appear on the "Staff" menu, but only if they have the following settings:
 
@@ -20,7 +20,7 @@ Things on other menus require different settings. For more information see [Menu
 
 The menu icon is defined either by [`ToolbarSprite`](ToolbarSprite) setting or the first defined `Sprite`...
 
-###Sprites
+### Sprites
 
 The `Sprite` of an entity defines what it looks like on the map. There are two approaches to defining sprites (keep reading before choosing one):
 
@@ -33,7 +33,7 @@ _Note: Entity sprites in the base game are actually in `people.png`, which is si
 
 If you want to use a _custom sprite_, use the second approach (`sprites.png`). There's even an [online sprite editor](Chad's Sprite Editor) you can use.
 
-####Entity Gender
+#### Entity Gender
 
 The gender of most entities is defined by their sprite, which can be accessed via scripting [`.SubType`](obj.SubType) property; as most sprite indexes depict males, _only the female indexes are listed below_:
 
@@ -49,7 +49,7 @@ The gender of most entities is defined by their sprite, which can be accessed vi
 
 Note: This list is incomplete.
 
-###Entity Definitions
+### Entity Definitions
 
 Add or replace entities using `BEGIN Object...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt), and make sure to add the `Properties` `Entity` setting to denote that the object is an entity.
 
@@ -79,7 +79,7 @@ A list of known settings is shown below. Bullet points are just for aesthetics (
 
 **`END`**
 
-###Scripting
+### Scripting
 
 The entities themselves can be scripted, or you can interact with them via the script of some other object.
 
@@ -95,15 +95,15 @@ todo: grants.lua
 
 todo: campaign scripting
 
-##Notes
+## Notes
 
 While the three `BlockedBy` settings are optional, they are always specified otherwise entities would start walking through walls, etc.
 
 The standard `RenderDepth` for all entities is `2` - anything below that appears behind the entity layer, anything above it appears in front of the entity layer. A notable mod that uses a different value is the Aviation mod (see Mod Examples below).
 
-##Example Mods
+## Example Mods
 
-Basic customisations:
+Basic customization:
 
 * [Improved Staff Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=254672134) - increases `ViewRange` of range of `Workman` and `Gardener` entities
 * [Consuela the janitor Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=517565887) - changes sprite of `Janitor` entities
@@ -118,10 +118,9 @@ Scripting examples:
 * [Prisoner Suppressor Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=507507010) - suppresses prisoners
 * [SCP Architect: Euclid Pack Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=531982135) - adds some unusual entities that do unusual things :)
 
-##See Also
+## See Also
 
 * [`data/`](data)[`materials.txt`](materials.txt):
  * [Callouts](Callouts)
  * [Vehicles](Vehicles)
 * [`data/`](data)[`scripts/`](scripts):
- * todo
