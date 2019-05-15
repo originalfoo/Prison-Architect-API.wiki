@@ -1,8 +1,8 @@
-##Overview
+## Overview
 
 The `data/` folder is where the real content of a mod lives.
 
-##Modding
+## Modding
 
 If your mod is in an folder called `MyFirstMod` then the `data/` folder will be at the following location:
 
