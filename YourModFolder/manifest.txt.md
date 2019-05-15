@@ -79,4 +79,4 @@ Gives:
 >
 > Third line
 
-The `Description` will also be used on your Steam Workshop page when [Publishing Your Mod](Publishing Your Mod).
+The `Description` will also be used on your Steam Workshop page when  [Publishing Your Mod](../Publishing-Your-Mod).
