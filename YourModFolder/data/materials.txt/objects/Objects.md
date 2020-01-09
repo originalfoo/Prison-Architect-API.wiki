@@ -13,11 +13,11 @@ From an _end-user perspective_, Objects are things that appear on the "Objects" 
 
 To try and avoid confusion, the wiki splits Objects in to several categories as shown in the sidebar (along with the [`Properties`](Properties) used to put stuff in that category, where applicable).
 
-##Modding
+## Modding
 
 Objects are highly moddable...
 
-###Menus
+### Menus
 
 Objects appear in different menus (or no menus) depending on the settings used in their definition blocks within `materials.txt`. For detailed information, choose your menu from the list below:
 
@@ -27,14 +27,14 @@ Objects appear in different menus (or no menus) depending on the settings used i
 
 Stuff on other menus is defined elsewhere, see [Menus](Menus) for details.
 
-###Menu Icons
+### Menu Icons
 
 Regardless of which of the three menus an object appears in, its menu icon can be defined in one of the following two ways:
 
 * [`ToolbarSprite`](ToolbarSprite)
 * Or the first defined `Sprite`...
 
-###Sprites
+### Sprites
 
 The `Sprite` of an object defines what it looks like on the map. There are two approaches to defining sprites (keep reading before choosing one):
 
@@ -94,7 +94,7 @@ A list of known settings is shown below. Which ones you can or should use depend
 
 **`END`**
 
-###Scripting
+### Scripting
 
 All objects, regardless of category, can be scripted using [`data/`](data)[`scripts/`](scripts)
 
@@ -102,7 +102,7 @@ todo: grants.lua
 
 todo: campaign scripting
 
-##Notes
+## Notes
 
 To move the object to the "Utilities" menu you'll need to add at least one of the following settings:
 
@@ -114,4 +114,4 @@ To move the object to the "Staff" menu you'll need to add the following setting:
 
 * [`Properties`](Properties) [`Entity`](Entity)
 
-##See Also
+## See Also
