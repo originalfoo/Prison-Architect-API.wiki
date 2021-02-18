@@ -15,11 +15,20 @@ Where `<objectId>` is the value of the [`Name` setting](Name) for the object you
 
 Must be used in conjunction with [`AutoOrderQuantity`](AutoOrderQuantity) setting.
 
+The object being ordered **must** be placed above the object doing the ordering in the script, or it will not work.
+
 ##Example
 
 ```
-    AutoOrder Tree
-    AutoOrderQuantity 10
+   Begin Object
+     Name: Tree
+     ...
+   END
+
+   Begin Object
+      AutoOrder Tree
+      AutoOrderQuantity 10
+   END
 ```
 
 ##Scripting
