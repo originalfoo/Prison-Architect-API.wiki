@@ -43,6 +43,8 @@ Taken from the [`Shop` (Room)](Shop \(Room\)):
 
 `Indoor` and `Outdoor` requirements are incompatible with each other. If neither of them are specified, your room can be placed both indoors and outdoors.
 
+Custom objects must be declared above the room definition in materials.txt in order for them to be valid room requirements. Otherwise the game will say "Failed: None".
+
 ###[`data/`](data)[`scripts/`](scripts)
 
 Requirements are not currently exposed via the object scripting API :(
