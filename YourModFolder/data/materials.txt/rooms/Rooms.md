@@ -1,12 +1,11 @@
-##Overview
+## Overview
 
 ![Rooms](./ui/toolbar/Rooms.png)
 
 Rooms are used to designate areas of your prison for a specific purpose.
 
 A list of all rooms in the base game can be found in the sidebar.
-
-[![Intake](./ui/menus/rooms/Intake.png)](Intake \(Room\)) 
+![Intake](./ui/menus/rooms/Intake.png)
 [![HoldingCell](./ui/menus/rooms/HoldingCell.png)](HoldingCell \(Room\)) 
 [![Shower](./ui/menus/rooms/Shower.png)](Shower \(Room\)) 
 [![Cell](./ui/menus/rooms/Cell.png)](Cell \(Room\)) 
@@ -41,11 +40,11 @@ A list of all rooms in the base game can be found in the sidebar.
 [![Armoury](./ui/menus/rooms/Armoury.png)](Armoury \(Room\)) 
 [![Kennel](./ui/menus/rooms/Kennel.png)](Kennel \(Room\)) 
 
-##Modding
+## Modding
 
 The following modding options are available...
 
-###Menus
+### Menus
 
 All rooms defined in `materials.txt` are automatically added to the "Rooms" menu.
 
@@ -65,13 +64,13 @@ If adding icons:
 
 _It is currently not possible to use `sprites.png` for room menu icons._
 
-###Sprites
+### Sprites
 
 _Rooms don't have sprites._
 
 Their area is automatically filled with a checkerboard pattern, and the room name is then overlaid on top. Both these things are hard-coded in the base game.
 
-###`Room` Definitions
+### `Room` Definitions
 
 Add or replace rooms using `BEGIN Room...` definition blocks within [`data/`](data)[`materials.txt`](materials.txt)
 
@@ -96,7 +95,7 @@ A list of known settings is shown below (bullet points are just for aesthetics d
 
 **`END`**
 
-###Scripting
+### Scripting
 
 It's not currently possible to script the actual rooms themselves.
 
@@ -108,6 +107,6 @@ It's not currently possible to script the actual rooms themselves.
 
 **todo: campaign script**
 
-##See Also
+## See Also
 
 todo
