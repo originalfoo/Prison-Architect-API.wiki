@@ -6,7 +6,7 @@ Rooms are used to designate areas of your prison for a specific purpose.
 
 A list of all rooms in the base game can be found in the sidebar.
 
-[![Intake](./ui/menus/rooms/Intake.png)](Intake)
+[![Intake](./ui/menus/rooms/Intake.png)](Intake \(Room\))
 [![HoldingCell](./ui/menus/rooms/HoldingCell.png)](test)
 
 [![Shower](./ui/menus/rooms/Shower.png)](Shower \(Room\)) 
