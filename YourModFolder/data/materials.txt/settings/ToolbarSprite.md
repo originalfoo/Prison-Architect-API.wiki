@@ -1,8 +1,8 @@
-##Overview
+## Overview
 
 The `ToolbarSprite` setting defines which named sprite to show on a toolbar or menu button. It is hard-coded to use sprites defined in [`objects.spritebank`](objects.spritebank).
 
-##Syntax
+## Syntax
 
 This optional setting is used in `materials.txt` and must be within a definition block (see Notes section below for more details). It can be used only once per definition block.
 
@@ -15,19 +15,19 @@ Where `<spriteId>` is the name of a sprite defined in [`objects.spritebank`](obj
 
 If not defined, the first `Sprite` defined will be used. If no `Sprite` is defined, the button will be blank, sometimes with a blue blueprint background.
 
-##Example
+### Example
 
 ```
     ToolbarSprite Warden
 ```
 
-##Scripting
+## Scripting
 
 **[`data/`](data)[`scripts/`](scripts):**
 
 * [`.SubType`](obj.SubType)
 
-##Notes
+## Notes
 
 This setting is useful if you want to quickly reuse a sprite that's already defined by the base game in [`objects.spritebank`](objects.spritebank) (which covers all sprites from both [`objects.png`](objects.png) and [`people.png`](people.png)).
 
@@ -42,7 +42,7 @@ If you want to use a sprite from `sprites.png`, use the [`Sprite` setting](Sprit
 
 Through scripting, you can set the `.SubType` property of an object at runtime to change which sprite it uses on the map. This means, for example, you can define two sprites for an object - the first will be used in the toolbar (and also when placing the object on the map), and then switch to the second sprite once the object is fully constructed (by changing `.SubType` within the [`Create() event`](Create\(\))).
 
-##See Also
+## See Also
 
 * [`data/`](data)[`materials.txt`](materials.txt):
   * [`Sprite` (`sprites.png`)](Sprite \(sprites.png\))
