@@ -15,7 +15,7 @@ local category = prisoner.Category
 prisoner.Category = 2
 ```
 
-###Values:
+### Values:
 
 While getting the property:
 * `Protected` - Prisoner is in protective custody
@@ -29,11 +29,10 @@ While setting the property:
 * `1` - Prisoner is in minimum security
 * `2` - Prisoner is in normal security
 * `3` - Prisoner is in maximum security
-* `4` - Prisoner is in super maximum security
+* `4` - Prisoner is in protective custody security
+* `5` - Prisoner is in supermax security
 * `6` - Prisoner is on death row
 
-> numeric value used for setting a prisoner to protected custody is unknown
-
-##Notes
+## Notes
 
 Note that you can't alter clemency, etc., for DeathRow prisoners as that info is stored in the bio and currently the Lua API doesn't give access to the bio.
