@@ -1,39 +1,39 @@
-##Overview
+## Overview
 
 ![Prisoner](./ui/menus/staff/Prisoner.png)
 
 Represents a prisoner, and has a vast array of properties.
 
-##Modding
+## Modding
 
 The following modding options are available...
 
-###[`data/`](data)[`materials.txt`](materials.txt)
+### [`data/`](data)[`materials.txt`](materials.txt)
 
 The `Prisoner` entity is defined in [`materials.txt`](materials.txt):
 
-`BEGIN Object`
-
-* [`Name`](Name) `Prisoner`
-* [`MoveSpeedFactor`](MoveSpeedFactor) `0.500000`
-* [`Toughness`](Toughness) `20.0000`
-* [`RenderDepth`](RenderDepth) `2`
-* [`BlockedBy`](BlockedBy) `Wall`
-* [`BlockedBy`](BlockedBy) `StaticObject`
-* [`BlockedBy`](BlockedBy) `UtilityStation`
-* [`Sprite`](Sprite) `Prisoner`
-* [`Properties`](Properties) `Entity`
-* [`Properties`](Properties) `DoesNotTire`
-
-`END`
-
-##Notes
+```txt
+BEGIN Object     
+    Name                 Prisoner  
+    MoveSpeedFactor      0.500000  
+    Toughness            20.0000  
+    RenderDepth          2  
+    BlockedBy            Wall  
+    BlockedBy            StaticObject  
+    BlockedBy            UtilityStation  
+    Sprite               Prisoner  
+    Properties           Entity
+    Properties           DoesNotTire
+    ZombieTier           Low
+END
+```
+## Notes
 
 `Prisoner` entities have the most extensive range of features of all [Objects](Objects), yet alone [Entities](Entities), giving each one a unique character.
 
 They can perform a wide range of tasks including working, fighting, satisfying needs, escaping, etc.
 
-###[`data/`](data)[`scripts/`](scripts)
+### [`data/`](data)[`scripts/`](scripts)
 
 Prisoner entities expose the following [Properties](Object Properties):
 
@@ -112,4 +112,4 @@ They also expose the usual [Methods](Object Methods)
 
 ## See Also
 
-* [Avatar (Entity)](Avatar \(Entity\)) - player entity in escape mode
+* [`Avatar (Entity)`](Avatar (Entity)) - player entity in escape mode
