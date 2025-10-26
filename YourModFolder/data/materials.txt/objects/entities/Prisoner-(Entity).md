@@ -112,4 +112,4 @@ They also expose the usual [Methods](Object Methods)
 
 ## See Also
 
-* [`Avatar (Entity)`](Avatar (Entity)) - player entity in escape mode
+* [`Avatar (Entity)`](Avatar-\(Entity\)) - player entity in escape mode
