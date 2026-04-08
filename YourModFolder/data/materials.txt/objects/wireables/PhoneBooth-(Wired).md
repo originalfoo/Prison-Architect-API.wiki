@@ -5,7 +5,7 @@
 See [Wireables - Modding](Wireables#modding) for details on how to change menu, icon, sprites and settings.
 
 For reference here is the definition of this Wireable:
-
+```
 BEGIN Object     
     Name                 PhoneBooth  
     Width                1  
@@ -23,7 +23,7 @@ BEGIN Object
     Properties           StaticObject
     Properties           Wired
 END
-
+```
 ##Notes
 
 ###[`data/`](data)[`scripts/`](scripts)
