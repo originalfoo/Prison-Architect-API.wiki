@@ -6,6 +6,7 @@ See [Wireables - Modding](Wireables#modding) for details on how to change menu, 
 
 For reference here is the definition of this Wireable:
 
+```
 BEGIN Object     
     Name                 CctvMonitor
     Width                3  
@@ -28,6 +29,7 @@ BEGIN Object
     Properties           RoomSpecific 
     Research             Cctv
 END
+```
 
 ##Notes
 
