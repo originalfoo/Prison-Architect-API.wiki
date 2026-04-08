@@ -5,7 +5,7 @@
 See [Wireables - Modding](Wireables#modding) for details on how to change menu, icon, sprites and settings.
 
 For reference here is the definition of this Wireable:
-
+```
 BEGIN Object     
     Name                 DoorControlSystem
     Width                2  
@@ -27,7 +27,7 @@ BEGIN Object
     Properties           RoomSpecific  
     Research             RemoteAccess
 END
-
+```
 ##Notes
 
 ###[`data/`](data)[`scripts/`](scripts)
