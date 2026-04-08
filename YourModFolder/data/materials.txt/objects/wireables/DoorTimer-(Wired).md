@@ -5,7 +5,7 @@
 See [Wireables - Modding](Wireables#modding) for details on how to change menu, icon, sprites and settings.
 
 For reference here is the definition of this Wireable:
-
+```
 BEGIN Object
     Name                 DoorTimer
     ConstructionTime     20.0
@@ -23,7 +23,7 @@ BEGIN Object
     Properties           Wired
     Research             RemoteAccess
 END   
-
+```
 ##Notes
 
 ###[`data/`](data)[`scripts/`](scripts)
