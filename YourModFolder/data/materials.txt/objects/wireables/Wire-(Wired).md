@@ -5,7 +5,7 @@
 See [Wireables - Modding](Wireables#modding) for details on how to change menu, icon, sprites and settings.
 
 For reference here is the definition of this Wireable:
-
+```
 BEGIN Object     
     Name                 Wire
     ConstructionTime     1.0000  
@@ -14,7 +14,7 @@ BEGIN Object
     MadeOf               Composite
     Properties           Wired
 END
-
+```
 ##Notes
 
 ###[`data/`](data)[`scripts/`](scripts)
