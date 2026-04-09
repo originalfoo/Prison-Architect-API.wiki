@@ -10,11 +10,11 @@ See [Rooms - Modding](Rooms#modding) for details on how to change menu, icon, sp
 
 For reference here is the definition of this Room:
 ```
-`BEGIN Room`
+BEGIN Room
 
 * [`Name`](Name) `Security`
 
-`END`
+END
 ```
 ###Scripting
 
