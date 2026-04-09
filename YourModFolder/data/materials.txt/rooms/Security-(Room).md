@@ -12,6 +12,7 @@ For reference here is the definition of this Room:
 
 `BEGIN Room`
 * [`Name`](Name) `Security`
+
 `END`
 
 ###Scripting
