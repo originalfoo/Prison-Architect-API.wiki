@@ -24,12 +24,13 @@ Items with a low `Toughness` are easier to destroy/kill. The list below should g
 * `10` - Sprinkler
 * `15` - Call-ins, ArmedGuard, DogHandler
 * `20` - Prisoner, Guard
-* `30` - MedicalBed, DoorControlSystem
+* `30` - MedicalBed, DoorControlSystem, FenceGate
 * `40` - StaffDoor, ElectricChair
 * `50` - PowerStation, WaterPumpStation
 * `60` - RiotGuard, Soldier
 * `100` - RoadGate, JailDoor, JailDoorLarge
-* `300` - SolitaryDoor, RemoteDoor
+* `300` - SolitaryDoor, RemoteDoor, SecureDoor
+* `500` - RoadBarrier
 
 ##See Also
 
