@@ -9,13 +9,13 @@ The `Security` room ...
 See [Rooms - Modding](Rooms#modding) for details on how to change menu, icon, sprites and settings.
 
 For reference here is the definition of this Room:
-
+```
 `BEGIN Room`
 
 * [`Name`](Name) `Security`
 
 `END`
-
+```
 ###Scripting
 
 It's not currently possible to script the actual rooms themselves.
