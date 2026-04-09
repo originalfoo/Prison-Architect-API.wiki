@@ -35,7 +35,7 @@ Damage is primarily caused by `Prisoner` entities during attacks, fights and rio
 
 * Dead: >= `1`
 * Unconscious: >= `0.7`
-* Severely injured: ?
+* Severely injured: >= `0.5`
 * Injured: > `0`
 * Healthy: <= `0`
 
