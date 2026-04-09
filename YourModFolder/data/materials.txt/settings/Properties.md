@@ -21,7 +21,7 @@ Where `<flag>` defines the flag to associate with the item being defined:
 * [`DiningArea`](DiningArea) - [Rooms](Rooms): Used as a dining area during "Eat" regime slots (eg. Canteen or Nursery)
 * [`DoesNotTire`](DoesNotTire) - [Entities](Entities): Never get [tired](obj.Energy), never need [rest](obj.RestState)
 * [`DontAvoid`](DontAvoid) - [Objects](Objects): Pathfinder will not avoid the object (eg. `MetalDetector`)
-* [`Door`](Door) - Objects only: The object is a door
+* [`Door`](Door) - [Objects](Objects): The object is a door
 * [`Electrical`](Electrical) - [Objects](Objects): Requires direct connection to `ElectricalCable` in order to function
 * [`Entity`](Entity) - [Objects](Objects): An [Entity](Entities) (person) which can navigate around the map, perform jobs, etc.
 * [`ExplodeWhenWet`](ExplodeWhenWet) - [Objects](Objects): Explodes if it comes in to contact with water (eg. from a shower, broken sink, sprinkler, etc) resulting in a [`Fire`](Fire \(Special Effect\))
