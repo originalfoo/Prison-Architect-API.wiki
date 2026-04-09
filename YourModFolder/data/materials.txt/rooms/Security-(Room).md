@@ -30,4 +30,4 @@ It's not currently possible to script the actual rooms themselves.
 
 ##See Also
 
-* [`(Room)']( \Room\)
+* [`Rooms`](Room)
