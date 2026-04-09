@@ -28,13 +28,13 @@ Where `<flag>` defines the flag to associate with the item being defined:
 * [`Guard`](Guard) - [Entities](Entities): A prison guard (also gives them Prison Keys)
 * [`Housing`](Housing) - [Rooms](Rooms): Housing for prisoners (eg. a cell, dormitory, etc)
 * [`Improvised`](Improvised) - Equipment only: 
-* [`Luxuries`](Luxuries) - Equipment only: 
+* [`Luxuries`](Luxuries) - Equipment only: Satisfies the luxuries need of the prisoner holding it
 * [`Material`](Material) 
 * [`Metal`](Metal) - Equipment only(?): sets of metal detectors
 * [`MobileObject`](MobileObject) - laundry basket
 * [`MothersOnly`](MothersOnly) - [Rooms](Rooms): Only mothers allowed
-* [`Narcotics`](Narcotics) - Equipment only:
-* [`NoImport`](NoImport) - Equipment only: 
+* [`Narcotics`](Narcotics) - Equipment only: Prisoners can get overdosed
+* [`NoImport`](NoImport) - Equipment only:
 * [`PrisonersCanWork`](PrisonersCanWork) - Rooms only: ...
 * [`Processor`](Processor) 
 * [`QualityGraded`](QualityGraded) - [Rooms](Rooms): Room quality is graded (see also: [`Grading ... *`](Grading) and `Properties` [`Housing`](Housing))
