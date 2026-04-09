@@ -49,7 +49,7 @@ Where `<flag>` defines the flag to associate with the item being defined:
 * [`Smelly`](Smelly) - Equipment only(?): Dogs can smell it
 * [`Staff`](Staff) - [Entities only](Entities): The entity is a member of staff (gives then Staff Keys)
 * [`StaticObject`](StaticObject) - [Objects only](Objects): The item can be dismantled or dumped
-* [`Tools`](Tools) - Equipment only: ?
+* [`Tools`](Tools) - Equipment only: Can be used to make tunnels
 * [`Uncloneable`](Uncloneable) - prevents the item from being cloned with clone tool
 * [`Utility`](Utility) - [Objects](Objects): Move from objects menu to utilities menu, also visible in utilities view
 * [`Vehicle`](Vehicle) - [Objects](Objects): A vehicle that can drive down the road (can also be used by [Callouts](Callouts))
