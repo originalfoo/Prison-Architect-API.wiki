@@ -47,9 +47,9 @@ They also expose the usual [Methods](Object Methods).
 
 ##See Also
 
-* [`Dog` (Entity)](Dog \(Entity\))
-* [`Guard` (Entity)](Guard \(Entity\))
-* [`ArmedGuard` (Entity)](ArmedGuard-(Entity)))
-* [`DogHandler` (Entity)](DogHandler \(Entity\))
-* [`RiotGuard` (Entity)](RiotGuard \(Entity\))
-* [`Soldier` (Entity)](Soldier \(Entity\))
+* [`Dog` (Entity)](Dog-(Entity))
+* [`Guard` (Entity)](Guard-(Entity))
+* [`ArmedGuard` (Entity)](ArmedGuard-(Entity))
+* [`DogHandler` (Entity)](DogHandler-(Entity))
+* [`RiotGuard` (Entity)](RiotGuard-(Entity))
+* [`Soldier` (Entity)](Soldier-(Entity))
