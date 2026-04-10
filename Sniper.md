@@ -1,6 +1,6 @@
 ##Overview
 
-These entities are members of security staff who keep `Prisoner` entities under control with lethal force from the confert of there Towers.
+These entities are members of security staff who keep `Prisoner` entities under control with lethal force from the comfort of there tower.
 
 ##Modding
 
