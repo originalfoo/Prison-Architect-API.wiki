@@ -12,3 +12,4 @@ Will return `nil` on non-[administrative](Administrator) [entities](Entities) (m
 ##See Also
 
 * [`data/`](data)[`materials.txt/`](materials.txt):
+* [`Administrators/`](Administrator):
