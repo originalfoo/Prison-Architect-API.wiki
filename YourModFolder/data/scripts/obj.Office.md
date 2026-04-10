@@ -6,7 +6,7 @@ Indicates which office is the Admin's
 
 Setting it will change what office the entity uses, and multiple entities can have the same office Id if they're all set to the same value.
 
-Will return `nil` on non-[administrative](Administrator) [entities](Entities) (more testing is needed on administrative entities without offices)
+Will return `nil` on non-[administrative](Administrator) [entities](Entities) (more testing is needed on [administrativer](Administrator) without offices)
 
 
 ##See Also
