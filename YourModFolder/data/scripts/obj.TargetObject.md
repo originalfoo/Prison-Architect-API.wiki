@@ -20,9 +20,9 @@ For Prisoners, the targeted object behaves like a beacon that attracts nearby gu
 
 If the property becomes `-1` or `nil` (which can *sometimes* happen if the targeted object is destroyed, dismantled or dumped) any fight between the prisoner and responding guards will usually end.
 
-For Guards, the targeted object indicate what prisoner the guard is atacking.
+For Guards, the targeted object indicate what prisoner the guard is atacking. Guards will not attack objects that are not prisoners and will not atack prisoners that are not misbehaving.
 
-For both prisoners and guards it returns `-1` when the entity is not atacking anything. Setting it to `-1` dose work and forces the prisoner/guard to stop atacking until they get aggravated again. Setting it to the Id of an object dose work. (Note that Guards will not attack objects that are not prisoners and will not atack prisoners that are not misbehaving)
+For both prisoners and guards it returns `-1` when the entity is not atacking anything. Setting it to `-1` dose work and forces the prisoner/guard to stop atacking until they get aggravated again. Setting it to the Id of an object dose work. 
 
 ##See Also
 
