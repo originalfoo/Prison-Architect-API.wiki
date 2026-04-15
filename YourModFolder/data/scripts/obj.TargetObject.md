@@ -2,7 +2,7 @@
 
 ##Overview
 
-This property appers on prisoners and entities with the `Guard` property, and denotes which object they are currently attacking.
+This property appers on Prisoners and entities with the `Guard` property, and denotes which object they are currently attacking.
 
 ##Syntax
 
@@ -23,6 +23,16 @@ If the property becomes `-1` or `nil` (which can *sometimes* happen if the targe
 For Guards, the targeted object indicate what prisoner the guard is atacking. Guards will not attack objects that are not prisoners and will not atack prisoners that are not misbehaving.
 
 For both prisoners and guards it returns `-1` when the entity is not atacking anything. Setting it to `-1` dose work and forces the prisoner/guard to stop atacking until they get aggravated again. Setting it to the Id of an object dose work. 
+
+```lua
+
+if guard.TargetObject.u == -1 then
+-- Guard is not atacking anyone
+elseif guard.TargetObject.u ~= -1 then
+--Guard is attacking someone
+end
+```
+
 
 ##See Also
 
