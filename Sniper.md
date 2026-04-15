@@ -53,3 +53,5 @@ They also expose the usual [Methods](Object Methods).
 * [`DogHandler` (Entity)](DogHandler-(Entity))
 * [`RiotGuard` (Entity)](RiotGuard-(Entity))
 * [`Soldier` (Entity)](Soldier-(Entity))
+
+-- Contributor: Jovx62
